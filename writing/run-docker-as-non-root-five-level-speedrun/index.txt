@@ -1,0 +1,258 @@
+1:"$Sreact.fragment"
+2:"static/chunks/app/layout-f7ee32027828d375.js"
+3:I[1457,["177","$2"],"RouteTransition"]
+4:I[7787,["177","$2"],"MotionDirector"]
+5:I[9255,["177","$2"],"default"]
+6:I[7121,[],""]
+7:I[4581,[],""]
+8:"static/chunks/500-fc3b64d9ff4a32a7.js"
+9:"static/chunks/app/writing/%5Bslug%5D/page-1e39022714271a0f.js"
+a:I[8500,["500","$8","851","$9"],""]
+b:"MobileNavigation"
+c:I[7549,["500","$8","851","$9"],"$b"]
+1e:I[7123,[],"default",1]
+:HL["/_next/static/css/c69f4a4657244f6c.css","style"]
+:HL["/_next/static/css/e41a53810bf6bdce.css","style"]
+:HL["/fonts/instrument-serif-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-sans-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-600.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+18:X
+1b:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L1c","p":false,"v":null}}]]
+19:[["children",{"s":{"n":"slug","t":"d","k":"run-docker-as-non-root-five-level-speedrun","s":[]},"h":66048,"d":{"r":"$L1a","p":false,"v":"$18"},"c":"$Q1b"}]]
+16:[["children",{"s":"writing","h":131584,"d":{"r":"$L17","p":false,"v":"$18"},"c":"$Q19"}]]
+0:{"P":null,"c":["","writing","run-docker-as-non-root-five-level-speedrun",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/c69f4a4657244f6c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"cyberpunk","children":[["$","head",null,{"children":["$","link",null,{"rel":"alternate","type":"application/rss+xml","href":"/feed.xml","title":"CyberKareem security writing"}]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","$L3",null,{}],["$","$L4",null,{}],["$","div",null,{"aria-hidden":"true","className":"cosmic-field","data-cosmic-field":"","children":["$","div",null,{"className":"cosmic-field__plate"}]}],["$","$L5",null,{}],["$","div",null,{"className":"site-world","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$La",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$La","/projects",{"href":"/projects","prefetch":false,"aria-current":"$undefined","children":"Projects"}],["$","$La","/research",{"href":"/research","prefetch":false,"aria-current":"$undefined","children":"Research"}],["$","$La","/writing",{"href":"/writing","prefetch":false,"aria-current":"$undefined","children":"Writing"}],["$","$La","/services",{"href":"/services","prefetch":false,"aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","$La",null,{"className":"utility-link","href":"/contact#professional-enquiries","prefetch":false,"aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lc",null,{"items":[{"label":"Projects","href":"/projects"},{"label":"Research","href":"/research"},{"label":"Writing","href":"/writing"},{"label":"Services","href":"/services"},{"label":"Contact","href":"/contact"},{"label":"LinkedIn","href":"https://www.linkedin.com/in/cyberkareem/"}],"activePath":"$undefined"}]]}]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"subpage-main","children":["$","section",null,{"className":"page-hero page-hero-simple shell","data-route-code":"~/404","aria-labelledby":"not-found-title","children":[["$","p",null,{"className":"page-eyebrow","children":"404"}],["$","h1",null,{"id":"not-found-title","children":["This page could not be ",["$","em",null,{"children":"found."}]]}],["$","div",null,{"className":"page-intro-grid","children":[["$","div",null,{"className":"page-intro-copy","children":[["$","p",null,{"children":"The address may have changed, or the page may no longer be public. The research ledger and writing remain available from their permanent indexes."}],["$","div",null,{"className":"page-actions","children":[["$","$La",null,{"className":"button button-primary","href":"/","children":["Return home ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$La",null,{"className":"button button-secondary","href":"/writing","children":"Browse writing"}]]}]]}],["$","nav",null,{"className":"not-found-links","aria-label":"Useful pages","children":[["$","$La",null,{"href":"/research","children":"Research"}],["$","$La",null,{"href":"/projects","children":"Projects"}],["$","$La",null,{"href":"/contact","children":"Contact"}]]}]]}]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$La",null,{"className":"brand footer-brand","href":"/","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":["$Ld","$Le"]}]}],"$Lf"]}],"$L10","$L11"]}],"$L12"]}],"$L13"]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L14","$L15"]}]]}]]}],"p":false,"v":null},"c":"$Q16"},"h":{"r":"$L1d","p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"crDtDKiBFS4tITm21Szyv"}
+1f:I[1612,["177","$2"],"default"]
+22:I[484,[],"OutletBoundary"]
+23:"$Sreact.suspense"
+25:"ViewportBoundary"
+26:I[484,[],"$25"]
+28:"MetadataBoundary"
+29:I[484,[],"$28"]
+d:["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}]
+e:["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]
+f:["$","span",null,{"children":"CyberKareem"}]
+10:["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}]
+11:["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]
+12:["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$La","Projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$La","Research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$La","Writing",{"href":"/writing","prefetch":false,"children":"Writing"}],["$","$La","Services",{"href":"/services","prefetch":false,"children":"Services"}],["$","$La","Contact",{"href":"/contact","prefetch":false,"children":"Contact"}],["$","$La","Policies",{"href":"/policies","prefetch":false,"children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]
+13:["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":"© 2026 Abdullah Kareem"}]}]
+14:["$","$L1f",null,{"facts":{"cveCount":49,"highSeverityCount":26,"targets":["vLLM","Jackson Databind","Parse Server","OpenProject","Grav","Infracost","Uyuni","Bazarr","Frigate"],"certs":["CISSP","OSCE3","OSCP+","PMP","eMAPT","HTB CPTS"],"certCount":16,"recordCount":26,"projects":[{"name":"kameHunt","repository":"CyberKareem/kameHunt"},{"name":"SurfaceLens","repository":"CyberKareem/surfacelens"},{"name":"seg-test","repository":"CyberKareem/seg-test"}],"writingCount":71,"email":"info@cyberkareem.com","linkedin":"linkedin.com/in/cyberkareem","github":"github.com/CyberKareem"}}]
+20:T8bf,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://cyberkareem.com/#person","name":"Abdullah Kareem","alternateName":"CyberKareem","url":"https://cyberkareem.com","email":"mailto:info@cyberkareem.com","jobTitle":"Penetration Tester","description":"Penetration tester and security researcher working across applications, APIs, mobile, identity, infrastructure, scoped cloud review, and coordinated vulnerability disclosure, with assessed Solidity/EVM training supporting bounded smart-contract readiness reviews.","alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Anbar"},{"@type":"CollegeOrUniversity","name":"University of the People"}],"knowsAbout":["Vulnerability research","Penetration testing","Responsible disclosure","Web application security","API security","Mobile application security","Cloud security review","AWS security assessment","Azure security assessment","Google Cloud security assessment","Infrastructure security","Active Directory security","Wireless security","Application security consulting","Smart contract security"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Smart Contract Hacking (Solidity/EVM)","credentialCategory":"Assessed specialist training","dateCreated":"2026-07-29","identifier":"4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5","recognizedBy":{"@type":"Organization","name":"Blockchain Security Academy"},"url":"https://johnnytime.xyz/sch-certificate/?id=4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5"}],"sameAs":["https://www.linkedin.com/in/cyberkareem/","https://github.com/CyberKareem","https://x.com/cyberkareem","https://linktr.ee/cyberkareem","https://portal.offsec.com/public-profile/b01cba5d-2f36-11f0-9794-0ad45fbd5c7b","https://app.hackthebox.com/public/users/349278","https://patchstack.com/database/researchers/0ed0bfc5-df23-4b72-b24a-d9d89d9f70d4","https://www.credential.net/profile/cyberkareem/wallet","https://www.credly.com/users/cyberkareem/badges","https://www.youtube.com/@cyberkareem"]},{"@type":"WebSite","@id":"https://cyberkareem.com/#website","url":"https://cyberkareem.com","name":"CyberKareem | Abdullah Kareem","publisher":{"@id":"https://cyberkareem.com/#person"}}]}15:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$20"}}]
+17:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+1a:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+1c:["$","$1","c",{"children":["$L21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e41a53810bf6bdce.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L22",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]]}]
+1d:["$","$1","h",{"children":[null,["$","$L26",null,{"children":"$L27"}],["$","$L29",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":"$L2a"}]}],null]}],null]}]
+:HL["/writing/covers/run-docker-as-non-root-five-level-speedrun.webp","image",{"fetchPriority":"high"}]
+18:C
+21:[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$La",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$La","/projects",{"href":"/projects","prefetch":false,"aria-current":"$undefined","children":"Projects"}],["$","$La","/research",{"href":"/research","prefetch":false,"aria-current":"$undefined","children":"Research"}],["$","$La","/writing",{"href":"/writing","prefetch":false,"aria-current":"page","children":"Writing"}],["$","$La","/services",{"href":"/services","prefetch":false,"aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","$La",null,{"className":"utility-link","href":"/contact#professional-enquiries","prefetch":false,"aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lc",null,{"items":["$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:0","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:1","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:2","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:3","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:4","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:5"],"activePath":"/writing"}]]}]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"article-main","children":[["$","article",null,{"className":"writing-article","children":[["$","header",null,{"className":"article-hero shell","children":[["$","div",null,{"className":"article-hero-copy","children":[["$","nav",null,{"className":"article-breadcrumb","aria-label":"Breadcrumb","children":[["$","$La",null,{"href":"/writing","children":"Writing"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$La",null,{"href":"/writing/?category=engineering#writing-search-title","children":"Security engineering"}]]}],["$","p",null,{"className":"page-eyebrow","children":"Security engineering"}],["$","h1",null,{"children":"Run Docker as Non-Root: A Five-Level Speedrun"}],["$","p",null,{"className":"article-dek","children":"A hands-on speedrun through running containers as a normal user: fix root-owned build files, dodge the no-name and no-home traps, bake a user into the image, and see why root inside a container still matters for security."}],["$","aside",null,{"className":"article-signal-deck article-record-summary article-record-summary-editorial","data-article-signal-kind":"editorial","aria-label":"Article summary","children":[null,null,null,[["$","div",null,{"className":"article-record-summary-heading","children":[["$","span",null,{"children":"Editorial record"}],["$","strong",null,{"children":"Security engineering"}],["$","small",null,{"children":["Abdullah Kareem"," · ","CyberKareem"]}]]}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-11-28T00:00:00.000Z","children":"28 Nov 2026"}]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Reading time"}],["$","dd",null,{"children":[9," min"]}]]}]]}],["$","div",null,{"className":"article-record-summary-source","children":["$","span",null,{"children":["Published source record",null]}]}]]]}]]}],["$","figure",null,{"className":"article-cover article-cover-editorial","children":[["$","div",null,{"className":"article-cover-art","children":["$","img",null,{"src":"/writing/covers/run-docker-as-non-root-five-level-speedrun.webp","width":1600,"height":900,"alt":"Container cover: a root-owned container on the left and a non-root container with a numbered user on the right, linked by a level-up path.","loading":"eager","decoding":"async","fetchPriority":"high"}]}],["$","figcaption",null,{"children":[["$","span",null,{"children":"Five levels from a root container to a non-root one."}],["$","a",null,{"href":"https://cyberkareem.com/writing/run-docker-as-non-root-five-level-speedrun","target":"_blank","rel":"nofollow noopener noreferrer","children":["Generated project cover"," ","$L2b","$L2c"]}]]}]]}]]}],"$L2d","$L2e"]}],"$L2f"]}],"$L30","$L31"]
+32:"ArticleReadingGuide"
+33:I[8945,["500","$8","851","$9"],"$32"]
+2b:["$","span",null,{"aria-hidden":"true","children":"↗"}]
+2c:["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]
+2d:["$","div",null,{"className":"article-rule"}]
+34:T4180,<p>Ever run <code>git clean</code> after a Docker build and hit <code>Permission denied</code>? Your container ran as root, and root just left files in your repo that you can't delete. Five short levels fix it, and the boss fight shows why it's a security problem too.</p>
+<p>Every output below came from a real run, on Docker 29 through Colima on a Mac, with a named volume so the ownership you see is plain Linux behavior. Play the levels in order, since each one starts where the last one left off.</p>
+<p><strong>How to play:</strong> five levels at 100 XP each, a 50 XP side quest, a boss you fight for bragging rights, and a four-question quiz at 50 XP a question. You bank a level's XP when your output matches mine, give or take dates, hashes and your own uid. Keep score in your head, the page won't.</p>
+<h2 id="tutorial-who-am-i-in-there">Tutorial: Who am I in there?</h2>
+<pre tabindex="0" aria-label="bash code or terminal block 1"><code class="language-bash" data-language="bash">docker run --rm alpine:3.20 sh -c 'id -u; whoami'
+</code></pre>
+<pre tabindex="0" aria-label="text code or terminal block 2"><code class="language-text" data-language="text">0
+root
+</code></pre>
+<p>Unless the image or your command says otherwise, the process inside runs as uid 0. Containers share the host's kernel, and to that kernel uid 0 is uid 0, the same number as the host's root. Docker trims some of root's powers, but file permissions still treat it as root (unless you turn on user namespaces, which show up in the boss fight).</p>
+<h2 id="level-1-meet-the-bug-100-xp">Level 1: Meet the bug (+100 XP)</h2>
+<p>Picture a build that writes a <code>build/</code> folder into your mounted repo. Here the volume's <code>/work</code> plays the repo, and it belongs to you, uid 1000. Set it up, then run a build as root:</p>
+<pre tabindex="0" aria-label="bash code or terminal block 3"><code class="language-bash" data-language="bash">docker run --rm -v nr-demo:/work alpine:3.20 chown 1000:1000 /work
+docker run --rm -v nr-demo:/work alpine:3.20 \
+  sh -c 'mkdir -p /work/build &amp;&amp; echo bundle &gt; /work/build/app.js'
+docker run --rm -v nr-demo:/work alpine:3.20 ls -ln /work /work/build
+</code></pre>
+<pre tabindex="0" aria-label="text code or terminal block 4"><code class="language-text" data-language="text">/work:
+total 4
+drwxr-xr-x    2 0        0             4096 Nov 27 23:29 build
+
+/work/build:
+total 4
+-rw-r--r--    1 0        0                7 Nov 27 23:29 app.js
+</code></pre>
+<p><code>build/</code> and everything in it belong to uid 0. Now clean up as yourself:</p>
+<pre tabindex="0" aria-label="bash code or terminal block 5"><code class="language-bash" data-language="bash">docker run --rm --user 1000:1000 -v nr-demo:/work alpine:3.20 rm -rf /work/build
+</code></pre>
+<pre tabindex="0" aria-label="text code or terminal block 6"><code class="language-text" data-language="text">rm: can't remove '/work/build/app.js': Permission denied
+</code></pre>
+<p>That's the error your next CI run trips over. You can delete things inside a folder you own, but <code>build/</code> is root's folder now. Root made the mess, so root has to clean it up, once:</p>
+<pre tabindex="0" aria-label="bash code or terminal block 7"><code class="language-bash" data-language="bash">docker run --rm -v nr-demo:/work alpine:3.20 rm -rf /work/build
+</code></pre>
+<p>Plenty of CI pipelines bolt on a <code>sudo rm -rf</code> for exactly this. The next two levels make it unnecessary.</p>
+<blockquote>
+<p><strong>Mac players (Docker Desktop, Colima and friends):</strong> a folder bind-mounted from macOS usually hides this bug, because the file-sharing layer shows everything as owned by you. Linux hosts and Linux CI runners show the real thing.</p>
+</blockquote>
+<h2 id="level-2-pick-a-uid-with-user-100-xp">Level 2: Pick a uid with --user (+100 XP)</h2>
+<p><code>--user</code> sets the uid and gid the process runs as, and anything it creates gets those numbers:</p>
+<pre tabindex="0" aria-label="bash code or terminal block 8"><code class="language-bash" data-language="bash">docker run --rm --user 1000:1000 -v nr-demo:/work alpine:3.20 \
+  sh -c 'mkdir -p /work/build &amp;&amp; echo bundle &gt; /work/build/app.js'
+docker run --rm -v nr-demo:/work alpine:3.20 ls -ln /work/build
+docker run --rm --user 1000:1000 -v nr-demo:/work alpine:3.20 \
+  rm -rf /work/build &amp;&amp; echo cleaned
+</code></pre>
+<pre tabindex="0" aria-label="text code or terminal block 9"><code class="language-text" data-language="text">total 4
+-rw-r--r--    1 1000     1000             7 Nov 27 23:29 app.js
+cleaned
+</code></pre>
+<p>The image has no user with uid 1000 and doesn't need one. The kernel checks numbers, so ownership just works.</p>
+<h2 id="level-3-stop-hardcoding-1000-100-xp">Level 3: Stop hardcoding 1000 (+100 XP)</h2>
+<p>1000 is wrong the first time someone with a different uid runs your build, so let the shell fill it in. On my Mac, <code>echo "$(id -u):$(id -g)"</code> prints <code>501:20</code>, and most Linux desktops print <code>1000:1000</code>. In a real project it looks like this:</p>
+<pre tabindex="0" aria-label="bash code or terminal block 10"><code class="language-bash" data-language="bash">docker run --rm --user "$(id -u):$(id -g)" \
+  -v "$PWD":/src -w /src node:22-alpine npm run build
+</code></pre>
+<p>Now the files belong to whoever ran the build. Bank it when <code>docker run --rm --user "$(id -u):$(id -g)" alpine:3.20 id -u</code> prints the same number as <code>id -u</code> on your machine.</p>
+<h3 id="side-quest-docker-compose-50-xp">Side quest: Docker Compose (+50 XP)</h3>
+<p>Start with the obvious move and put the shell trick straight into <code>compose.yaml</code>:</p>
+<pre tabindex="0" aria-label="yaml code or terminal block 11"><code class="language-yaml" data-language="yaml">services:
+  build:
+    image: alpine:3.20
+    user: "$(id -u):$(id -g)"
+    command: id
+</code></pre>
+<pre tabindex="0" aria-label="bash code or terminal block 12"><code class="language-bash" data-language="bash">docker compose run --rm build
+</code></pre>
+<pre tabindex="0" aria-label="text code or terminal block 13"><code class="language-text" data-language="text">Error response from daemon: unable to find user $(id -u): no matching entries in passwd file
+</code></pre>
+<p>(I trimmed Compose's progress lines here and in the next run.) Compose passed the text through untouched. It expands <code>${VARIABLES}</code>, not shell commands, so hand it the value from outside. Swap the file for this one:</p>
+<pre tabindex="0" aria-label="yaml code or terminal block 14"><code class="language-yaml" data-language="yaml">services:
+  build:
+    image: alpine:3.20
+    user: "${CURRENT_UID:-1000:1000}"
+    volumes:
+      - nr-demo:/work
+    command: sh -c 'mkdir -p /work/build &amp;&amp; echo bundle &gt; /work/build/app.js &amp;&amp; ls -ln /work/build'
+volumes:
+  nr-demo:
+    external: true
+</code></pre>
+<pre tabindex="0" aria-label="bash code or terminal block 15"><code class="language-bash" data-language="bash">docker compose run --rm build
+CURRENT_UID=4242:4242 docker compose config | grep user
+</code></pre>
+<pre tabindex="0" aria-label="text code or terminal block 16"><code class="language-text" data-language="text">total 4
+-rw-r--r--    1 1000     1000             7 Nov 27 23:29 app.js
+    user: 4242:4242
+</code></pre>
+<p>No variable, so Compose used the fallback after <code>:-</code> (it also kicks in when the variable is empty). Set one and it swaps right in. The fallback is still a hardcoded 1000, so in a real project you'd run <code>CURRENT_UID="$(id -u):$(id -g)" docker compose up</code>.</p>
+<h2 id="level-4-dodge-the-traps-100-xp">Level 4: Dodge the traps (+100 XP)</h2>
+<p>Pick a uid that has no line in the image's <code>/etc/passwd</code> and a few things break:</p>
+<pre tabindex="0" aria-label="bash code or terminal block 17"><code class="language-bash" data-language="bash">docker run --rm --user 4242:4242 alpine:3.20 sh -c 'id; whoami; echo HOME=$HOME'
+docker run --rm --user 4242 alpine:3.20 id
+</code></pre>
+<pre tabindex="0" aria-label="text code or terminal block 18"><code class="language-text" data-language="text">uid=4242 gid=4242 groups=4242
+whoami: unknown uid 4242
+HOME=/
+uid=4242 gid=0(root) groups=0(root)
+</code></pre>
+<ul>
+<li><strong>No name.</strong> Anything that asks for a username errors out, like <code>whoami</code> just did.</li>
+<li><strong>No home.</strong> <code>HOME</code> falls back to <code>/</code>, which 4242 can't write to, so CLIs and package managers that keep caches in <code>$HOME</code> fail in confusing ways.</li>
+<li><strong>Root's group.</strong> Pass only a uid (<code>--user 4242</code>) and you land in group 0, which is root's group. Pass both numbers every time.</li>
+</ul>
+<p>The quick fix for the home trap is to hand it one:</p>
+<pre tabindex="0" aria-label="bash code or terminal block 19"><code class="language-bash" data-language="bash">docker run --rm --user 4242:4242 -e HOME=/tmp alpine:3.20 \
+  sh -c 'echo HOME=$HOME &amp;&amp; touch ~/.cache-probe &amp;&amp; ls -ln ~/.cache-probe'
+</code></pre>
+<pre tabindex="0" aria-label="text code or terminal block 20"><code class="language-text" data-language="text">HOME=/tmp
+-rw-r--r--    1 4242     4242             0 Nov 27 23:29 /tmp/.cache-probe
+</code></pre>
+<h2 id="level-5-bake-it-into-the-image-100-xp">Level 5: Bake it into the image (+100 XP)</h2>
+<p><code>--user</code> fixes one run. For an image other people run, create a real user and switch to it, so the image never starts as root. Save this as <code>Dockerfile</code>:</p>
+<pre tabindex="0" aria-label="dockerfile code or terminal block 21"><code class="language-dockerfile" data-language="dockerfile">FROM alpine:3.20
+RUN addgroup -g 10001 app &amp;&amp; adduser -D -u 10001 -G app app
+USER 10001:10001
+WORKDIR /home/app
+CMD ["sh", "-c", "id &amp;&amp; whoami &amp;&amp; echo HOME=$HOME"]
+</code></pre>
+<p>Build it and run it:</p>
+<pre tabindex="0" aria-label="bash code or terminal block 22"><code class="language-bash" data-language="bash">docker build -q -t nr-user-demo .
+docker run --rm nr-user-demo
+</code></pre>
+<pre tabindex="0" aria-label="text code or terminal block 23"><code class="language-text" data-language="text">sha256:82c95a3e57bad2c0276d3dfcd7cab4483d42634e12e1d5d0d99d95c5cac5f96f
+uid=10001(app) gid=10001(app) groups=10001(app)
+app
+HOME=/home/app
+</code></pre>
+<p>Your hash will differ.</p>
+<ul>
+<li><strong>Why 10001?</strong> It won't line up with a real account on the host.</li>
+<li><strong>Why numbers in <code>USER</code> instead of <code>app</code>?</strong> Kubernetes' <code>runAsNonRoot</code> check can only verify a numeric user.</li>
+<li><strong>Building into a mounted repo?</strong> Pass <code>--user "$(id -u):$(id -g)"</code> anyway, because it overrides <code>USER</code>. Your uid isn't in the image's passwd file, so bring <code>-e HOME=/tmp</code> from Level 4 too.</li>
+</ul>
+<h2 id="boss-fight-root-in-a-container">Boss fight: Root in a container</h2>
+<p>The tutorial said container root is root to the host's kernel. Give it the wrong mount and that bites:</p>
+<pre tabindex="0" aria-label="bash code or terminal block 24"><code class="language-bash" data-language="bash">docker run --rm -v /etc:/host-etc:ro alpine:3.20 \
+  sh -c 'id -u &amp;&amp; wc -l /host-etc/shadow'
+docker run --rm --user 1000:1000 -v /etc:/host-etc:ro alpine:3.20 \
+  sh -c 'id -u &amp;&amp; wc -l /host-etc/shadow'
+</code></pre>
+<pre tabindex="0" aria-label="text code or terminal block 25"><code class="language-text" data-language="text">0
+26 /host-etc/shadow
+1000
+wc: /host-etc/shadow: Permission denied
+</code></pre>
+<p>As root, the container could read the Docker host's password-hash file. On my Mac the Docker host is Colima's Linux VM; on Docker Desktop this mount may not reach a Linux <code>/etc</code> at all. I only counted the lines, and an attacker wouldn't stop there. As 1000, the kernel said no.</p>
+<p>Mounts aren't the only risk. The classic container escape, <a href="https://nvd.nist.gov/vuln/detail/CVE-2019-5736" target="_blank" rel="nofollow noopener noreferrer">CVE-2019-5736<span class="sr-only"> opens in a new tab</span></a> in runc (Docker before 18.09.2), let root inside a container overwrite the host's runc binary and come out as root on the host. A non-root process can't pull that off, as long as it has no setuid way back to root. That's what the second power-up below is for.</p>
+<p><strong>Power-ups:</strong></p>
+<ul>
+<li><code>--cap-drop ALL</code> drops every Linux capability Docker would otherwise grant.</li>
+<li><code>--security-opt no-new-privileges</code> stops setuid binaries from gaining privileges.</li>
+<li><a href="https://docs.docker.com/engine/security/rootless/" target="_blank" rel="nofollow noopener noreferrer">Rootless mode<span class="sr-only"> opens in a new tab</span></a> runs the Docker daemon and its containers as a normal user.</li>
+<li><a href="https://docs.docker.com/engine/security/userns-remap/" target="_blank" rel="nofollow noopener noreferrer">User namespace remapping<span class="sr-only"> opens in a new tab</span></a> maps container root to an unprivileged uid range on the host.</li>
+</ul>
+<p>Equip the first two and check what changed:</p>
+<pre tabindex="0" aria-label="bash code or terminal block 26"><code class="language-bash" data-language="bash">docker run --rm --user 1000:1000 alpine:3.20 \
+  grep -E 'CapBnd|NoNewPrivs' /proc/self/status
+docker run --rm --user 1000:1000 --cap-drop ALL \
+  --security-opt no-new-privileges alpine:3.20 \
+  grep -E 'CapBnd|NoNewPrivs' /proc/self/status
+</code></pre>
+<pre tabindex="0" aria-label="text code or terminal block 27"><code class="language-text" data-language="text">CapBnd:	00000000a80425fb
+NoNewPrivs:	0
+CapBnd:	0000000000000000
+NoNewPrivs:	1
+</code></pre>
+<p>No capabilities left, and no way to gain new privileges. These stack on top of a non-root user and don't replace it. Root with every capability dropped still owns that shadow file:</p>
+<pre tabindex="0" aria-label="bash code or terminal block 28"><code class="language-bash" data-language="bash">docker run --rm --cap-drop ALL -v /etc:/host-etc:ro alpine:3.20 \
+  sh -c 'id -u &amp;&amp; wc -l /host-etc/shadow'
+</code></pre>
+<pre tabindex="0" aria-label="text code or terminal block 29"><code class="language-text" data-language="text">0
+26 /host-etc/shadow
+</code></pre>
+<h3 id="clean-up-the-arena">Clean up the arena</h3>
+<pre tabindex="0" aria-label="bash code or terminal block 30"><code class="language-bash" data-language="bash">docker compose down
+docker volume rm nr-demo
+docker rmi nr-user-demo
+</code></pre>
+<h2 id="checkpoint-quiz-50-xp-each">Checkpoint quiz (+50 XP each)</h2>
+<p>Answer before you peek, and only count the ones you got first try.</p>
+<p><strong>1. CI fails on <code>git clean</code> right after a Docker build. What's the likely cause?</strong></p>
+<details><summary>Show answer</summary><p>The container ran as root and left root-owned folders in the mounted repo (Level 1). Run the build with <code>--user "$(id -u):$(id -g)"</code> (Levels 2 and 3).</p>
+</details>
+<p><strong>2. You run with <code>--user 4242:4242</code> and a CLI crashes while writing its cache. Why?</strong></p>
+<details><summary>Show answer</summary><p>4242 has no passwd entry, so <code>HOME</code> is <code>/</code> and isn't writable (Level 4). Set <code>-e HOME=/tmp</code>, or drop <code>--user</code> and let the image's own user run (Level 5).</p>
+</details>
+<p><strong>3. Does the container need your username for <code>--user</code> to work?</strong></p>
+<details><summary>Show answer</summary><p>No. The kernel only uses numbers, so a uid and gid are enough (Level 2). Pass both, or you end up in root's group (Level 4).</p>
+</details>
+<p><strong>4. Which fix protects everyone who runs your image, not just you?</strong></p>
+<details><summary>Show answer</summary><p>A <code>USER</code> line in the Dockerfile (Level 5). <code>--user</code> only covers the run you type it into.</p>
+</details>
+<h2 id="final-score">Final score</h2>
+<p>Five levels (500), the side quest (50) and the quiz (200) add up to 750 XP. 600 or more means you're ready to ship non-root images. Under 600, replay the levels your missed answers point to.</p>
+<h2 id="credits">Credits</h2>
+<p>Inspired by Lucas Wilson-Richter's <a href="https://lucasrichter.id.au/articles/20/running-a-docker-container-as-a-non-root-user.html" target="_blank" rel="nofollow noopener noreferrer">Running a Docker container as a non root user<span class="sr-only"> opens in a new tab</span></a>, first written in 2018 for the Redbubble engineering blog. The level order follows his post. The commands, outputs, image-level fix and security angle are new.</p>2e:["$","div",null,{"className":"article-layout shell","children":[["$","aside",null,{"className":"article-context","aria-label":"Article context","data-motion":"fade","children":[["$","$L33",null,{"headings":[{"id":"tutorial-who-am-i-in-there","label":"Tutorial: Who am I in there?"},{"id":"level-1-meet-the-bug-100-xp","label":"Level 1: Meet the bug (+100 XP)"},{"id":"level-2-pick-a-uid-with-user-100-xp","label":"Level 2: Pick a uid with --user (+100 XP)"},{"id":"level-3-stop-hardcoding-1000-100-xp","label":"Level 3: Stop hardcoding 1000 (+100 XP)"},{"id":"level-4-dodge-the-traps-100-xp","label":"Level 4: Dodge the traps (+100 XP)"},{"id":"level-5-bake-it-into-the-image-100-xp","label":"Level 5: Bake it into the image (+100 XP)"},{"id":"boss-fight-root-in-a-container","label":"Boss fight: Root in a container"},{"id":"checkpoint-quiz-50-xp-each","label":"Checkpoint quiz (+50 XP each)"},{"id":"final-score","label":"Final score"},{"id":"credits","label":"Credits"}]}],null,[["$","div","lab-safety-0",{"className":"article-review-note article-review-lab-safety","children":[["$","span",null,{"children":"Real commands, throwaway containers"}],["$","p",null,{"children":"Every output was captured on Docker 29, running the post's commands in order against a named volume and throwaway Alpine containers. The host-mount example only counts lines in the Docker host's shadow file; it never prints its contents."}],null]}],["$","div","source-context-1",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Inspired by an earlier article"}],["$","p",null,{"children":"Inspired by Lucas Wilson-Richter's 2018 Redbubble post on running Docker containers as a non-root user, credited at the end. The level order follows his post; the commands, outputs, image-level fix and security angle are new."}],null]}]]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$34"}}]]}]
+2f:["$","section",null,{"className":"article-thread shell","aria-labelledby":"article-thread-title","children":[["$","header",null,{"className":"article-thread-heading","children":[["$","p",null,{"className":"section-kicker","children":"Further reading"}],["$","h2",null,{"id":"article-thread-title","children":"Evidence connected to this article."}]]}],["$","nav",null,{"aria-label":"Evidence connected to this article","children":["$","ol",null,{"className":"article-thread-list","role":"list","children":[["$","li","Writing collection-/writing/?category=engineering#writing-search-title",{"children":["$","$La",null,{"href":"/writing/?category=engineering#writing-search-title","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"01"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Writing collection"}],["$","strong",null,{"children":"Security engineering"}],["$","span",null,{"children":"Return to this filtered collection in the Writing Finder."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Writing-/writing/kamehunt-llm-assisted-variant-analysis",{"children":["$","$La",null,{"href":"/writing/kamehunt-llm-assisted-variant-analysis","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"02"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Writing"}],["$","strong",null,{"children":"Building kameHunt: LLM-Assisted Variant Analysis for CVE Research"}],["$","span",null,{"children":"From the Project notes series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Writing-/writing/building-a-pci-dss-segmentation-test-runner",{"children":["$","$La",null,{"href":"/writing/building-a-pci-dss-segmentation-test-runner","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"03"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Writing"}],["$","strong",null,{"children":"Building seg-test: A PCI DSS Segmentation Evidence Runner"}],["$","span",null,{"children":"From the Project notes series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}]]}]}],["$","a",null,{"className":"article-inline-top","href":"#main-content","children":["Back to article start ",["$","span",null,{"aria-hidden":"true","children":"↑"}]]}]]}]
+30:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$La",null,{"className":"brand footer-brand","href":"/","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$La","Projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$La","Research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$La","Writing",{"href":"/writing","prefetch":false,"children":"Writing"}],["$","$La","Services",{"href":"/services","prefetch":false,"children":"Services"}],["$","$La","Contact",{"href":"/contact","prefetch":false,"children":"Contact"}],["$","$La","Policies",{"href":"/policies","prefetch":false,"children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":"© 2026 Abdullah Kareem"}]}]]}]
+35:T564,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://cyberkareem.com/writing/run-docker-as-non-root-five-level-speedrun/#article","headline":"Run Docker as Non-Root: A Five-Level Speedrun","description":"A hands-on speedrun through running containers as a normal user: fix root-owned build files, dodge the no-name and no-home traps, bake a user into the image, and see why root inside a container still matters for security.","url":"https://cyberkareem.com/writing/run-docker-as-non-root-five-level-speedrun/","datePublished":"2026-11-28T00:00:00.000Z","dateModified":"2026-11-28T00:00:00.000Z","wordCount":1734,"articleSection":"Security engineering","author":{"@id":"https://cyberkareem.com/#person"},"publisher":{"@id":"https://cyberkareem.com/#person"},"image":"https://cyberkareem.com/social/v2/writing/run-docker-as-non-root-five-level-speedrun.png","mainEntityOfPage":"https://cyberkareem.com/writing/run-docker-as-non-root-five-level-speedrun/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cyberkareem.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://cyberkareem.com/writing/"},{"@type":"ListItem","position":3,"name":"Run Docker as Non-Root: A Five-Level Speedrun","item":"https://cyberkareem.com/writing/run-docker-as-non-root-five-level-speedrun/"}]}]}31:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$35"}}]
+27:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f0efec"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]
+24:null
+2a:[["$","title","0",{"children":"Run Docker as Non-Root: A Five-Level Speedrun | CyberKareem"}],["$","meta","1",{"name":"description","content":"A hands-on speedrun through running containers as a normal user: fix root-owned build files, dodge the no-name and no-home traps, bake a user into the."}],["$","meta","2",{"name":"application-name","content":"CyberKareem"}],["$","link","3",{"rel":"author","href":"https://cyberkareem.com"}],["$","meta","4",{"name":"author","content":"Abdullah Kareem"}],["$","link","5",{"rel":"manifest","href":"/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","6",{"name":"keywords","content":"CyberKareem,Abdullah Kareem,security researcher,penetration tester,CVE researcher,offensive security,responsible disclosure,web application penetration testing,API security assessment,mobile application security,cloud security review,AWS security assessment,Azure security assessment,Google Cloud security assessment,application security consulting,smart contract security review"}],["$","meta","7",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"Abdullah Kareem"}],["$","meta","9",{"name":"publisher","content":"CyberKareem"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","link","11",{"rel":"canonical","href":"https://cyberkareem.com/writing/run-docker-as-non-root-five-level-speedrun/"}],["$","meta","12",{"property":"og:title","content":"Run Docker as Non-Root: A Five-Level Speedrun"}],["$","meta","13",{"property":"og:description","content":"A hands-on speedrun through running containers as a normal user: fix root-owned build files, dodge the no-name and no-home traps, bake a user into the."}],["$","meta","14",{"property":"og:url","content":"https://cyberkareem.com/writing/run-docker-as-non-root-five-level-speedrun/"}],["$","meta","15",{"property":"og:site_name","content":"CyberKareem"}],["$","meta","16",{"property":"og:locale","content":"en_US"}],["$","meta","17",{"property":"og:image","content":"https://cyberkareem.com/social/v2/writing/run-docker-as-non-root-five-level-speedrun.png"}],["$","meta","18",{"property":"og:image:secure_url","content":"https://cyberkareem.com/social/v2/writing/run-docker-as-non-root-five-level-speedrun.png"}],["$","meta","19",{"property":"og:image:type","content":"image/png"}],["$","meta","20",{"property":"og:image:width","content":"1200"}],["$","meta","21",{"property":"og:image:height","content":"630"}],["$","meta","22",{"property":"og:image:alt","content":"Run Docker as Non-Root: A Five-Level Speedrun | Security engineering by CyberKareem"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2026-11-28T00:00:00.000Z"}],["$","meta","25",{"property":"article:modified_time","content":"2026-11-28T00:00:00.000Z"}],["$","meta","26",{"property":"article:author","content":"https://cyberkareem.com"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:creator","content":"@CyberKareem"}],["$","meta","29",{"name":"twitter:title","content":"Run Docker as Non-Root: A Five-Level Speedrun"}],["$","meta","30",{"name":"twitter:description","content":"A hands-on speedrun through running containers as a normal user: fix root-owned build files, dodge the no-name and no-home traps, bake a user into the."}],["$","meta","31",{"name":"twitter:image","content":"https://cyberkareem.com/social/v2/writing/run-docker-as-non-root-five-level-speedrun.png"}],["$","meta","32",{"name":"twitter:image:alt","content":"Run Docker as Non-Root: A Five-Level Speedrun | Security engineering by CyberKareem"}],["$","meta","33",{"name":"twitter:image:width","content":"1200"}],["$","meta","34",{"name":"twitter:image:height","content":"630"}],["$","link","35",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"32x32"}],["$","link","36",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],"$L36","$L37","$L38","$L39"]
+3a:I[6869,[],"IconMark"]
+36:["$","link","37",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}]
+37:["$","link","38",{"rel":"icon","href":"/icon-512.png","type":"image/png","sizes":"512x512"}]
+38:["$","link","39",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}]
+39:["$","$L3a","40",{}]

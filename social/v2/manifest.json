@@ -829,6 +829,13 @@
       "src": "/social/v2/writing/installing-the-metasploit-framework-on-ubuntu.png"
     },
     {
+      "slug": "run-docker-as-non-root-five-level-speedrun",
+      "title": "Run Docker as Non-Root: A Five-Level Speedrun",
+      "summary": "A hands-on speedrun through running containers as a normal user: fix root-owned build files, dodge the…",
+      "category": "Security engineering",
+      "src": "/social/v2/writing/run-docker-as-non-root-five-level-speedrun.png"
+    },
+    {
       "slug": "kamehunt-llm-assisted-variant-analysis",
       "title": "Building kameHunt: LLM-Assisted Variant Analysis for CVE Research",
       "summary": "kameHunt hunts the shape of a known bug across public source code, then validates and ranks the…",

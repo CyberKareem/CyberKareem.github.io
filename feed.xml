@@ -5,8 +5,16 @@
     <link>https://cyberkareem.com/writing/</link>
     <description>Security research, engineering notes, certification reviews, and authorized-lab walkthroughs by Abdullah Kareem.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Sep 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://cyberkareem.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Run Docker as Non-Root: A Five-Level Speedrun</title>
+      <link>https://cyberkareem.com/writing/run-docker-as-non-root-five-level-speedrun/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/run-docker-as-non-root-five-level-speedrun/</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Security engineering</category>
+      <description>A hands-on speedrun through running containers as a normal user: fix root-owned build files, dodge the no-name and no-home traps, bake a user into the image, and see why root inside a container still matters for security.</description>
+    </item>
     <item>
       <title>CVE-2026-78865: Missing Authorization in django-crm User Transfer Grants Superoperator Rights</title>
       <link>https://cyberkareem.com/writing/cve-2026-78865-django-crm-user-transfer-privilege-escalation/</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 09 Aug 2026 00:00:00 GMT</pubDate>
       <category>CVE case study</category>
       <description>GiveWP stored a phone value from a public donation flow and rendered it without output encoding in the privileged donation-detail view. Version 4.16.5.1 escapes that value at the HTML sink.</description>
-    </item>
-    <item>
-      <title>CVE-2026-66696: A Caller-Controlled Kadence Library Host Received Stored License Data</title>
-      <link>https://cyberkareem.com/writing/cve-2026-66696-kadence-blocks-license-data-exposure/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-66696-kadence-blocks-license-data-exposure/</guid>
-      <pubDate>Sun, 09 Aug 2026 00:00:00 GMT</pubDate>
-      <category>CVE case study</category>
-      <description>Kadence Blocks allowed a contributor to choose a library request host while the server attached its stored Kadence license key and email. Version 3.7.8.1 restricts library destinations and scopes credentials to Kadence hosts.</description>
     </item>
   </channel>
 </rss>

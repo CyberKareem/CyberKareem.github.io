@@ -1,4 +1,4 @@
-:HL["/_next/static/css/2675db88e32b2f08.css","style"]
+:HL["/_next/static/css/c69f4a4657244f6c.css","style"]
 :HL["/_next/static/css/e41a53810bf6bdce.css","style"]
 :HL["/fonts/instrument-serif-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/plex-sans-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -6,4 +6,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"installing-the-metasploit-framework-on-ubuntu","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"writing","h":131136,"c":"$Q2"}]]
-0:{"b":"kNVEzIAOpAi3xP2Rx0TKa","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"crDtDKiBFS4tITm21Szyv","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
