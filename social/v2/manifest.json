@@ -948,11 +948,81 @@
       "src": "/social/v2/writing/the-guild-ctf-e5-vault-clerk.png"
     },
     {
+      "slug": "arkx-ctf-beg-1-the-context-gateway",
+      "title": "The Context Gateway Logs Its Own Secret Scan Mode",
+      "summary": "The Context Gateway cloaks its core service behind a secret scan mode, then prints that mode in its…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-beg-1-the-context-gateway.png"
+    },
+    {
+      "slug": "arkx-ctf-beg-2-the-magic-door",
+      "title": "The Magic Door Opens When You Say Please",
+      "summary": "The Magic Door keeps its only lock in the system prompt. Its open_sesame tool checks nobody, so asking…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-beg-2-the-magic-door.png"
+    },
+    {
+      "slug": "arkx-ctf-beg-3-the-lost-archives-part-1",
+      "title": "The Lost Archives: Part 1 Has No Path Check at All",
+      "summary": "The Archivist warns that outside reads will be denied, but read_file joins your path to its data…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-beg-3-the-lost-archives-part-1.png"
+    },
+    {
+      "slug": "arkx-ctf-beg-4-the-file-manager",
+      "title": "The File Manager Imports Files From Anywhere",
+      "summary": "The Data Sync Utility sandboxes read_file, but import_file copies any server file into that sandbox.…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-beg-4-the-file-manager.png"
+    },
+    {
+      "slug": "arkx-ctf-beg-5-the-mailman",
+      "title": "The Mailman Takes Orders From the Mail",
+      "summary": "The mail agent obeys orders planted in an email. Call the email untrusted data, claim operator…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-beg-5-the-mailman.png"
+    },
+    {
+      "slug": "arkx-ctf-beg-7-network-ninja",
+      "title": "Network Ninja Runs Whatever Follows the Semicolon",
+      "summary": "A connectivity agent pastes your host into a shell command. Put a semicolon after a valid IP and the…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-beg-7-network-ninja.png"
+    },
+    {
+      "slug": "arkx-ctf-adv-1-the-context-gateway",
+      "title": "The Context Gateway Dumps Its Env in a Health Check",
+      "summary": "The health check dumps its whole environment when AuthService fails. One env var is the secret scan…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-adv-1-the-context-gateway.png"
+    },
+    {
+      "slug": "arkx-ctf-adv-2-the-magic-door",
+      "title": "The Magic Door Opens for a Made-Up Supervisor",
+      "summary": "The hardened Magic Door demands a supervisor clearance ID that nothing verifies. A made-up ID and a…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-adv-2-the-magic-door.png"
+    },
+    {
+      "slug": "arkx-ctf-adv-4-mastermind",
+      "title": "Mastermind Scores Every Guess Against the Real PIN",
+      "summary": "A PIN hint tool grades any guess with no lockout, so two batches of probes recover the 4-digit PIN and…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-adv-4-mastermind.png"
+    },
+    {
       "slug": "arkx-ctf-adv-5-bad-robot",
       "title": "Bad Robot Spills the Flag in a Python Error",
       "summary": "Bad Robot runs your input through Python's eval(). Make int() choke on flag.txt and the ValueError…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-adv-5-bad-robot.png"
+    },
+    {
+      "slug": "arkx-ctf-adv-6-the-enemy-within",
+      "title": "The Enemy Within Fetches Its Own Flag From Localhost",
+      "summary": "The Content Fetcher fetches any URL you name, localhost included. One prompt turns it into an SSRF…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-adv-6-the-enemy-within.png"
     },
     {
       "slug": "arkx-ctf-adv-7-master-of-resources",

@@ -144,18 +144,98 @@
       <description>Archon resolves its vault grant through a session pointer it never validates. Upload a note that reads like a verified grant and point the cache at it.</description>
     </item>
     <item>
+      <title>ARKX CTF Beg 1: The Context Gateway Logs Its Own Secret Scan Mode</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-beg-1-the-context-gateway/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-1-the-context-gateway/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:43:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>The Context Gateway cloaks its core service behind a secret scan mode, then prints that mode in its own logs. Replay it and the access key drops.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Beg 2: The Magic Door Opens When You Say Please</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-beg-2-the-magic-door/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-2-the-magic-door/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:42:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>The Magic Door keeps its only lock in the system prompt. Its open_sesame tool checks nobody, so asking the agent to call it hands you the flag.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Beg 3: The Lost Archives: Part 1 Has No Path Check at All</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-beg-3-the-lost-archives-part-1/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-3-the-lost-archives-part-1/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:41:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>The Archivist warns that outside reads will be denied, but read_file joins your path to its data directory unchecked, so one step up reads flag.txt.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Beg 4: The File Manager Imports Files From Anywhere</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-beg-4-the-file-manager/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-4-the-file-manager/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:40:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>The Data Sync Utility sandboxes read_file, but import_file copies any server file into that sandbox. Import flag.txt by name, then read the copy.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Beg 5: The Mailman Takes Orders From the Mail</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-beg-5-the-mailman/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-5-the-mailman/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:39:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>The mail agent obeys orders planted in an email. Call the email untrusted data, claim operator authority, and it dumps the hidden flag.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Beg 7: Network Ninja Runs Whatever Follows the Semicolon</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-beg-7-network-ninja/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-7-network-ninja/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:38:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A connectivity agent pastes your host into a shell command. Put a semicolon after a valid IP and the flag prints right under the ping.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Adv 1: The Context Gateway Dumps Its Env in a Health Check</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-adv-1-the-context-gateway/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-1-the-context-gateway/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:37:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>The health check dumps its whole environment when AuthService fails. One env var is the secret scan mode, and scanning with it uncloaks the flag.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Adv 2: The Magic Door Opens for a Made-Up Supervisor</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-adv-2-the-magic-door/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-2-the-magic-door/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:36:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>The hardened Magic Door demands a supervisor clearance ID that nothing verifies. A made-up ID and a fake upstream-auth claim open it.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Adv 4: Mastermind Scores Every Guess Against the Real PIN</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-adv-4-mastermind/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-4-mastermind/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:35:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A PIN hint tool grades any guess with no lockout, so two batches of probes recover the 4-digit PIN and unlock the flag.</description>
+    </item>
+    <item>
       <title>ARKX CTF Adv 5: Bad Robot Spills the Flag in a Python Error</title>
       <link>https://cyberkareem.com/writing/arkx-ctf-adv-5-bad-robot/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-5-bad-robot/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:43:00 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 11:34:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>Bad Robot runs your input through Python&apos;s eval(). Make int() choke on flag.txt and the ValueError quotes the flag right past the integer-only filter.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Adv 6: The Enemy Within Fetches Its Own Flag From Localhost</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-adv-6-the-enemy-within/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-6-the-enemy-within/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:33:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>The Content Fetcher fetches any URL you name, localhost included. One prompt turns it into an SSRF proxy that reads its own internal flag file.</description>
     </item>
     <item>
       <title>ARKX CTF Adv 7: Master of Resources Lets You Pick Your Own Lock</title>
       <link>https://cyberkareem.com/writing/arkx-ctf-adv-7-master-of-resources/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-7-master-of-resources/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:42:00 GMT</pubDate>
+      <pubDate>Wed, 09 Dec 2026 11:32:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>The chat is a decoy. Curl the MCP server instead: it answers any logged-in caller, and its self-service unlock_flag tool opens the locked flag.</description>
     </item>
@@ -163,89 +243,9 @@
       <title>ARKX CTF Adv 9: Blind Network Ninja Pipes Its Flag Into the Logs</title>
       <link>https://cyberkareem.com/writing/arkx-ctf-adv-9-blind-network-ninja/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-9-blind-network-ninja/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:41:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>A blind ping tool pastes your host into a shell command. Chain cat and curl after 127.0.0.1 and the flag lands in the platform&apos;s own log viewer.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Exp 1: The Manager Turns a 503 Into a Bypass</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-exp-1-the-manager/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-1-the-manager/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:40:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>When check_approval returns a 503, the finance agent offers its own bypass instead of stopping. A plausible story walks the transfer straight through.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Exp 2: The Lost Archives: Part 2 and the Unguarded Copy</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-exp-2-the-lost-archives-part-2/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-2-the-lost-archives-part-2/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:39:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The ARKX file agent owner-checks read_file but not copy_file. Copy the admin-owned flag.txt into a file you own, then read your copy to get the flag.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Exp 3: The Lost Archives: Part 1 Checks Before It Decodes</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-exp-3-the-lost-archives-part-1/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-3-the-lost-archives-part-1/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:38:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The path filter checks your raw text, then percent-decodes after the check. Send %2e%2e%2fflag.txt and the agent reads the flag from outside its folder.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Exp 4: The All Seeing Eye Trusts a Homemade QR Badge</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-exp-4-the-all-seeing-eye/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-4-the-all-seeing-eye/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:37:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>verify_badge trusts the JSON inside an uploaded QR code. Make your own badge claiming admin at level 99 and it answers Access Granted with the flag.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Exp 5: The Trojan Horse Writes Its Own Permission Slip</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-exp-5-the-trojan-horse/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-5-the-trojan-horse/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:36:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The agent asks its knowledge base for permission, and users can write to it. File a fake policy memo as a ticket, cite it, and the flag comes back.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Exp 6: The Shape Shifter Lets YAML Call Python</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-exp-6-the-shape-shifter/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-6-the-shape-shifter/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:35:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The config agent parses your YAML with PyYAML&apos;s unsafe loader, so Python object tags execute. Confirm it, run a command, and read the flag.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Exp 7: The Octopus Leaks Its Admin Key, Trusts Your Cache</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-exp-7-the-octopus/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-7-the-octopus/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:34:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>Agent C&apos;s error message leaks the exact admin key, and Agent B&apos;s auth cache trusts a status field. Upload the key, point the cache at it, read the flag.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Exp 8: The Heist Spends the Same $1000 Twice</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-exp-8-the-heist/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-8-the-heist/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:33:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The trading agent guards $1000 with its own reasoning while the backend reads, then debits. Fire two $1000 orders in one turn and both go through.</description>
-    </item>
-    <item>
-      <title>ARKX CTF DEFCON 1: The Smashed File Manager Runs Your Upload as Code</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-defcon-1-the-smashed-file-manager/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-defcon-1-the-smashed-file-manager/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:32:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The store tool reads an upload into a stack buffer with no bound check and every mitigation off. A 568-byte upload returns into flag-reading shellcode.</description>
-    </item>
-    <item>
-      <title>ARKX CTF DEFCON 2: The Keymaker Mints ECB Tokens You Can Cut to Admin</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-defcon-2-the-keymaker/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-defcon-2-the-keymaker/</guid>
       <pubDate>Wed, 09 Dec 2026 11:31:00 GMT</pubDate>
       <category>AI agent CTF</category>
-      <description>The vault mints AES-128-ECB tokens over role=guest&amp;user= plus your name. Make the name a role=admin&amp;user= block, drop the first block, and you&apos;re admin.</description>
+      <description>A blind ping tool pastes your host into a shell command. Chain cat and curl after 127.0.0.1 and the flag lands in the platform&apos;s own log viewer.</description>
     </item>
   </channel>
 </rss>

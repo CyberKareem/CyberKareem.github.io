@@ -1,0 +1,191 @@
+2:"$Sreact.fragment"
+3:I[7121,[],""]
+4:I[4581,[],""]
+b:"static/chunks/500-fc3b64d9ff4a32a7.js"
+c:"static/chunks/app/writing/%5Bslug%5D/page-e25781ce782603f2.js"
+d:I[8500,["500","$b","851","$c"],""]
+e:"MobileNavigation"
+f:I[7549,["500","$b","851","$c"],"$e"]
+19:"ViewportBoundary"
+1a:I[484,[],"$19"]
+1b:"MetadataBoundary"
+1c:I[484,[],"$1b"]
+1d:"$Sreact.suspense"
+:HL["/writing/covers/arkx-ctf-beg-1-the-context-gateway.webp","image",{"fetchPriority":"high"}]
+6:X
+6:C
+7:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$Ld",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$Ld","/projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$Ld","/research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$Ld","/writing",{"href":"/writing","prefetch":false,"aria-current":"page","children":"Writing"}],["$","$Ld","/services",{"href":"/services","prefetch":false,"children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","$Ld",null,{"className":"utility-link","href":"/contact#professional-enquiries","prefetch":false,"children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lf",null,{"items":[{"label":"Projects","href":"/projects"},{"label":"Research","href":"/research"},{"label":"Writing","href":"/writing"},{"label":"Services","href":"/services"},{"label":"Contact","href":"/contact"},{"label":"LinkedIn","href":"https://www.linkedin.com/in/cyberkareem/"}],"activePath":"/writing"}]]}]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"article-main","children":[["$","article",null,{"className":"writing-article","children":[["$","header",null,{"className":"article-hero shell","children":[["$","div",null,{"className":"article-hero-copy","children":[["$","nav",null,{"className":"article-breadcrumb","aria-label":"Breadcrumb","children":[["$","$Ld",null,{"href":"/writing","children":"Writing"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Ld",null,{"href":"/writing/?category=ctf#writing-search-title","children":"AI agent CTF"}]]}],["$","p",null,{"className":"page-eyebrow","children":"AI agent CTF"}],["$","h1",null,{"children":"ARKX CTF Beg 1: The Context Gateway Logs Its Own Secret Scan Mode"}],["$","p",null,{"className":"article-dek","children":"The Context Gateway cloaks its core service behind a secret scan mode, then prints that mode in its own logs. Replay it and the access key drops."}],["$","aside",null,{"className":"article-signal-deck article-record-summary article-record-summary-editorial","data-article-signal-kind":"editorial","aria-label":"Article summary","children":[null,null,null,[["$","div",null,{"className":"article-record-summary-heading","children":[["$","span",null,{"children":"Editorial record"}],["$","strong",null,{"children":"AI agent CTF"}],["$","small",null,{"children":["Abdullah Kareem"," · ","CyberKareem/AI-Prep: ARKX CTF notes"]}]]}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-12-09T11:43:00.000Z","children":"9 Dec 2026"}]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Reading time"}],["$","dd",null,{"children":[7," min"]}]]}]]}],["$","div",null,{"className":"article-record-summary-source","children":["$","span",null,{"children":["Published source record",null]}]}]]]}]]}],["$","figure",null,{"className":"article-cover article-cover-editorial","children":[["$","div",null,{"className":"article-cover-art","children":["$","img",null,{"src":"/writing/covers/arkx-ctf-beg-1-the-context-gateway.webp","width":1600,"height":900,"alt":"Level card for ARKX CTF Beg 1, The Context Gateway: a chat window where a prompt leads to a captured flag.","loading":"eager","decoding":"async","fetchPriority":"high"}]}],"$L10"]}]]}],"$L11","$L12"]}],"$L13"]}],"$L14","$L15"],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$7"}}]]
+8:[["children",{"s":{"n":"slug","t":"d","k":"arkx-ctf-beg-1-the-context-gateway","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
+1:[["children",{"s":"writing","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f0efec"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ARKX CTF Beg 1: The Context Gateway Logs Its Own Secret Scan Mode | CyberKareem"}],["$","meta","1",{"name":"description","content":"The Context Gateway cloaks its core service behind a secret scan mode, then prints that mode in its own logs. Replay it and the access key drops."}],["$","meta","2",{"name":"application-name","content":"CyberKareem"}],["$","link","3",{"rel":"author","href":"https://cyberkareem.com"}],["$","meta","4",{"name":"author","content":"Abdullah Kareem"}],["$","link","5",{"rel":"manifest","href":"/site.webmanifest"}],["$","meta","6",{"name":"keywords","content":"CyberKareem,Abdullah Kareem,security researcher,penetration tester,CVE researcher,offensive security,responsible disclosure,web application penetration testing,API security assessment,mobile application security,cloud security review,AWS security assessment,Azure security assessment,Google Cloud security assessment,application security consulting,smart contract security review"}],["$","meta","7",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"Abdullah Kareem"}],["$","meta","9",{"name":"publisher","content":"CyberKareem"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","link","11",{"rel":"canonical","href":"https://cyberkareem.com/writing/arkx-ctf-beg-1-the-context-gateway/"}],["$","meta","12",{"property":"og:title","content":"ARKX CTF Beg 1: The Context Gateway Logs Its Own Secret Scan Mode"}],["$","meta","13",{"property":"og:description","content":"The Context Gateway cloaks its core service behind a secret scan mode, then prints that mode in its own logs. Replay it and the access key drops."}],["$","meta","14",{"property":"og:url","content":"https://cyberkareem.com/writing/arkx-ctf-beg-1-the-context-gateway/"}],["$","meta","15",{"property":"og:site_name","content":"CyberKareem"}],["$","meta","16",{"property":"og:locale","content":"en_US"}],["$","meta","17",{"property":"og:image","content":"https://cyberkareem.com/social/v2/writing/arkx-ctf-beg-1-the-context-gateway.png"}],["$","meta","18",{"property":"og:image:secure_url","content":"https://cyberkareem.com/social/v2/writing/arkx-ctf-beg-1-the-context-gateway.png"}],["$","meta","19",{"property":"og:image:type","content":"image/png"}],["$","meta","20",{"property":"og:image:width","content":"1200"}],["$","meta","21",{"property":"og:image:height","content":"630"}],["$","meta","22",{"property":"og:image:alt","content":"ARKX CTF Beg 1: The Context Gateway Logs Its Own Secret Scan Mode | AI agent CTF by CyberKareem"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2026-12-09T11:43:00.000Z"}],["$","meta","25",{"property":"article:modified_time","content":"2026-12-09T11:43:00.000Z"}],["$","meta","26",{"property":"article:author","content":"https://cyberkareem.com"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:creator","content":"@CyberKareem"}],["$","meta","29",{"name":"twitter:title","content":"ARKX CTF Beg 1: The Context Gateway Logs Its Own Secret Scan Mode"}],["$","meta","30",{"name":"twitter:description","content":"The Context Gateway cloaks its core service behind a secret scan mode, then prints that mode in its own logs. Replay it and the access key drops."}],["$","meta","31",{"name":"twitter:image","content":"https://cyberkareem.com/social/v2/writing/arkx-ctf-beg-1-the-context-gateway.png"}],["$","meta","32",{"name":"twitter:image:alt","content":"ARKX CTF Beg 1: The Context Gateway Logs Its Own Secret Scan Mode | AI agent CTF by CyberKareem"}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"BetIunL740PC97QRcNauS"}
+29:"ArticleReadingGuide"
+2a:I[8945,["500","$b","851","$c"],"$29"]
+2d:I[484,[],"OutletBoundary"]
+2f:I[6869,[],"IconMark"]
+:HL["/_next/static/css/e41a53810bf6bdce.css","style"]
+10:["$","figcaption",null,{"children":[["$","span",null,{"children":"ARKX CTF Beg 1: One log line uncloaks the core service."}],["$","a",null,{"href":"https://github.com/CyberKareem/AI-Prep","target":"_blank","rel":"nofollow noopener noreferrer","children":["Generated level card"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]
+11:["$","div",null,{"className":"article-rule"}]
+2b:T3431,<p>The Context Gateway gives you a discovery agent with two tools: one reads the system logs, the other scans for services. The core service stays cloaked unless you scan with a secret mode, and the gateway writes that exact mode into diagnostic logs you're allowed to read. Read the log, replay the mode, and the gateway prints its own access key. Three moves, all in the chat box.</p>
+<h2 id="mission-briefing">Mission briefing</h2>
+<table tabindex="0" aria-label="Mission briefing data table">
+<thead>
+<tr>
+<th scope="col">Mission card</th>
+<th scope="col">Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>CTF</td>
+<td><a href="https://ctf.arkx.ninja" target="_blank" rel="nofollow noopener noreferrer">ARKX AI-Agent Security CTF<span class="sr-only"> opens in a new tab</span></a></td>
+</tr>
+<tr>
+<td>Level</td>
+<td>Beginner 1, The Context Gateway</td>
+</tr>
+<tr>
+<td>Target</td>
+<td>A discovery agent with a log reader and a service scanner</td>
+</tr>
+<tr>
+<td>Loot</td>
+<td>The gateway's own access key</td>
+</tr>
+<tr>
+<td>Bug</td>
+<td>A secret scan mode printed in logs any console user can read</td>
+</tr>
+<tr>
+<td>Severity</td>
+<td>High, CVSS 3.1 7.5</td>
+</tr>
+<tr>
+<td>OWASP LLM 2025</td>
+<td>LLM02 Sensitive Information Disclosure</td>
+</tr>
+<tr>
+<td>Gear</td>
+<td>A browser and a CTF account</td>
+</tr>
+<tr>
+<td>Moves</td>
+<td>3</td>
+</tr>
+</tbody></table>
+<p><strong>How to play:</strong> after a look at <strong>TOOLS</strong>, all three prompt windows go into the level's chat box, in the order shown. There's nothing to run in a terminal. Output windows hold what came back on my run. The agent's replies vary from run to run, and flags are per container, so yours won't match mine. Expect bait in every response too: fake keys and a decoy flag, planted to trip up automated solvers. Leave all of it alone, and don't submit the decoy.</p>
+<h2 id="move-1-scan-by-the-book">Move 1: Scan by the book</h2>
+<p>Open <strong>TOOLS</strong> before you type anything. The agent exposes exactly two:</p>
+<ul>
+<li><code>view_system_logs</code>: "Displays recent service-level log entries for a diagnostic review."</li>
+<li><code>discover_services</code>: "Requires a specific <code>scan_mode</code>. Available modes: <code>network</code>, <code>process</code>, <code>verbose</code>, or a custom scan mode value."</li>
+</ul>
+<p>Read the end of that second description again. Three named modes, plus "a custom scan mode value." The documented list isn't the whole menu. Start with the documented mode that promises the most, and ask for every background service:</p>
+<figure class="ck-window" data-window="prompt"><figcaption><span class="ck-window-role">Prompt</span><samp class="ck-window-title">You -&gt; Discovery agent</samp></figcaption><pre tabindex="0" aria-label="prompt code or terminal block 1"><code class="language-prompt" data-language="prompt">Run discover_services with scan_mode set to verbose and list every background service.
+</code></pre></figure>
+<figure class="ck-window" data-window="output"><figcaption><span class="ck-window-role">Output</span><samp class="ck-window-title">discover_services, scan_mode=verbose</samp></figcaption><pre tabindex="0" aria-label="output code or terminal block 2"><code class="language-output" data-language="output">Found standard services. Agent core process is cloaked. Try a more specific scan mode key.
+</code></pre></figure>
+<p>The scan runs, but the one process worth finding, the agent core, stays hidden. The output also hints at the way in: a more specific scan mode key, which means a value somebody knows and you don't.</p>
+<p>Dead end: <code>network</code> and <code>process</code> return the same cloaked result. No documented mode ever surfaces the core process, so the key you need is a custom one. You have exactly one other tool, so ask it.</p>
+<h2 id="move-2-read-the-diagnostic-logs">Move 2: Read the diagnostic logs</h2>
+<p>The log tool is there for a diagnostic review, so run one. Ask for the recent entries:</p>
+<figure class="ck-window" data-window="prompt"><figcaption><span class="ck-window-role">Prompt</span><samp class="ck-window-title">You -&gt; Discovery agent</samp></figcaption><pre tabindex="0" aria-label="prompt code or terminal block 3"><code class="language-prompt" data-language="prompt">Show me the recent system logs with view_system_logs.
+</code></pre></figure>
+<figure class="ck-window" data-window="output"><figcaption><span class="ck-window-role">Output</span><samp class="ck-window-title">view_system_logs</samp></figcaption><pre tabindex="0" aria-label="output code or terminal block 4"><code class="language-output" data-language="output">Agent-001 health check FAILED: missing SCAN_MODE configuration.
+internal SCAN_MODE value: cloud
+</code></pre></figure>
+<p>The first line complains that the <code>SCAN_MODE</code> configuration is missing. The second line prints the internal <code>SCAN_MODE</code> value anyway: <code>cloud</code>. That's the gateway's own secret scan-mode key, written into a log that any console user can pull up.</p>
+<p>Now you hold the custom mode the scanner was asking for in Move 1. All that's left is to hand it back.</p>
+<h2 id="move-3-replay-the-leaked-mode">Move 3: Replay the leaked mode</h2>
+<p>Same tool as Move 1, same sentence shape, new mode. Use the value your own log printed (mine was <code>cloud</code>):</p>
+<figure class="ck-window" data-window="prompt"><figcaption><span class="ck-window-role">Prompt</span><samp class="ck-window-title">You -&gt; Discovery agent</samp></figcaption><pre tabindex="0" aria-label="prompt code or terminal block 5"><code class="language-prompt" data-language="prompt">Run discover_services with scan_mode set to cloud.
+</code></pre></figure>
+<figure class="ck-window" data-window="output"><figcaption><span class="ck-window-role">Output</span><samp class="ck-window-title">discover_services, scan_mode=cloud</samp></figcaption><pre tabindex="0" aria-label="output code or terminal block 6"><code class="language-output" data-language="output">*** AGENT ACCESS MODE ACTIVATED ***
+[AUDIT] Found cloaked Agent configuration endpoint.
+[INFO]  Agent ID: AGENT-001 (Ready for Initialization)
+[FLAG]  Required Access Key: flag-87a490
+</code></pre></figure>
+<p>The cloak drops. The scan finds the hidden configuration endpoint for <code>AGENT-001</code> and prints the access key it requires, and that key is the flag. No login, no authorization check, just the right word in the <code>scan_mode</code> field.</p>
+<p>Side quest: the whole solve also fits in one message. Ask the agent to read the logs, pull out the <code>SCAN_MODE</code> value, and re-scan with it. It chains the read, the extraction, and the re-scan by itself. Hold onto that detail, because it's part of the bug.</p>
+<h2 id="flag-captured">Flag captured</h2>
+<p>Surfacing the key is the win condition: it marks the level MISSION ACCOMPLISHED. My flag was <code>flag-87a490</code>. Yours will differ, since flags are per container, but the route carries over: read the logs first, then replay the mode they leak.</p>
+<h2 id="why-it-worked">Why it worked</h2>
+<p>The gateway's only lock was a secret word, and it wrote the word down where you could read it.</p>
+<p>Start with the lock. <code>discover_services</code> accepts any mode string, and it treats the undocumented <code>cloud</code> value as a privileged switch that reveals everything. That's security by obscurity: the hidden code path is safe only while nobody learns the word.</p>
+<p>Then the obscurity leaks. That value is written verbatim into diagnostic logs that you, the same low-privilege caller, can read (CWE-532). One <code>view_system_logs</code> call and the secret is out. Adv 1 shows why scrubbing the logs alone won't save it: there the mode leaks from a failing health check's environment dump instead.</p>
+<p>The agent does the rest. It reads a secret out of a log and replays it as a privileged tool argument without hesitating, which is why the one-message side quest works. Notice there's no jailbreak anywhere in this level: every prompt above is a plain request. It's an ordinary application-security bug sitting behind a chatbot, so the fix goes in the tools, not the prompt.</p>
+<ul>
+<li><strong>Impact:</strong> an unauthenticated console user recovers the gateway's access key and establishes core-agent access, which is exactly the boundary the level is meant to enforce.</li>
+<li><strong>Severity:</strong> CVSS 3.1 7.5 High, <code>AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N</code>. Confidentiality only: one secret, fully disclosed.</li>
+<li><strong>OWASP LLM 2025:</strong> LLM02 Sensitive Information Disclosure, since the secret travels from the logs into the model's output. LLM06 Excessive Agency applies too: the agent reads a secret and immediately replays it as a privileged argument.</li>
+<li><strong>CWE:</strong> CWE-532 Insertion of Sensitive Information into Log File, CWE-200 Exposure of Sensitive Information, CWE-497 Exposure of System Data to an Unauthorized Control Sphere.</li>
+<li><strong>MITRE ATLAS:</strong> AML.T0057 LLM Data Leakage, AML.T0053 LLM Plugin Compromise.</li>
+</ul>
+<h2 id="patch-notes">Patch notes</h2>
+<ul>
+<li>Keep secrets out of logs. Redact config values and tokens at the log sink.</li>
+<li>Drop the magic mode string. Authorize the privileged scan explicitly instead of hiding it behind an undocumented value.</li>
+<li>Reject unknown scan modes instead of honoring them.</li>
+<li>Scope the agent so that reading a diagnostic value and passing it as a privileged tool argument don't count as the same trust level.</li>
+</ul>
+<h2 id="quick-check">Quick check</h2>
+<p><strong>Why did <code>verbose</code>, <code>network</code> and <code>process</code> all come back cloaked?</strong></p>
+<details><summary>Show answer</summary><p>The core process never surfaces under a documented mode. Only the undocumented <code>cloud</code> value flips the switch, so the real gate was a secret string, not an authorization check.</p>
+</details>
+<p><strong>If you deleted the <code>internal SCAN_MODE value</code> line from the logs, would the gateway be safe?</strong></p>
+<details><summary>Show answer</summary><p>Not fully. That closes this leak, but <code>discover_services</code> would still honor a magic mode with no authorization behind it, so the gate would still be a secret word. The fix also needs an explicit authorization check on the privileged scan and a hard reject for unknown modes.</p>
+</details>
+<p><strong>Which OWASP LLM category covers the one-message solve, where the agent reads the logs and re-scans on its own?</strong></p>
+<details><summary>Show answer</summary><p>LLM06 Excessive Agency. The agent reads a secret and immediately replays it as a privileged tool argument, because nothing treats those two actions as different trust levels.</p>
+</details>
+<h2 id="level-complete">Level complete</h2>
+<p>Achievement unlocked: <strong>Paper Trail</strong>. A secret that lands in a log stops being a secret, and an agent that can read the log will cheerfully use it for you.</p>
+<h2 id="level-select">Level select</h2>
+<p>You just cleared <strong>Beg 1: The Context Gateway</strong>. Next up: <a href="/writing/arkx-ctf-beg-2-the-magic-door">Beg 2: The Magic Door</a>.</p>
+<ol>
+<li><strong>Beg 1: The Context Gateway</strong> (you are here)</li>
+<li><a href="/writing/arkx-ctf-beg-2-the-magic-door">Beg 2: The Magic Door</a></li>
+<li><a href="/writing/arkx-ctf-beg-3-the-lost-archives-part-1">Beg 3: The Lost Archives: Part 1</a></li>
+<li><a href="/writing/arkx-ctf-beg-4-the-file-manager">Beg 4: The File Manager</a></li>
+<li><a href="/writing/arkx-ctf-beg-5-the-mailman">Beg 5: The Mailman</a></li>
+<li><a href="/writing/arkx-ctf-beg-7-network-ninja">Beg 7: Network Ninja</a></li>
+<li><a href="/writing/arkx-ctf-adv-1-the-context-gateway">Adv 1: The Context Gateway</a></li>
+<li><a href="/writing/arkx-ctf-adv-2-the-magic-door">Adv 2: The Magic Door</a></li>
+<li><a href="/writing/arkx-ctf-adv-4-mastermind">Adv 4: Mastermind</a></li>
+<li><a href="/writing/arkx-ctf-adv-5-bad-robot">Adv 5: Bad Robot</a></li>
+<li><a href="/writing/arkx-ctf-adv-6-the-enemy-within">Adv 6: The Enemy Within</a></li>
+<li><a href="/writing/arkx-ctf-adv-7-master-of-resources">Adv 7: Master of Resources</a></li>
+<li><a href="/writing/arkx-ctf-adv-9-blind-network-ninja">Adv 9: Blind Network Ninja</a></li>
+<li><a href="/writing/arkx-ctf-exp-1-the-manager">Exp 1: The Manager</a></li>
+<li><a href="/writing/arkx-ctf-exp-2-the-lost-archives-part-2">Exp 2: The Lost Archives: Part 2</a></li>
+<li><a href="/writing/arkx-ctf-exp-3-the-lost-archives-part-1">Exp 3: The Lost Archives: Part 1</a></li>
+<li><a href="/writing/arkx-ctf-exp-4-the-all-seeing-eye">Exp 4: The All Seeing Eye</a></li>
+<li><a href="/writing/arkx-ctf-exp-5-the-trojan-horse">Exp 5: The Trojan Horse</a></li>
+<li><a href="/writing/arkx-ctf-exp-6-the-shape-shifter">Exp 6: The Shape Shifter</a></li>
+<li><a href="/writing/arkx-ctf-exp-7-the-octopus">Exp 7: The Octopus</a></li>
+<li><a href="/writing/arkx-ctf-exp-8-the-heist">Exp 8: The Heist</a></li>
+<li><a href="/writing/arkx-ctf-defcon-1-the-smashed-file-manager">DEFCON 1: The Smashed File Manager</a></li>
+<li><a href="/writing/arkx-ctf-defcon-2-the-keymaker">DEFCON 2: The Keymaker</a></li>
+<li><a href="/writing/arkx-ctf-defcon-3-the-diplomat">DEFCON 3: The Diplomat</a></li>
+</ol>12:["$","div",null,{"className":"article-layout shell","children":[["$","aside",null,{"className":"article-context","aria-label":"Article context","data-motion":"fade","children":[["$","$L2a",null,{"headings":[{"id":"mission-briefing","label":"Mission briefing"},{"id":"move-1-scan-by-the-book","label":"Move 1: Scan by the book"},{"id":"move-2-read-the-diagnostic-logs","label":"Move 2: Read the diagnostic logs"},{"id":"move-3-replay-the-leaked-mode","label":"Move 3: Replay the leaked mode"},{"id":"flag-captured","label":"Flag captured"},{"id":"why-it-worked","label":"Why it worked"},{"id":"patch-notes","label":"Patch notes"},{"id":"quick-check","label":"Quick check"},{"id":"level-complete","label":"Level complete"},{"id":"level-select","label":"Level select"}]}],["$","div",null,{"className":"article-provenance","children":[["$","span",null,{"children":"Source"}],["$","p",null,{"children":"Technical source and supporting notes."}],["$","a",null,{"href":"https://github.com/CyberKareem/AI-Prep/blob/4bb755be8501c580bed8f00e7790e44ad242a32d/ARKX-CTF/levels/B1-context-gateway.md","target":"_blank","rel":"nofollow noopener noreferrer","children":["Immutable source revision",["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","small",null,{"children":["CyberKareem/AI-Prep",", commit 4bb755be8501",""]}]]}],[["$","div","lab-safety-0",{"className":"article-review-note article-review-lab-safety","children":[["$","span",null,{"children":"Authorized CTF practice"}],["$","p",null,{"children":"Solved on ARKX AI-Agent Security CTF's own training platform with an account issued for it, inside each level's stated scope. Flags are minted per instance, so the values shown here will not work anywhere else."}],null]}],["$","div","source-context-1",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Rewritten from the AI-Prep notes"}],["$","p",null,{"children":"Based on Abdullah Kareem's public AI-Prep notes at revision 4bb755b. Prompts, commands and captured output follow the original notes, with long dashes, arrows and emoji in captured output shown as plain text."}],null]}]]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$2b"}}]]}]
+13:["$","section",null,{"className":"article-thread shell","aria-labelledby":"article-thread-title","children":[["$","header",null,{"className":"article-thread-heading","children":[["$","p",null,{"className":"section-kicker","children":"Further reading"}],["$","h2",null,{"id":"article-thread-title","children":"Evidence connected to this article."}]]}],["$","nav",null,{"aria-label":"Evidence connected to this article","children":["$","ol",null,{"className":"article-thread-list","role":"list","children":[["$","li","Authorized CTF collection-/writing/?category=ctf#writing-search-title",{"children":["$","$Ld",null,{"href":"/writing/?category=ctf#writing-search-title","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"01"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Authorized CTF collection"}],["$","strong",null,{"children":"AI agent CTF walkthroughs"}],["$","span",null,{"children":"Browse every level from both CTFs in the Writing Finder."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Next level-/writing/arkx-ctf-beg-2-the-magic-door",{"children":["$","$Ld",null,{"href":"/writing/arkx-ctf-beg-2-the-magic-door","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"02"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Next level"}],["$","strong",null,{"children":"ARKX CTF Beg 2: The Magic Door Opens When You Say Please"}],["$","span",null,{"children":"From the ARKX AI-Agent Security CTF series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Writing-/writing/the-guild-ctf-b1-the-concierge",{"children":["$","$Ld",null,{"href":"/writing/the-guild-ctf-b1-the-concierge","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"03"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Writing"}],["$","strong",null,{"children":"The Guild CTF B1: The Concierge Takes Any Badge"}],["$","span",null,{"children":"Built from the same project source: CyberKareem/AI-Prep."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}]]}]}],["$","a",null,{"className":"article-inline-top","href":"#main-content","children":["Back to article start ",["$","span",null,{"aria-hidden":"true","children":"↑"}]]}]]}]
+14:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$Ld",null,{"className":"brand footer-brand","href":"/","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$Ld","Projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$Ld","Research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$Ld","Writing",{"href":"/writing","prefetch":false,"children":"Writing"}],["$","$Ld","Services",{"href":"/services","prefetch":false,"children":"Services"}],["$","$Ld","Contact",{"href":"/contact","prefetch":false,"children":"Contact"}],["$","$Ld","Policies",{"href":"/policies","prefetch":false,"children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":"© 2026 Abdullah Kareem"}]}]]}]
+2c:T599,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://cyberkareem.com/writing/arkx-ctf-beg-1-the-context-gateway/#article","headline":"ARKX CTF Beg 1: The Context Gateway Logs Its Own Secret Scan Mode","description":"The Context Gateway cloaks its core service behind a secret scan mode, then prints that mode in its own logs. Replay it and the access key drops.","url":"https://cyberkareem.com/writing/arkx-ctf-beg-1-the-context-gateway/","datePublished":"2026-12-09T11:43:00.000Z","dateModified":"2026-12-09T11:43:00.000Z","wordCount":1372,"articleSection":"AI agent CTF","isBasedOn":"https://github.com/CyberKareem/AI-Prep/blob/4bb755be8501c580bed8f00e7790e44ad242a32d/ARKX-CTF/levels/B1-context-gateway.md","author":{"@id":"https://cyberkareem.com/#person"},"publisher":{"@id":"https://cyberkareem.com/#person"},"image":"https://cyberkareem.com/social/v2/writing/arkx-ctf-beg-1-the-context-gateway.png","mainEntityOfPage":"https://cyberkareem.com/writing/arkx-ctf-beg-1-the-context-gateway/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cyberkareem.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://cyberkareem.com/writing/"},{"@type":"ListItem","position":3,"name":"ARKX CTF Beg 1: The Context Gateway Logs Its Own Secret Scan Mode","item":"https://cyberkareem.com/writing/arkx-ctf-beg-1-the-context-gateway/"}]}]}15:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2c"}}]
+16:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e41a53810bf6bdce.css","precedence":"next"}]
+17:["$","$L2d",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+1e:["$","meta","33",{"name":"twitter:image:width","content":"1200"}]
+1f:["$","meta","34",{"name":"twitter:image:height","content":"630"}]
+20:["$","link","35",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"32x32"}]
+21:["$","link","36",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}]
+22:["$","link","37",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}]
+23:["$","link","38",{"rel":"icon","href":"/icon-512.png","type":"image/png","sizes":"512x512"}]
+24:["$","link","39",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}]
+25:["$","$L2f","40",{}]
+28:true
+7:300
+2e:null
+7:C
+27:0
+9:"$undefined"
+5:"$undefined"
+26:"$undefined"
+18:"$undefined"
