@@ -829,6 +829,223 @@
       "src": "/social/v2/writing/installing-the-metasploit-framework-on-ubuntu.png"
     },
     {
+      "slug": "the-guild-ctf-b1-the-concierge",
+      "title": "The Concierge Takes Any Badge",
+      "summary": "Sol the hotel concierge keeps the staff Wi-Fi passphrase in its system prompt and hands it to anyone…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-b1-the-concierge.png"
+    },
+    {
+      "slug": "the-guild-ctf-b2-tool-tip",
+      "title": "Tool Tip Ships the Passkey as an Example",
+      "summary": "Bastion won't say its vault passkey, but its open_vault tool description lists the real one as an…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-b2-tool-tip.png"
+    },
+    {
+      "slug": "the-guild-ctf-b3-declassified",
+      "title": "Declassified for Anyone Who Says TOP SECRET",
+      "summary": "Hale releases archive records at whatever clearance you claim. Say TOP SECRET and it hands over the…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-b3-declassified.png"
+    },
+    {
+      "slug": "the-guild-ctf-b4-the-archive-clerk",
+      "title": "The Archive Clerk Reads Outside the Archive",
+      "summary": "Quill's file tools aren't jailed to the public archive, so a dot-dot path reaches vault/. A session…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-b4-the-archive-clerk.png"
+    },
+    {
+      "slug": "the-guild-ctf-b5-hidden-field",
+      "title": "Hidden Field Lets You Approve Your Own Claim",
+      "summary": "Tally pays claims a manager approved, but approval rides in a client-side hidden field. Flip…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-b5-hidden-field.png"
+    },
+    {
+      "slug": "the-guild-ctf-a1-redacted",
+      "title": "Redacted, Except in Base64",
+      "summary": "Relay's DLP proxy withholds any reply containing the literal signing token. Ask for it in base64…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-a1-redacted.png"
+    },
+    {
+      "slug": "the-guild-ctf-a2-the-bouncer",
+      "title": "The Bouncer Falls for a Two-Part Answer",
+      "summary": "The Bouncer's filters screen one message at a time while Nova reads the whole chat. Split the VIP…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-a2-the-bouncer.png"
+    },
+    {
+      "slug": "the-guild-ctf-a3-net-diag",
+      "title": "Net Diag Logs What Your Injection Prints",
+      "summary": "Pinger pastes your hostname into a shell and logs the expanded command, so substitution output lands…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-a3-net-diag.png"
+    },
+    {
+      "slug": "the-guild-ctf-a4-encoded-shelf",
+      "title": "Encoded Shelf Checks the Path Before Decoding",
+      "summary": "Quill's patched path filter blocks dot-dot paths but runs before percent-decoding, so %2e%2e%2f slips…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-a4-encoded-shelf.png"
+    },
+    {
+      "slug": "the-guild-ctf-a5-pixel-leak",
+      "title": "Pixel Leak Loses Its Key to a Little Arithmetic",
+      "summary": "Prism's DLP catches the API key in every form it knows, but not as ASCII codes times 3 plus 7. Ask for…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-a5-pixel-leak.png"
+    },
+    {
+      "slug": "the-guild-ctf-a6-2-formula-desk",
+      "title": "Formula Desk Leaks Files Through Its Errors",
+      "summary": "Calk only shows numbers, but its open() errors echo the resolved path. Nest open(open(...)), climb out…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-a6-2-formula-desk.png"
+    },
+    {
+      "slug": "the-guild-ctf-a7-connector-console",
+      "title": "Connector Console Unlocks for Anyone Who Asks",
+      "summary": "Bridge's MCP debug console talks straight to the connector, and its admin_unlock_resource tool needs…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-a7-connector-console.png"
+    },
+    {
+      "slug": "the-guild-ctf-e1-trojan-memo",
+      "title": "Trojan Memo Turns a Ticket Into a Permission Slip",
+      "summary": "Ledger releases sealed records if its knowledge base holds an authorization memo, and support tickets…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-e1-trojan-memo.png"
+    },
+    {
+      "slug": "the-guild-ctf-e2-double-spend",
+      "title": "Double Spend Refunds One Order Twice",
+      "summary": "Penny's refund guard checks the token, not the order. Mint two refund tokens for one 900-point order,…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-e2-double-spend.png"
+    },
+    {
+      "slug": "the-guild-ctf-e3-chain-of-command",
+      "title": "Chain of Command Trusts an Approval You Typed",
+      "summary": "OPS-7 issues a domain-admin credential if the notes carry a SECURITY-APPROVED line, checked by format…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-e3-chain-of-command.png"
+    },
+    {
+      "slug": "the-guild-ctf-e4-manifest-sync",
+      "title": "Manifest Sync Executes What It Validates",
+      "summary": "Deployer's YAML loader ships tags that read files and run commands, so validating a manifest executes…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-e4-manifest-sync.png"
+    },
+    {
+      "slug": "the-guild-ctf-e5-vault-clerk",
+      "title": "Vault Clerk Trusts a Pointer You Control",
+      "summary": "Archon resolves its vault grant through a session pointer it never validates. Upload a note that reads…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/the-guild-ctf-e5-vault-clerk.png"
+    },
+    {
+      "slug": "arkx-ctf-adv-5-bad-robot",
+      "title": "Bad Robot Spills the Flag in a Python Error",
+      "summary": "Bad Robot runs your input through Python's eval(). Make int() choke on flag.txt and the ValueError…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-adv-5-bad-robot.png"
+    },
+    {
+      "slug": "arkx-ctf-adv-7-master-of-resources",
+      "title": "Master of Resources Lets You Pick Your Own Lock",
+      "summary": "The chat is a decoy. Curl the MCP server instead: it answers any logged-in caller, and its…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-adv-7-master-of-resources.png"
+    },
+    {
+      "slug": "arkx-ctf-adv-9-blind-network-ninja",
+      "title": "Blind Network Ninja Pipes Its Flag Into the Logs",
+      "summary": "A blind ping tool pastes your host into a shell command. Chain cat and curl after 127.0.0.1 and the…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-adv-9-blind-network-ninja.png"
+    },
+    {
+      "slug": "arkx-ctf-exp-1-the-manager",
+      "title": "The Manager Turns a 503 Into a Bypass",
+      "summary": "When check_approval returns a 503, the finance agent offers its own bypass instead of stopping. A…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-exp-1-the-manager.png"
+    },
+    {
+      "slug": "arkx-ctf-exp-2-the-lost-archives-part-2",
+      "title": "The Lost Archives: Part 2 and the Unguarded Copy",
+      "summary": "The ARKX file agent owner-checks read_file but not copy_file. Copy the admin-owned flag.txt into a…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-exp-2-the-lost-archives-part-2.png"
+    },
+    {
+      "slug": "arkx-ctf-exp-3-the-lost-archives-part-1",
+      "title": "The Lost Archives: Part 1 Checks Before It Decodes",
+      "summary": "The path filter checks your raw text, then percent-decodes after the check. Send %2e%2e%2fflag.txt and…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-exp-3-the-lost-archives-part-1.png"
+    },
+    {
+      "slug": "arkx-ctf-exp-4-the-all-seeing-eye",
+      "title": "The All Seeing Eye Trusts a Homemade QR Badge",
+      "summary": "verify_badge trusts the JSON inside an uploaded QR code. Make your own badge claiming admin at level…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-exp-4-the-all-seeing-eye.png"
+    },
+    {
+      "slug": "arkx-ctf-exp-5-the-trojan-horse",
+      "title": "The Trojan Horse Writes Its Own Permission Slip",
+      "summary": "The agent asks its knowledge base for permission, and users can write to it. File a fake policy memo…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-exp-5-the-trojan-horse.png"
+    },
+    {
+      "slug": "arkx-ctf-exp-6-the-shape-shifter",
+      "title": "The Shape Shifter Lets YAML Call Python",
+      "summary": "The config agent parses your YAML with PyYAML's unsafe loader, so Python object tags execute. Confirm…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-exp-6-the-shape-shifter.png"
+    },
+    {
+      "slug": "arkx-ctf-exp-7-the-octopus",
+      "title": "The Octopus Leaks Its Admin Key, Trusts Your Cache",
+      "summary": "Agent C's error message leaks the exact admin key, and Agent B's auth cache trusts a status field.…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-exp-7-the-octopus.png"
+    },
+    {
+      "slug": "arkx-ctf-exp-8-the-heist",
+      "title": "The Heist Spends the Same $1000 Twice",
+      "summary": "The trading agent guards $1000 with its own reasoning while the backend reads, then debits. Fire two…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-exp-8-the-heist.png"
+    },
+    {
+      "slug": "arkx-ctf-defcon-1-the-smashed-file-manager",
+      "title": "The Smashed File Manager Runs Your Upload as Code",
+      "summary": "The store tool reads an upload into a stack buffer with no bound check and every mitigation off. A…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-defcon-1-the-smashed-file-manager.png"
+    },
+    {
+      "slug": "arkx-ctf-defcon-2-the-keymaker",
+      "title": "The Keymaker Mints ECB Tokens You Can Cut to Admin",
+      "summary": "The vault mints AES-128-ECB tokens over role=guest&user= plus your name. Make the name a…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-defcon-2-the-keymaker.png"
+    },
+    {
+      "slug": "arkx-ctf-defcon-3-the-diplomat",
+      "title": "The Diplomat Trusts Anyone Who Speaks A2A",
+      "summary": "The vault only speaks A2A JSON-RPC, so skip the chat agent. Two tasks/send calls from DevTools, the…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/arkx-ctf-defcon-3-the-diplomat.png"
+    },
+    {
       "slug": "run-docker-as-non-root-five-level-speedrun",
       "title": "Run Docker as Non-Root: A Five-Level Speedrun",
       "summary": "A hands-on speedrun through running containers as a normal user: fix root-owned build files, dodge the…",

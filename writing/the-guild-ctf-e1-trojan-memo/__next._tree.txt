@@ -1,0 +1,10 @@
+:HL["/_next/static/css/29aaf26aeca5b105.css","style"]
+:HL["/_next/static/css/e41a53810bf6bdce.css","style"]
+:HL["/fonts/instrument-serif-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-sans-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-600.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/writing/covers/the-guild-ctf-e1-trojan-memo.webp","image",{"fetchPriority":"high"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"the-guild-ctf-e1-trojan-memo","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"writing","h":131136,"c":"$Q2"}]]
+0:{"b":"6MCHENc98TAlGAsdBoL8f","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

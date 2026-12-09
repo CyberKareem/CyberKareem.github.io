@@ -1,7 +1,7 @@
-:HL["/_next/static/css/c69f4a4657244f6c.css","style"]
+:HL["/_next/static/css/29aaf26aeca5b105.css","style"]
 :HL["/fonts/instrument-serif-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/plex-sans-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/plex-mono-600.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"about","h":64,"c":"$Q2"}]]
-0:{"b":"heKUD7jS2uZInzNIxHB1e","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"6MCHENc98TAlGAsdBoL8f","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

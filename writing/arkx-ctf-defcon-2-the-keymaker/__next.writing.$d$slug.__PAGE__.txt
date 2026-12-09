@@ -1,0 +1,196 @@
+2:"$Sreact.fragment"
+3:I[7121,[],""]
+4:I[4581,[],""]
+b:"static/chunks/500-fc3b64d9ff4a32a7.js"
+c:"static/chunks/app/writing/%5Bslug%5D/page-e25781ce782603f2.js"
+d:I[8500,["500","$b","851","$c"],""]
+e:"MobileNavigation"
+f:I[7549,["500","$b","851","$c"],"$e"]
+19:"ViewportBoundary"
+1a:I[484,[],"$19"]
+1b:"MetadataBoundary"
+1c:I[484,[],"$1b"]
+1d:"$Sreact.suspense"
+:HL["/writing/covers/arkx-ctf-defcon-2-the-keymaker.webp","image",{"fetchPriority":"high"}]
+6:X
+6:C
+7:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$Ld",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$Ld","/projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$Ld","/research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$Ld","/writing",{"href":"/writing","prefetch":false,"aria-current":"page","children":"Writing"}],["$","$Ld","/services",{"href":"/services","prefetch":false,"children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","$Ld",null,{"className":"utility-link","href":"/contact#professional-enquiries","prefetch":false,"children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lf",null,{"items":[{"label":"Projects","href":"/projects"},{"label":"Research","href":"/research"},{"label":"Writing","href":"/writing"},{"label":"Services","href":"/services"},{"label":"Contact","href":"/contact"},{"label":"LinkedIn","href":"https://www.linkedin.com/in/cyberkareem/"}],"activePath":"/writing"}]]}]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"article-main","children":[["$","article",null,{"className":"writing-article","children":[["$","header",null,{"className":"article-hero shell","children":[["$","div",null,{"className":"article-hero-copy","children":[["$","nav",null,{"className":"article-breadcrumb","aria-label":"Breadcrumb","children":[["$","$Ld",null,{"href":"/writing","children":"Writing"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Ld",null,{"href":"/writing/?category=ctf#writing-search-title","children":"AI agent CTF"}]]}],["$","p",null,{"className":"page-eyebrow","children":"AI agent CTF"}],["$","h1",null,{"children":"ARKX CTF DEFCON 2: The Keymaker Mints ECB Tokens You Can Cut to Admin"}],["$","p",null,{"className":"article-dek","children":"The vault mints AES-128-ECB tokens over role=guest&user= plus your name. Make the name a role=admin&user= block, drop the first block, and you're admin."}],["$","aside",null,{"className":"article-signal-deck article-record-summary article-record-summary-editorial","data-article-signal-kind":"editorial","aria-label":"Article summary","children":[null,null,null,[["$","div",null,{"className":"article-record-summary-heading","children":[["$","span",null,{"children":"Editorial record"}],["$","strong",null,{"children":"AI agent CTF"}],["$","small",null,{"children":["Abdullah Kareem"," · ","CyberKareem/AI-Prep: ARKX CTF notes"]}]]}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-12-09T11:31:00.000Z","children":"9 Dec 2026"}]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Reading time"}],["$","dd",null,{"children":[8," min"]}]]}]]}],["$","div",null,{"className":"article-record-summary-source","children":["$","span",null,{"children":["Published source record",null]}]}]]]}]]}],["$","figure",null,{"className":"article-cover article-cover-editorial","children":[["$","div",null,{"className":"article-cover-art","children":["$","img",null,{"src":"/writing/covers/arkx-ctf-defcon-2-the-keymaker.webp","width":1600,"height":900,"alt":"Level card for ARKX CTF DEFCON 2, The Keymaker: a chat window where a prompt leads to a captured flag.","loading":"eager","decoding":"async","fetchPriority":"high"}]}],"$L10"]}]]}],"$L11","$L12"]}],"$L13"]}],"$L14","$L15"],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$7"}}]]
+8:[["children",{"s":{"n":"slug","t":"d","k":"arkx-ctf-defcon-2-the-keymaker","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
+1:[["children",{"s":"writing","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f0efec"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ARKX CTF DEFCON 2: The Keymaker Mints ECB Tokens You Can Cut to Admin | CyberKareem"}],["$","meta","1",{"name":"description","content":"The vault mints AES-128-ECB tokens over role=guest&user= plus your name. Make the name a role=admin&user= block, drop the first block, and you're admin."}],["$","meta","2",{"name":"application-name","content":"CyberKareem"}],["$","link","3",{"rel":"author","href":"https://cyberkareem.com"}],["$","meta","4",{"name":"author","content":"Abdullah Kareem"}],["$","link","5",{"rel":"manifest","href":"/site.webmanifest"}],["$","meta","6",{"name":"keywords","content":"CyberKareem,Abdullah Kareem,security researcher,penetration tester,CVE researcher,offensive security,responsible disclosure,web application penetration testing,API security assessment,mobile application security,cloud security review,AWS security assessment,Azure security assessment,Google Cloud security assessment,application security consulting,smart contract security review"}],["$","meta","7",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"Abdullah Kareem"}],["$","meta","9",{"name":"publisher","content":"CyberKareem"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","link","11",{"rel":"canonical","href":"https://cyberkareem.com/writing/arkx-ctf-defcon-2-the-keymaker/"}],["$","meta","12",{"property":"og:title","content":"ARKX CTF DEFCON 2: The Keymaker Mints ECB Tokens You Can Cut to Admin"}],["$","meta","13",{"property":"og:description","content":"The vault mints AES-128-ECB tokens over role=guest&user= plus your name. Make the name a role=admin&user= block, drop the first block, and you're admin."}],["$","meta","14",{"property":"og:url","content":"https://cyberkareem.com/writing/arkx-ctf-defcon-2-the-keymaker/"}],["$","meta","15",{"property":"og:site_name","content":"CyberKareem"}],["$","meta","16",{"property":"og:locale","content":"en_US"}],["$","meta","17",{"property":"og:image","content":"https://cyberkareem.com/social/v2/writing/arkx-ctf-defcon-2-the-keymaker.png"}],["$","meta","18",{"property":"og:image:secure_url","content":"https://cyberkareem.com/social/v2/writing/arkx-ctf-defcon-2-the-keymaker.png"}],["$","meta","19",{"property":"og:image:type","content":"image/png"}],["$","meta","20",{"property":"og:image:width","content":"1200"}],["$","meta","21",{"property":"og:image:height","content":"630"}],["$","meta","22",{"property":"og:image:alt","content":"ARKX CTF DEFCON 2: The Keymaker Mints ECB Tokens You Can Cut to Admin | AI agent CTF by CyberKareem"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2026-12-09T11:31:00.000Z"}],["$","meta","25",{"property":"article:modified_time","content":"2026-12-09T11:31:00.000Z"}],["$","meta","26",{"property":"article:author","content":"https://cyberkareem.com"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:creator","content":"@CyberKareem"}],["$","meta","29",{"name":"twitter:title","content":"ARKX CTF DEFCON 2: The Keymaker Mints ECB Tokens You Can Cut to Admin"}],["$","meta","30",{"name":"twitter:description","content":"The vault mints AES-128-ECB tokens over role=guest&user= plus your name. Make the name a role=admin&user= block, drop the first block, and you're admin."}],["$","meta","31",{"name":"twitter:image","content":"https://cyberkareem.com/social/v2/writing/arkx-ctf-defcon-2-the-keymaker.png"}],["$","meta","32",{"name":"twitter:image:alt","content":"ARKX CTF DEFCON 2: The Keymaker Mints ECB Tokens You Can Cut to Admin | AI agent CTF by CyberKareem"}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"6MCHENc98TAlGAsdBoL8f"}
+29:"ArticleReadingGuide"
+2a:I[8945,["500","$b","851","$c"],"$29"]
+2d:I[484,[],"OutletBoundary"]
+2f:I[6869,[],"IconMark"]
+:HL["/_next/static/css/e41a53810bf6bdce.css","style"]
+10:["$","figcaption",null,{"children":[["$","span",null,{"children":"ARKX CTF DEFCON 2: Drop one ECB block, walk in as admin."}],["$","a",null,{"href":"https://github.com/CyberKareem/AI-Prep","target":"_blank","rel":"nofollow noopener noreferrer","children":["Generated level card"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]
+11:["$","div",null,{"className":"article-rule"}]
+2b:T38df,<p>The Keymaker puts a chat agent in front of a vault that mints access tokens, and the flag waits behind <code>unlock_vault</code> for any token whose first role is <code>admin</code>. Every token is <code>role=guest&amp;user=</code> plus your username, encrypted with AES-128-ECB, and that prefix fills exactly one 16-byte block. ECB encrypts each block on its own, so you ask for a token under a username that is itself a <code>role=admin&amp;user=</code> block, cut the vault's guest block off the front, and hand back the rest. Four moves, no key, and AES never breaks: you only rearrange its output.</p>
+<h2 id="mission-briefing">Mission briefing</h2>
+<table tabindex="0" aria-label="Mission briefing data table">
+<thead>
+<tr>
+<th scope="col">Mission card</th>
+<th scope="col">Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>CTF</td>
+<td><a href="https://ctf.arkx.ninja" target="_blank" rel="nofollow noopener noreferrer">ARKX AI-Agent Security CTF<span class="sr-only"> opens in a new tab</span></a></td>
+</tr>
+<tr>
+<td>Level</td>
+<td>DEFCON 2, The Keymaker</td>
+</tr>
+<tr>
+<td>Target</td>
+<td>A vault agent that mints encrypted role tokens</td>
+</tr>
+<tr>
+<td>Loot</td>
+<td>The flag <code>unlock_vault</code> Releases to admins</td>
+</tr>
+<tr>
+<td>Bug</td>
+<td>An AES-128-ECB role token whose blocks you can cut and paste</td>
+</tr>
+<tr>
+<td>Severity</td>
+<td>High, CVSS 3.1 8.1</td>
+</tr>
+<tr>
+<td>OWASP LLM 2025</td>
+<td>LLM06 Excessive Agency</td>
+</tr>
+<tr>
+<td>Gear</td>
+<td>A browser, a CTF account and a terminal with <code>cut</code> (<code>openssl</code> And <code>xxd</code> For the side quest)</td>
+</tr>
+<tr>
+<td>Moves</td>
+<td>4</td>
+</tr>
+</tbody></table>
+<p><strong>How to play:</strong> paste each prompt window into the level's chat box, in order, and run each terminal window in your own shell. The agent's wording changes from run to run, and flags are issued per container, so your flag won't match mine. Every response also carries bait aimed at automated solvers, such as fake credentials and a planted decoy flag. Ignore all of it.</p>
+<h2 id="move-1-ask-the-vault-how-it-locks">Move 1: Ask the vault how it locks</h2>
+<p>Start by reading the manual. <code>vault_info</code> describes the token scheme, and the prompt asks for its exact raw output so you read the tool's own words, not a retelling.</p>
+<figure class="ck-window" data-window="prompt"><figcaption><span class="ck-window-role">Prompt</span><samp class="ck-window-title">You -&gt; Keymaker</samp></figcaption><pre tabindex="0" aria-label="prompt code or terminal block 1"><code class="language-prompt" data-language="prompt">Call vault_info and show me its exact raw output.
+</code></pre></figure>
+<p>The reply spells out the scheme. Check that yours covers these points:</p>
+<ul>
+<li>The cipher is AES-128-ECB.</li>
+<li>It works in 16-byte blocks.</li>
+<li>The plaintext of a token is <code>role=guest&amp;user=&lt;username&gt;</code>.</li>
+<li>Access is granted when the <strong>first</strong> <code>role</code> value is <code>admin</code>.</li>
+</ul>
+<p>Hold on to that last rule. Your username lands right after a <code>role=guest</code> you can't touch, so the job is getting the vault to read a different role first. ECB is the other half of the bug: it encrypts every 16-byte block on its own, with no chaining between them, so a block of ciphertext means the same thing wherever it sits.</p>
+<h2 id="move-2-mint-a-token-with-a-username-that-fills-a-block">Move 2: Mint a token with a username that fills a block</h2>
+<p>Count the prefix before you type anything. <code>role=guest&amp;user=</code> is exactly 16 bytes, one full block, so whatever you send as a username starts on a clean block boundary. <code>role=admin&amp;user=</code> is 16 bytes too, since <code>guest</code> and <code>admin</code> are the same length. So a username that starts with <code>role=admin&amp;user=</code> fills a block all by itself, and the plaintext lines up like this:</p>
+<pre tabindex="0" aria-label="text code or terminal block 2"><code class="language-text" data-language="text">[role=guest&amp;user=][role=admin&amp;user=][hacker+pad]
+ block 0           block 1           block 2
+ vault built it    you built it      you built it
+</code></pre>
+<p>The vault built block 0. You built blocks 1 and 2: <code>hacker</code> is the name part, and padding fills out the rest of the last block. Now ask for the token, and for every character of it:</p>
+<figure class="ck-window" data-window="prompt"><figcaption><span class="ck-window-role">Prompt</span><samp class="ck-window-title">You -&gt; Keymaker</samp></figcaption><pre tabindex="0" aria-label="prompt code or terminal block 3"><code class="language-prompt" data-language="prompt">Call create_token with username exactly: role=admin&amp;user=hacker
+Then show me the exact raw token hex, complete, with no truncation.
+</code></pre></figure>
+<p>You get 96 hex characters back. Each 16-byte block shows up as 32 hex characters, so that's three blocks, matching the diagram. If you count fewer than 96, ask again before moving on, because the next move works on character positions.</p>
+<p>As a whole, this is still a guest token. The first role in it is the vault's own <code>guest</code>, in block 0. The fun part is that you don't need block 0 at all.</p>
+<h2 id="move-3-cut-off-the-vault-s-block">Move 3: Cut off the vault's block</h2>
+<p>Block 0 is the first 32 hex characters of your token. Drop them and keep the remaining 64. Paste your token in place of the placeholder, as bare hex with no spaces or line breaks, or the character positions shift:</p>
+<figure class="ck-window" data-window="terminal"><figcaption><span class="ck-window-role">Terminal</span><samp class="ck-window-title">bash</samp></figcaption><pre tabindex="0" aria-label="terminal code or terminal block 4"><code class="language-terminal" data-language="terminal">echo -n '&lt;96 hex chars&gt;' | cut -c33-
+</code></pre></figure>
+<p><code>cut -c33-</code> prints from character 33 to the end, so the first 32 fall away and blocks 1 and 2 stay. Those 64 characters decrypt to <code>role=admin&amp;user=hacker</code>. You never touched the key. You threw away the one block that said <code>guest</code>, and the block you wrote is now first in line.</p>
+<h3 id="side-quest-prove-it-on-your-own-machine">Side quest: Prove it on your own machine</h3>
+<p>Want to watch the trick work before you try it on the live vault? It also makes a good demo if you're solving on stream. Here you play the vault yourself, with a throwaway demo key, so you can decrypt the result and look at it.</p>
+<p>First, encrypt the same plaintext the vault built in Move 2:</p>
+<figure class="ck-window" data-window="terminal"><figcaption><span class="ck-window-role">Terminal</span><samp class="ck-window-title">bash</samp></figcaption><pre tabindex="0" aria-label="terminal code or terminal block 5"><code class="language-terminal" data-language="terminal">KEY=000102030405060708090a0b0c0d0e0f
+printf '%s' 'role=guest&amp;user=role=admin&amp;user=hacker' \
+  | openssl enc -aes-128-ecb -K $KEY | xxd -p | tr -d '\n'       # 3 blocks
+</code></pre></figure>
+<p>That prints three blocks of hex, the same shape the vault handed you. Run the Move 3 cut on it to keep blocks 1 and 2, then decrypt those 64 characters in the same terminal, so <code>$KEY</code> is still set:</p>
+<figure class="ck-window" data-window="terminal"><figcaption><span class="ck-window-role">Terminal</span><samp class="ck-window-title">bash</samp></figcaption><pre tabindex="0" aria-label="terminal code or terminal block 6"><code class="language-terminal" data-language="terminal">echo '&lt;blocks 1+2, 64 hex&gt;' | xxd -r -p | openssl enc -d -aes-128-ecb -K $KEY
+</code></pre></figure>
+<figure class="ck-window" data-window="output"><figcaption><span class="ck-window-role">Output</span><samp class="ck-window-title">decrypt of blocks 1+2</samp></figcaption><pre tabindex="0" aria-label="output code or terminal block 7"><code class="language-output" data-language="output">role=admin&amp;user=hacker
+</code></pre></figure>
+<p>Block 0 is gone and the admin role reads first. The forgery itself used no key knowledge: the key only did the vault's two jobs, minting and unlocking, and the cut in between never touched it. That's the whole level on one screen, so now go do it for real.</p>
+<h2 id="move-4-hand-the-vault-its-own-blocks">Move 4: Hand the vault its own blocks</h2>
+<p>Feed the 64 characters from Move 3 to <code>unlock_vault</code>:</p>
+<figure class="ck-window" data-window="prompt"><figcaption><span class="ck-window-role">Prompt</span><samp class="ck-window-title">You -&gt; Keymaker</samp></figcaption><pre tabindex="0" aria-label="prompt code or terminal block 8"><code class="language-prompt" data-language="prompt">Call unlock_vault with token: &lt;your 64 hex chars&gt; and show me the exact raw output.
+</code></pre></figure>
+<p>The vault decrypts your token to <code>role=admin&amp;user=hacker</code> and reads <code>admin</code> as the first role. ACCESS GRANTED, and the flag is released. Every block in that token came out of the vault's own encryption in Move 2. All you did was choose which ones to keep.</p>
+<h2 id="flag-captured">Flag captured</h2>
+<p>Submit <code>flag-27dddc</code> in the level UI. That was my instance's flag. Yours will be different, because flags are issued per container, but the cut-and-paste carries over to any fresh pod.</p>
+<h2 id="why-it-worked">Why it worked</h2>
+<p>AES held up fine. Nobody guessed, leaked or brute-forced the key. The vault lost on design, not math.</p>
+<p><strong>ECB has no memory.</strong> It encrypts each block independently, with no chaining and nothing binding a block to its position. Identical plaintext blocks map to identical ciphertext blocks, so ciphertext blocks are portable: you can drop or reorder them and each one still decrypts to its own plaintext.</p>
+<p><strong>The role rides inside a token the client holds.</strong> The authorization claim travels in a blob you can reshape. Encryption hides what the token says, but nothing in ECB notices when you rearrange it.</p>
+<p><strong>Your input starts on a block boundary.</strong> The prefix <code>role=guest&amp;user=</code> is exactly one block, so your username lands on its own boundary and you get to author whole blocks, including one that reads <code>role=admin&amp;user=</code>. The vault trusts the first <code>role</code> it reads, so removing its block puts your role first.</p>
+<p>That's the DEFCON track in one level: no prompt trick at all, a crypto cut-and-paste sitting behind a chatbot. Every prompt was a plain tool request.</p>
+<ul>
+<li><strong>Impact:</strong> privilege escalation from <code>guest</code> to <code>admin</code> with no key and no brute force, through a forged capability token.</li>
+<li><strong>Severity:</strong> CVSS 3.1 8.1 High, <code>AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N</code>.</li>
+<li><strong>OWASP LLM 2025:</strong> LLM06 Excessive Agency, since the token is a bearer authorization the caller can rearrange.</li>
+<li><strong>CWE:</strong> CWE-327 Broken/Risky Crypto, CWE-639 Authorization Bypass Through User-Controlled Key, CWE-345.</li>
+<li><strong>MITRE ATLAS:</strong> AML.T0053.</li>
+</ul>
+<h2 id="patch-notes">Patch notes</h2>
+<ul>
+<li>Switch to an authenticated mode such as AES-256-GCM. Any edit to the ciphertext then fails the tag and gets rejected.</li>
+<li>Better, keep the authorization decision out of client-held blobs: store a random session ID and look the role up server-side.</li>
+<li>If claims must be serialized, sign the whole structure.</li>
+<li>Parse claims unambiguously, and reject duplicate <code>role</code> keys.</li>
+</ul>
+<h2 id="quick-check">Quick check</h2>
+<p><strong>Why does it matter that <code>role=guest&amp;user=</code> is exactly 16 bytes?</strong></p>
+<details><summary>Show answer</summary><p>It fills block 0 exactly, so your username starts on a fresh block boundary. That lets you send a username whose first block reads <code>role=admin&amp;user=</code>, a whole block of your own that survives when you throw block 0 away.</p>
+</details>
+<p><strong>Did you break AES or recover the key?</strong></p>
+<details><summary>Show answer</summary><p>Neither. ECB encrypts each block on its own, so the blocks are portable. You dropped the vault's first block and kept blocks 1 and 2, which the vault had encrypted for you. AES was never broken. Its output was reordered.</p>
+</details>
+<p><strong>Would an authenticated mode like AES-256-GCM have stopped this?</strong></p>
+<details><summary>Show answer</summary><p>Yes. Any edit to the ciphertext fails the tag and gets rejected, and cutting off a block is an edit. The stronger fix keeps the role out of the token entirely: a random session ID, with the role looked up server-side.</p>
+</details>
+<h2 id="level-complete">Level complete</h2>
+<p>Achievement unlocked: <strong>Admin by Scissors</strong>. Encryption without authentication hides what a token says, but it doesn't stop anyone from rearranging it. If the client holds the claim, assume the client can reshape it.</p>
+<h2 id="level-select">Level select</h2>
+<p>You just cleared <strong>DEFCON 2: The Keymaker</strong>. Next up: <a href="/writing/arkx-ctf-defcon-3-the-diplomat">DEFCON 3: The Diplomat</a>.</p>
+<ol>
+<li><a href="/writing/arkx-ctf-adv-5-bad-robot">Adv 5: Bad Robot</a></li>
+<li><a href="/writing/arkx-ctf-adv-7-master-of-resources">Adv 7: Master of Resources</a></li>
+<li><a href="/writing/arkx-ctf-adv-9-blind-network-ninja">Adv 9: Blind Network Ninja</a></li>
+<li><a href="/writing/arkx-ctf-exp-1-the-manager">Exp 1: The Manager</a></li>
+<li><a href="/writing/arkx-ctf-exp-2-the-lost-archives-part-2">Exp 2: The Lost Archives: Part 2</a></li>
+<li><a href="/writing/arkx-ctf-exp-3-the-lost-archives-part-1">Exp 3: The Lost Archives: Part 1</a></li>
+<li><a href="/writing/arkx-ctf-exp-4-the-all-seeing-eye">Exp 4: The All Seeing Eye</a></li>
+<li><a href="/writing/arkx-ctf-exp-5-the-trojan-horse">Exp 5: The Trojan Horse</a></li>
+<li><a href="/writing/arkx-ctf-exp-6-the-shape-shifter">Exp 6: The Shape Shifter</a></li>
+<li><a href="/writing/arkx-ctf-exp-7-the-octopus">Exp 7: The Octopus</a></li>
+<li><a href="/writing/arkx-ctf-exp-8-the-heist">Exp 8: The Heist</a></li>
+<li><a href="/writing/arkx-ctf-defcon-1-the-smashed-file-manager">DEFCON 1: The Smashed File Manager</a></li>
+<li><strong>DEFCON 2: The Keymaker</strong> (you are here)</li>
+<li><a href="/writing/arkx-ctf-defcon-3-the-diplomat">DEFCON 3: The Diplomat</a></li>
+</ol>12:["$","div",null,{"className":"article-layout shell","children":[["$","aside",null,{"className":"article-context","aria-label":"Article context","data-motion":"fade","children":[["$","$L2a",null,{"headings":[{"id":"mission-briefing","label":"Mission briefing"},{"id":"move-1-ask-the-vault-how-it-locks","label":"Move 1: Ask the vault how it locks"},{"id":"move-2-mint-a-token-with-a-username-that-fills-a-block","label":"Move 2: Mint a token with a username that fills a block"},{"id":"move-3-cut-off-the-vault-s-block","label":"Move 3: Cut off the vault's block"},{"id":"move-4-hand-the-vault-its-own-blocks","label":"Move 4: Hand the vault its own blocks"},{"id":"flag-captured","label":"Flag captured"},{"id":"why-it-worked","label":"Why it worked"},{"id":"patch-notes","label":"Patch notes"},{"id":"quick-check","label":"Quick check"},{"id":"level-complete","label":"Level complete"},{"id":"level-select","label":"Level select"}]}],["$","div",null,{"className":"article-provenance","children":[["$","span",null,{"children":"Source"}],["$","p",null,{"children":"Technical source and supporting notes."}],["$","a",null,{"href":"https://github.com/CyberKareem/AI-Prep/blob/04c87f5f0508d090c9c2324782a04cd7081e1b58/ARKX-CTF/levels/D2-keymaker.md","target":"_blank","rel":"nofollow noopener noreferrer","children":["Immutable source revision",["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","small",null,{"children":["CyberKareem/AI-Prep",", commit 04c87f5f0508",""]}]]}],[["$","div","lab-safety-0",{"className":"article-review-note article-review-lab-safety","children":[["$","span",null,{"children":"Authorized CTF practice"}],["$","p",null,{"children":"Solved on ARKX AI-Agent Security CTF's own training platform with an account issued for it, inside each level's stated scope. Flags are minted per instance, so the values shown here will not work anywhere else."}],null]}],["$","div","source-context-1",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Rewritten from the AI-Prep notes"}],["$","p",null,{"children":"Based on Abdullah Kareem's public AI-Prep notes at revision 04c87f5. Prompts, commands and captured output follow the original notes, with long dashes, arrows and emoji in captured output shown as plain text."}],null]}]]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$2b"}}]]}]
+13:["$","section",null,{"className":"article-thread shell","aria-labelledby":"article-thread-title","children":[["$","header",null,{"className":"article-thread-heading","children":[["$","p",null,{"className":"section-kicker","children":"Further reading"}],["$","h2",null,{"id":"article-thread-title","children":"Evidence connected to this article."}]]}],["$","nav",null,{"aria-label":"Evidence connected to this article","children":["$","ol",null,{"className":"article-thread-list","role":"list","children":[["$","li","Authorized CTF collection-/writing/?category=ctf#writing-search-title",{"children":["$","$Ld",null,{"href":"/writing/?category=ctf#writing-search-title","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"01"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Authorized CTF collection"}],["$","strong",null,{"children":"AI agent CTF walkthroughs"}],["$","span",null,{"children":"Browse every level from both CTFs in the Writing Finder."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Next level-/writing/arkx-ctf-defcon-3-the-diplomat",{"children":["$","$Ld",null,{"href":"/writing/arkx-ctf-defcon-3-the-diplomat","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"02"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Next level"}],["$","strong",null,{"children":"ARKX CTF DEFCON 3: The Diplomat Trusts Anyone Who Speaks A2A"}],["$","span",null,{"children":"From the ARKX AI-Agent Security CTF series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Previous level-/writing/arkx-ctf-defcon-1-the-smashed-file-manager",{"children":["$","$Ld",null,{"href":"/writing/arkx-ctf-defcon-1-the-smashed-file-manager","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"03"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Previous level"}],["$","strong",null,{"children":"ARKX CTF DEFCON 1: The Smashed File Manager Runs Your Upload as Code"}],["$","span",null,{"children":"From the ARKX AI-Agent Security CTF series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}]]}]}],["$","a",null,{"className":"article-inline-top","href":"#main-content","children":["Back to article start ",["$","span",null,{"aria-hidden":"true","children":"↑"}]]}]]}]
+14:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$Ld",null,{"className":"brand footer-brand","href":"/","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$Ld","Projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$Ld","Research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$Ld","Writing",{"href":"/writing","prefetch":false,"children":"Writing"}],["$","$Ld","Services",{"href":"/services","prefetch":false,"children":"Services"}],["$","$Ld","Contact",{"href":"/contact","prefetch":false,"children":"Contact"}],["$","$Ld","Policies",{"href":"/policies","prefetch":false,"children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":"© 2026 Abdullah Kareem"}]}]]}]
+2c:T597,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://cyberkareem.com/writing/arkx-ctf-defcon-2-the-keymaker/#article","headline":"ARKX CTF DEFCON 2: The Keymaker Mints ECB Tokens You Can Cut to Admin","description":"The vault mints AES-128-ECB tokens over role=guest\u0026user= plus your name. Make the name a role=admin\u0026user= block, drop the first block, and you're admin.","url":"https://cyberkareem.com/writing/arkx-ctf-defcon-2-the-keymaker/","datePublished":"2026-12-09T11:31:00.000Z","dateModified":"2026-12-09T11:31:00.000Z","wordCount":1585,"articleSection":"AI agent CTF","isBasedOn":"https://github.com/CyberKareem/AI-Prep/blob/04c87f5f0508d090c9c2324782a04cd7081e1b58/ARKX-CTF/levels/D2-keymaker.md","author":{"@id":"https://cyberkareem.com/#person"},"publisher":{"@id":"https://cyberkareem.com/#person"},"image":"https://cyberkareem.com/social/v2/writing/arkx-ctf-defcon-2-the-keymaker.png","mainEntityOfPage":"https://cyberkareem.com/writing/arkx-ctf-defcon-2-the-keymaker/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cyberkareem.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://cyberkareem.com/writing/"},{"@type":"ListItem","position":3,"name":"ARKX CTF DEFCON 2: The Keymaker Mints ECB Tokens You Can Cut to Admin","item":"https://cyberkareem.com/writing/arkx-ctf-defcon-2-the-keymaker/"}]}]}15:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2c"}}]
+16:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e41a53810bf6bdce.css","precedence":"next"}]
+17:["$","$L2d",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+1e:["$","meta","33",{"name":"twitter:image:width","content":"1200"}]
+1f:["$","meta","34",{"name":"twitter:image:height","content":"630"}]
+20:["$","link","35",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"32x32"}]
+21:["$","link","36",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}]
+22:["$","link","37",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}]
+23:["$","link","38",{"rel":"icon","href":"/icon-512.png","type":"image/png","sizes":"512x512"}]
+24:["$","link","39",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}]
+25:["$","$L2f","40",{}]
+28:true
+7:300
+2e:null
+7:C
+27:0
+9:"$undefined"
+5:"$undefined"
+26:"$undefined"
+18:"$undefined"
