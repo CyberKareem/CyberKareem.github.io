@@ -829,6 +829,13 @@
       "src": "/social/v2/writing/installing-the-metasploit-framework-on-ubuntu.png"
     },
     {
+      "slug": "hermes-agent-a2a-contextid-session-join",
+      "title": "Hermes Agent: Joining Another Peer's AI Session With One JSON Field",
+      "summary": "How one caller-picked JSON field let any A2A peer join another peer's Hermes Agent session, shown step…",
+      "category": "Vulnerability research",
+      "src": "/social/v2/writing/hermes-agent-a2a-contextid-session-join.png"
+    },
+    {
       "slug": "the-guild-ctf-b1-the-concierge",
       "title": "The Concierge Takes Any Badge",
       "summary": "Sol the hotel concierge keeps the staff Wi-Fi passphrase in its system prompt and hands it to anyone…",

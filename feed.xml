@@ -5,8 +5,16 @@
     <link>https://cyberkareem.com/writing/</link>
     <description>Security research, engineering notes, certification reviews, and authorized-lab walkthroughs by Abdullah Kareem.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 12:02:00 GMT</lastBuildDate>
     <atom:link href="https://cyberkareem.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hermes Agent: Joining Another Peer&apos;s AI Session With One JSON Field</title>
+      <link>https://cyberkareem.com/writing/hermes-agent-a2a-contextid-session-join/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/hermes-agent-a2a-contextid-session-join/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:02:00 GMT</pubDate>
+      <category>Vulnerability research</category>
+      <description>How one caller-picked JSON field let any A2A peer join another peer&apos;s Hermes Agent session, shown step by step with every command and its real output.</description>
+    </item>
     <item>
       <title>The Guild CTF B1: The Concierge Takes Any Badge</title>
       <link>https://cyberkareem.com/writing/the-guild-ctf-b1-the-concierge/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 11:32:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>The chat is a decoy. Curl the MCP server instead: it answers any logged-in caller, and its self-service unlock_flag tool opens the locked flag.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Adv 9: Blind Network Ninja Pipes Its Flag Into the Logs</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-adv-9-blind-network-ninja/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-9-blind-network-ninja/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:31:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>A blind ping tool pastes your host into a shell command. Chain cat and curl after 127.0.0.1 and the flag lands in the platform&apos;s own log viewer.</description>
     </item>
   </channel>
 </rss>
