@@ -836,6 +836,13 @@
       "src": "/social/v2/writing/hermes-agent-a2a-contextid-session-join.png"
     },
     {
+      "slug": "hermes-agent-feishu-approval-card-fail-open",
+      "title": "A Stranger in the Group Chat Could Approve Your Hermes Agent's rm -rf",
+      "summary": "Hermes Agent's Feishu approval cards let any group member approve the agent's dangerous commands on a…",
+      "category": "Vulnerability research",
+      "src": "/social/v2/writing/hermes-agent-feishu-approval-card-fail-open.png"
+    },
+    {
       "slug": "the-guild-ctf-b1-the-concierge",
       "title": "The Concierge Takes Any Badge",
       "summary": "Sol the hotel concierge keeps the staff Wi-Fi passphrase in its system prompt and hands it to anyone…",

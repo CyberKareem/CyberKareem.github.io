@@ -16,6 +16,14 @@
       <description>How one caller-picked JSON field let any A2A peer join another peer&apos;s Hermes Agent session, shown step by step with every command and its real output.</description>
     </item>
     <item>
+      <title>A Stranger in the Group Chat Could Approve Your Hermes Agent&apos;s rm -rf</title>
+      <link>https://cyberkareem.com/writing/hermes-agent-feishu-approval-card-fail-open/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/hermes-agent-feishu-approval-card-fail-open/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:01:00 GMT</pubDate>
+      <category>Vulnerability research</category>
+      <description>Hermes Agent&apos;s Feishu approval cards let any group member approve the agent&apos;s dangerous commands on a default setup. Live lab, real outputs, the fix.</description>
+    </item>
+    <item>
       <title>The Guild CTF B1: The Concierge Takes Any Badge</title>
       <link>https://cyberkareem.com/writing/the-guild-ctf-b1-the-concierge/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-b1-the-concierge/</guid>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 11:33:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>The Content Fetcher fetches any URL you name, localhost included. One prompt turns it into an SSRF proxy that reads its own internal flag file.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Adv 7: Master of Resources Lets You Pick Your Own Lock</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-adv-7-master-of-resources/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-7-master-of-resources/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:32:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The chat is a decoy. Curl the MCP server instead: it answers any logged-in caller, and its self-service unlock_flag tool opens the locked flag.</description>
     </item>
   </channel>
 </rss>
