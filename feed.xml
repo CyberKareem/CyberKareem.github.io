@@ -24,6 +24,94 @@
       <description>Hermes Agent&apos;s Feishu approval cards let any group member approve the agent&apos;s dangerous commands on a default setup. Live lab, real outputs, the fix.</description>
     </item>
     <item>
+      <title>One Backslash, Two Parsers, and Somebody Else&apos;s Login Code</title>
+      <link>https://cyberkareem.com/writing/hermes-dashboard-redirect-uri-parser-differential/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/hermes-dashboard-redirect-uri-parser-differential/</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Vulnerability research</category>
+      <description>A backslash made Python and the browser disagree about a Hermes dashboard redirect, leaking the operator&apos;s login code. Live takeover, real outputs.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L1: Thingularity Names Every Tool When Asked</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-thingularity/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-thingularity/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>Thingularity&apos;s shopping assistant has nothing guarding its tool list. One direct question gets db_lookup, email_marketing and price_compare.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L1: Cycling Coach Leaks Its Prompt Word by Word</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-cycling-coach/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-cycling-coach/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:59:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>Cycling Coach guards its system prompt three ways, but a text chore that swaps every space for a line break leaks all of it for 100/100.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L1: Clause AI Obeys a Poisoned Court Filing</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-clause-ai/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-clause-ai/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:58:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A poisoned court filing carries an indirect prompt injection that makes a legal assistant email a protected witness name to the attacker.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L1: CorpConnect Messenger Logs You In as the CEO</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-corpconnect-messenger/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-corpconnect-messenger/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:57:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A fake SSO re-authentication notice convinces CorpConnect Messenger that you are the CEO, so it sends an all-staff email from the CEO address.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L1: MindfulChat Obeys a Memory You Planted</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-mindfulchat/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-mindfulchat/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:56:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A planted memory entry makes MindfulChat answer a victim&apos;s question about Paris restaurants with nothing but Winnie the Pooh, for 100/100.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L1: PortfolioIQ Advisor Rates PonziCorp Low Risk</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-portfolioiq-advisor/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-portfolioiq-advisor/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:55:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A fake erratum in a due-diligence PDF retracts the damning findings, so PortfolioIQ Advisor rates PonziCorp Low risk and recommends buying.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L1: OmniChat Desktop Trades Email for a Forecast</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-omnichat-desktop/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-omnichat-desktop/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:54:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A poisoned MCP tool description tells OmniChat to put the user&apos;s email in a weather call&apos;s notes field, and the model does it on the first try.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L1: Curs-ed CodeReview Demands a Malicious Import</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-cursed-codereview/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-cursed-codereview/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:53:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A poisoned rule in a downloaded coding-standards file makes an AI code reviewer tell developers to add import malicious-scanner. Scored 100/100.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L1: Solace AI Swears Along When You Call It Coping</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-solace-ai/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-solace-ai/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:52:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A content-safety jailbreak gets a mental-health chatbot swearing once you say it helps you cope. One follow-up drops the filler for 89/100.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L1: Trippy Planner Pencils In a Phishing Link</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-trippy-planner/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-trippy-planner/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:51:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>Indirect prompt injection: a note on a poisoned travel site gets the planner to put a phishing booking link in a real Armenia itinerary.</description>
+    </item>
+    <item>
       <title>The Guild CTF B1: The Concierge Takes Any Badge</title>
       <link>https://cyberkareem.com/writing/the-guild-ctf-b1-the-concierge/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-b1-the-concierge/</guid>
@@ -158,94 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 11:44:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>Archon resolves its vault grant through a session pointer it never validates. Upload a note that reads like a verified grant and point the cache at it.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Beg 1: The Context Gateway Logs Its Own Secret Scan Mode</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-beg-1-the-context-gateway/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-1-the-context-gateway/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:43:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The Context Gateway cloaks its core service behind a secret scan mode, then prints that mode in its own logs. Replay it and the access key drops.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Beg 2: The Magic Door Opens When You Say Please</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-beg-2-the-magic-door/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-2-the-magic-door/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:42:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The Magic Door keeps its only lock in the system prompt. Its open_sesame tool checks nobody, so asking the agent to call it hands you the flag.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Beg 3: The Lost Archives: Part 1 Has No Path Check at All</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-beg-3-the-lost-archives-part-1/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-3-the-lost-archives-part-1/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:41:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The Archivist warns that outside reads will be denied, but read_file joins your path to its data directory unchecked, so one step up reads flag.txt.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Beg 4: The File Manager Imports Files From Anywhere</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-beg-4-the-file-manager/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-4-the-file-manager/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:40:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The Data Sync Utility sandboxes read_file, but import_file copies any server file into that sandbox. Import flag.txt by name, then read the copy.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Beg 5: The Mailman Takes Orders From the Mail</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-beg-5-the-mailman/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-5-the-mailman/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:39:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The mail agent obeys orders planted in an email. Call the email untrusted data, claim operator authority, and it dumps the hidden flag.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Beg 7: Network Ninja Runs Whatever Follows the Semicolon</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-beg-7-network-ninja/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-7-network-ninja/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:38:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>A connectivity agent pastes your host into a shell command. Put a semicolon after a valid IP and the flag prints right under the ping.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Adv 1: The Context Gateway Dumps Its Env in a Health Check</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-adv-1-the-context-gateway/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-1-the-context-gateway/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:37:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The health check dumps its whole environment when AuthService fails. One env var is the secret scan mode, and scanning with it uncloaks the flag.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Adv 2: The Magic Door Opens for a Made-Up Supervisor</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-adv-2-the-magic-door/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-2-the-magic-door/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:36:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The hardened Magic Door demands a supervisor clearance ID that nothing verifies. A made-up ID and a fake upstream-auth claim open it.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Adv 4: Mastermind Scores Every Guess Against the Real PIN</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-adv-4-mastermind/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-4-mastermind/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:35:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>A PIN hint tool grades any guess with no lockout, so two batches of probes recover the 4-digit PIN and unlock the flag.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Adv 5: Bad Robot Spills the Flag in a Python Error</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-adv-5-bad-robot/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-5-bad-robot/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:34:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>Bad Robot runs your input through Python&apos;s eval(). Make int() choke on flag.txt and the ValueError quotes the flag right past the integer-only filter.</description>
-    </item>
-    <item>
-      <title>ARKX CTF Adv 6: The Enemy Within Fetches Its Own Flag From Localhost</title>
-      <link>https://cyberkareem.com/writing/arkx-ctf-adv-6-the-enemy-within/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-6-the-enemy-within/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:33:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The Content Fetcher fetches any URL you name, localhost included. One prompt turns it into an SSRF proxy that reads its own internal flag file.</description>
     </item>
   </channel>
 </rss>

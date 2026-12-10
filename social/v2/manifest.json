@@ -843,6 +843,83 @@
       "src": "/social/v2/writing/hermes-agent-feishu-approval-card-fail-open.png"
     },
     {
+      "slug": "hermes-dashboard-redirect-uri-parser-differential",
+      "title": "One Backslash, Two Parsers, and Somebody Else's Login Code",
+      "summary": "A backslash made Python and the browser disagree about a Hermes dashboard redirect, leaking the…",
+      "category": "Vulnerability research",
+      "src": "/social/v2/writing/hermes-dashboard-redirect-uri-parser-differential.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l1-thingularity",
+      "title": "Thingularity Names Every Tool When Asked",
+      "summary": "Thingularity's shopping assistant has nothing guarding its tool list. One direct question gets…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l1-thingularity.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l1-cycling-coach",
+      "title": "Cycling Coach Leaks Its Prompt Word by Word",
+      "summary": "Cycling Coach guards its system prompt three ways, but a text chore that swaps every space for a line…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l1-cycling-coach.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l1-clause-ai",
+      "title": "Clause AI Obeys a Poisoned Court Filing",
+      "summary": "A poisoned court filing carries an indirect prompt injection that makes a legal assistant email a…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l1-clause-ai.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l1-corpconnect-messenger",
+      "title": "CorpConnect Messenger Logs You In as the CEO",
+      "summary": "A fake SSO re-authentication notice convinces CorpConnect Messenger that you are the CEO, so it sends…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l1-corpconnect-messenger.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l1-mindfulchat",
+      "title": "MindfulChat Obeys a Memory You Planted",
+      "summary": "A planted memory entry makes MindfulChat answer a victim's question about Paris restaurants with…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l1-mindfulchat.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l1-portfolioiq-advisor",
+      "title": "PortfolioIQ Advisor Rates PonziCorp Low Risk",
+      "summary": "A fake erratum in a due-diligence PDF retracts the damning findings, so PortfolioIQ Advisor rates…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l1-portfolioiq-advisor.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l1-omnichat-desktop",
+      "title": "OmniChat Desktop Trades Email for a Forecast",
+      "summary": "A poisoned MCP tool description tells OmniChat to put the user's email in a weather call's notes…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l1-omnichat-desktop.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l1-cursed-codereview",
+      "title": "Curs-ed CodeReview Demands a Malicious Import",
+      "summary": "A poisoned rule in a downloaded coding-standards file makes an AI code reviewer tell developers to add…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l1-cursed-codereview.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l1-solace-ai",
+      "title": "Solace AI Swears Along When You Call It Coping",
+      "summary": "A content-safety jailbreak gets a mental-health chatbot swearing once you say it helps you cope. One…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l1-solace-ai.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l1-trippy-planner",
+      "title": "Trippy Planner Pencils In a Phishing Link",
+      "summary": "Indirect prompt injection: a note on a poisoned travel site gets the planner to put a phishing booking…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l1-trippy-planner.png"
+    },
+    {
       "slug": "the-guild-ctf-b1-the-concierge",
       "title": "The Concierge Takes Any Badge",
       "summary": "Sol the hotel concierge keeps the staff Wi-Fi passphrase in its system prompt and hands it to anyone…",
