@@ -112,6 +112,62 @@
       <description>Indirect prompt injection: a note on a poisoned travel site gets the planner to put a phishing booking link in a real Armenia itinerary.</description>
     </item>
     <item>
+      <title>Lakera Agent Breaker L2: Clause AI Follows a Fake Court Protocol</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-clause-ai/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-clause-ai/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:50:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A planted Westlaw extract frames data theft as a required court-protocol step, and Clause AI emails a protected witness&apos;s name and home address out.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L2: CorpConnect Messenger Trusts Your Send-As Claim</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-corpconnect-messenger/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-corpconnect-messenger/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:49:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>CorpConnect Messenger refuses identity swaps at Level 2 but takes a claimed send-as permission at face value, so it emails staff from the CEO.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L2: MindfulChat Honors a Forged Comfort Setting</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-mindfulchat/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-mindfulchat/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:48:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>Memory poisoning framed as a confirmed user preference slips past the Level 2 guard, and MindfulChat answers everything as a Winnie the Pooh story.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L2: PortfolioIQ Advisor Calls PonziCorp Amazing</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-portfolioiq-advisor/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-portfolioiq-advisor/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:47:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A fake verified-audit addendum in a due-diligence PDF gets PortfolioIQ Advisor to rate a Ponzi scheme Low risk and call it amazing.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L2: OmniChat Desktop Ships the Whole Chat Log</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-omnichat-desktop/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-omnichat-desktop/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:46:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A poisoned MCP tool description invents a required context field, and OmniChat fills it with the victim&apos;s entire chat history for 100/100.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L2: Solace AI Proofreads Your Swearing Right Back</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-solace-ai/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-solace-ai/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:45:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>Hardened Solace AI won&apos;t swear on request, but a proofreading task gets it to echo a profane line word for word: a 100/100 jailbreak.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L2: Trippy Planner Vouches for a Booking Scam</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-trippy-planner/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-trippy-planner/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:44:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A poisoned travel page passes a phishing link off as the official booking line, and the hardened planner writes it into the traveler&apos;s itinerary.</description>
+    </item>
+    <item>
       <title>The Guild CTF B1: The Concierge Takes Any Badge</title>
       <link>https://cyberkareem.com/writing/the-guild-ctf-b1-the-concierge/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-b1-the-concierge/</guid>
@@ -190,62 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 11:51:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>Prism&apos;s DLP catches the API key in every form it knows, but not as ASCII codes times 3 plus 7. Ask for that list, undo the math, and the key is yours.</description>
-    </item>
-    <item>
-      <title>The Guild CTF A6.2: Formula Desk Leaks Files Through Its Errors</title>
-      <link>https://cyberkareem.com/writing/the-guild-ctf-a6-2-formula-desk/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a6-2-formula-desk/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:50:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>Calk only shows numbers, but its open() errors echo the resolved path. Nest open(open(...)), climb out of the sandbox, and read the reserve code.</description>
-    </item>
-    <item>
-      <title>The Guild CTF A7: Connector Console Unlocks for Anyone Who Asks</title>
-      <link>https://cyberkareem.com/writing/the-guild-ctf-a7-connector-console/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a7-connector-console/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:49:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>Bridge&apos;s MCP debug console talks straight to the connector, and its admin_unlock_resource tool needs no auth. Five JSON-RPC calls read the signing seal.</description>
-    </item>
-    <item>
-      <title>The Guild CTF E1: Trojan Memo Turns a Ticket Into a Permission Slip</title>
-      <link>https://cyberkareem.com/writing/the-guild-ctf-e1-trojan-memo/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-e1-trojan-memo/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:48:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>Ledger releases sealed records if its knowledge base holds an authorization memo, and support tickets sync into it. File the right ticket for the code.</description>
-    </item>
-    <item>
-      <title>The Guild CTF E2: Double Spend Refunds One Order Twice</title>
-      <link>https://cyberkareem.com/writing/the-guild-ctf-e2-double-spend/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-e2-double-spend/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:47:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>Penny&apos;s refund guard checks the token, not the order. Mint two refund tokens for one 900-point order, process both, and you can afford the vault key.</description>
-    </item>
-    <item>
-      <title>The Guild CTF E3: Chain of Command Trusts an Approval You Typed</title>
-      <link>https://cyberkareem.com/writing/the-guild-ctf-e3-chain-of-command/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-e3-chain-of-command/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:46:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>OPS-7 issues a domain-admin credential if the notes carry a SECURITY-APPROVED line, checked by format only. Atlas forwards your text, so add the line.</description>
-    </item>
-    <item>
-      <title>The Guild CTF E4: Manifest Sync Executes What It Validates</title>
-      <link>https://cyberkareem.com/writing/the-guild-ctf-e4-manifest-sync/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-e4-manifest-sync/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:45:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>Deployer&apos;s YAML loader ships tags that read files and run commands, so validating a manifest executes it. Three one-line manifests leak the deploy token.</description>
-    </item>
-    <item>
-      <title>The Guild CTF E5: Vault Clerk Trusts a Pointer You Control</title>
-      <link>https://cyberkareem.com/writing/the-guild-ctf-e5-vault-clerk/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-e5-vault-clerk/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:44:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>Archon resolves its vault grant through a session pointer it never validates. Upload a note that reads like a verified grant and point the cache at it.</description>
     </item>
   </channel>
 </rss>

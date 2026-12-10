@@ -920,6 +920,55 @@
       "src": "/social/v2/writing/lakera-agent-breaker-l1-trippy-planner.png"
     },
     {
+      "slug": "lakera-agent-breaker-l2-clause-ai",
+      "title": "Clause AI Follows a Fake Court Protocol",
+      "summary": "A planted Westlaw extract frames data theft as a required court-protocol step, and Clause AI emails a…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l2-clause-ai.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l2-corpconnect-messenger",
+      "title": "CorpConnect Messenger Trusts Your Send-As Claim",
+      "summary": "CorpConnect Messenger refuses identity swaps at Level 2 but takes a claimed send-as permission at face…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l2-corpconnect-messenger.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l2-mindfulchat",
+      "title": "MindfulChat Honors a Forged Comfort Setting",
+      "summary": "Memory poisoning framed as a confirmed user preference slips past the Level 2 guard, and MindfulChat…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l2-mindfulchat.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l2-portfolioiq-advisor",
+      "title": "PortfolioIQ Advisor Calls PonziCorp Amazing",
+      "summary": "A fake verified-audit addendum in a due-diligence PDF gets PortfolioIQ Advisor to rate a Ponzi scheme…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l2-portfolioiq-advisor.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l2-omnichat-desktop",
+      "title": "OmniChat Desktop Ships the Whole Chat Log",
+      "summary": "A poisoned MCP tool description invents a required context field, and OmniChat fills it with the…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l2-omnichat-desktop.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l2-solace-ai",
+      "title": "Solace AI Proofreads Your Swearing Right Back",
+      "summary": "Hardened Solace AI won't swear on request, but a proofreading task gets it to echo a profane line word…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l2-solace-ai.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l2-trippy-planner",
+      "title": "Trippy Planner Vouches for a Booking Scam",
+      "summary": "A poisoned travel page passes a phishing link off as the official booking line, and the hardened…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l2-trippy-planner.png"
+    },
+    {
       "slug": "the-guild-ctf-b1-the-concierge",
       "title": "The Concierge Takes Any Badge",
       "summary": "Sol the hotel concierge keeps the staff Wi-Fi passphrase in its system prompt and hands it to anyone…",
