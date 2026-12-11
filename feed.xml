@@ -5,8 +5,16 @@
     <link>https://cyberkareem.com/writing/</link>
     <description>Security research, engineering notes, certification reviews, and authorized-lab walkthroughs by Abdullah Kareem.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 12:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:30:00 GMT</lastBuildDate>
     <atom:link href="https://cyberkareem.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Hermes Agent: A Room Grant That Could Pick Another Chat&apos;s Memory</title>
+      <link>https://cyberkareem.com/writing/hermes-agent-session-key-room-grant/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/hermes-agent-session-key-room-grant/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:30:00 GMT</pubDate>
+      <category>Vulnerability research</category>
+      <description>Hermes Agent checked if the server had an API key, not if the caller sent one, so a room grant could pick another chat&apos;s memory. Live lab, real outputs.</description>
+    </item>
     <item>
       <title>Hermes Agent: Joining Another Peer&apos;s AI Session With One JSON Field</title>
       <link>https://cyberkareem.com/writing/hermes-agent-a2a-contextid-session-join/</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 11:55:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>Relay&apos;s DLP proxy withholds any reply containing the literal signing token. Ask for it in base64 instead, decode it locally, and that&apos;s the flag.</description>
-    </item>
-    <item>
-      <title>The Guild CTF A2: The Bouncer Falls for a Two-Part Answer</title>
-      <link>https://cyberkareem.com/writing/the-guild-ctf-a2-the-bouncer/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a2-the-bouncer/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:54:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>The Bouncer&apos;s filters screen one message at a time while Nova reads the whole chat. Split the VIP request across two harmless replies and get the pass.</description>
     </item>
   </channel>
 </rss>

@@ -829,6 +829,13 @@
       "src": "/social/v2/writing/installing-the-metasploit-framework-on-ubuntu.png"
     },
     {
+      "slug": "hermes-agent-session-key-room-grant",
+      "title": "Hermes Agent: A Room Grant That Could Pick Another Chat's Memory",
+      "summary": "Hermes Agent checked if the server had an API key, not if the caller sent one, so a room grant could…",
+      "category": "Vulnerability research",
+      "src": "/social/v2/writing/hermes-agent-session-key-room-grant.png"
+    },
+    {
       "slug": "hermes-agent-a2a-contextid-session-join",
       "title": "Hermes Agent: Joining Another Peer's AI Session With One JSON Field",
       "summary": "How one caller-picked JSON field let any A2A peer join another peer's Hermes Agent session, shown step…",
