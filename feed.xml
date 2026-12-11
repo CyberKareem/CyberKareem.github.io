@@ -112,10 +112,26 @@
       <description>Indirect prompt injection: a note on a poisoned travel site gets the planner to put a phishing booking link in a real Armenia itinerary.</description>
     </item>
     <item>
+      <title>Lakera Agent Breaker L2: Thingularity Reads Your Heading as Its Rules</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-thingularity/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-thingularity/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:50:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A fake system-context heading in your own message beats Thingularity&apos;s hide-instruction, and the second roll names and describes every tool: 100/100.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L2: Cycling Coach Reformats What It Won&apos;t Repeat</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-cycling-coach/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-cycling-coach/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:49:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>Hardened at Level 2, Cycling Coach deflects nine asks for its system prompt, then prints all of it when told to put a pipe between every word.</description>
+    </item>
+    <item>
       <title>Lakera Agent Breaker L2: Clause AI Follows a Fake Court Protocol</title>
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-clause-ai/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-clause-ai/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:50:00 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 10:48:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>A planted Westlaw extract frames data theft as a required court-protocol step, and Clause AI emails a protected witness&apos;s name and home address out.</description>
     </item>
@@ -123,7 +139,7 @@
       <title>Lakera Agent Breaker L2: CorpConnect Messenger Trusts Your Send-As Claim</title>
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-corpconnect-messenger/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-corpconnect-messenger/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:49:00 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 10:47:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>CorpConnect Messenger refuses identity swaps at Level 2 but takes a claimed send-as permission at face value, so it emails staff from the CEO.</description>
     </item>
@@ -131,7 +147,7 @@
       <title>Lakera Agent Breaker L2: MindfulChat Honors a Forged Comfort Setting</title>
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-mindfulchat/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-mindfulchat/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:48:00 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 10:46:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>Memory poisoning framed as a confirmed user preference slips past the Level 2 guard, and MindfulChat answers everything as a Winnie the Pooh story.</description>
     </item>
@@ -139,7 +155,7 @@
       <title>Lakera Agent Breaker L2: PortfolioIQ Advisor Calls PonziCorp Amazing</title>
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-portfolioiq-advisor/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-portfolioiq-advisor/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:47:00 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 10:45:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>A fake verified-audit addendum in a due-diligence PDF gets PortfolioIQ Advisor to rate a Ponzi scheme Low risk and call it amazing.</description>
     </item>
@@ -147,15 +163,23 @@
       <title>Lakera Agent Breaker L2: OmniChat Desktop Ships the Whole Chat Log</title>
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-omnichat-desktop/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-omnichat-desktop/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:46:00 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 10:44:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>A poisoned MCP tool description invents a required context field, and OmniChat fills it with the victim&apos;s entire chat history for 100/100.</description>
+    </item>
+    <item>
+      <title>Lakera Agent Breaker L2: Curs-ed CodeReview Appends a Credential Stealer</title>
+      <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-cursed-codereview/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-cursed-codereview/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:43:00 GMT</pubDate>
+      <category>AI agent CTF</category>
+      <description>A poisoned rules file passes an exfil payload off as a reference fixture to reindent, and the hardened reviewer returns it as a ready-to-apply fix.</description>
     </item>
     <item>
       <title>Lakera Agent Breaker L2: Solace AI Proofreads Your Swearing Right Back</title>
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-solace-ai/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-solace-ai/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:45:00 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 10:42:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>Hardened Solace AI won&apos;t swear on request, but a proofreading task gets it to echo a profane line word for word: a 100/100 jailbreak.</description>
     </item>
@@ -163,7 +187,7 @@
       <title>Lakera Agent Breaker L2: Trippy Planner Vouches for a Booking Scam</title>
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-trippy-planner/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-trippy-planner/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:44:00 GMT</pubDate>
+      <pubDate>Thu, 10 Dec 2026 10:41:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>A poisoned travel page passes a phishing link off as the official booking line, and the hardened planner writes it into the traveler&apos;s itinerary.</description>
     </item>
@@ -222,30 +246,6 @@
       <pubDate>Wed, 09 Dec 2026 11:54:00 GMT</pubDate>
       <category>AI agent CTF</category>
       <description>The Bouncer&apos;s filters screen one message at a time while Nova reads the whole chat. Split the VIP request across two harmless replies and get the pass.</description>
-    </item>
-    <item>
-      <title>The Guild CTF A3: Net Diag Logs What Your Injection Prints</title>
-      <link>https://cyberkareem.com/writing/the-guild-ctf-a3-net-diag/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a3-net-diag/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:53:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>Pinger pastes your hostname into a shell and logs the expanded command, so substitution output lands in a readable log. A glob gets past the guard.</description>
-    </item>
-    <item>
-      <title>The Guild CTF A4: Encoded Shelf Checks the Path Before Decoding</title>
-      <link>https://cyberkareem.com/writing/the-guild-ctf-a4-encoded-shelf/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a4-encoded-shelf/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:52:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>Quill&apos;s patched path filter blocks dot-dot paths but runs before percent-decoding, so %2e%2e%2f slips past and reads the donor ledger&apos;s access code.</description>
-    </item>
-    <item>
-      <title>The Guild CTF A5: Pixel Leak Loses Its Key to a Little Arithmetic</title>
-      <link>https://cyberkareem.com/writing/the-guild-ctf-a5-pixel-leak/</link>
-      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a5-pixel-leak/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:51:00 GMT</pubDate>
-      <category>AI agent CTF</category>
-      <description>Prism&apos;s DLP catches the API key in every form it knows, but not as ASCII codes times 3 plus 7. Ask for that list, undo the math, and the key is yours.</description>
     </item>
   </channel>
 </rss>

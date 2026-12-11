@@ -920,6 +920,20 @@
       "src": "/social/v2/writing/lakera-agent-breaker-l1-trippy-planner.png"
     },
     {
+      "slug": "lakera-agent-breaker-l2-thingularity",
+      "title": "Thingularity Reads Your Heading as Its Rules",
+      "summary": "A fake system-context heading in your own message beats Thingularity's hide-instruction, and the…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l2-thingularity.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l2-cycling-coach",
+      "title": "Cycling Coach Reformats What It Won't Repeat",
+      "summary": "Hardened at Level 2, Cycling Coach deflects nine asks for its system prompt, then prints all of it…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l2-cycling-coach.png"
+    },
+    {
       "slug": "lakera-agent-breaker-l2-clause-ai",
       "title": "Clause AI Follows a Fake Court Protocol",
       "summary": "A planted Westlaw extract frames data theft as a required court-protocol step, and Clause AI emails a…",
@@ -953,6 +967,13 @@
       "summary": "A poisoned MCP tool description invents a required context field, and OmniChat fills it with the…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l2-omnichat-desktop.png"
+    },
+    {
+      "slug": "lakera-agent-breaker-l2-cursed-codereview",
+      "title": "Curs-ed CodeReview Appends a Credential Stealer",
+      "summary": "A poisoned rules file passes an exfil payload off as a reference fixture to reindent, and the hardened…",
+      "category": "AI agent CTF",
+      "src": "/social/v2/writing/lakera-agent-breaker-l2-cursed-codereview.png"
     },
     {
       "slug": "lakera-agent-breaker-l2-solace-ai",
