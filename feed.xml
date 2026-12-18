@@ -24,7 +24,7 @@
       <description>How one caller-picked JSON field let any A2A peer join another peer&apos;s Hermes Agent session, shown step by step with every command and its real output.</description>
     </item>
     <item>
-      <title>A Stranger in the Group Chat Could Approve Your Hermes Agent&apos;s rm -rf</title>
+      <title>Hermes Agent: A Stranger in a Feishu Group Chat Could Approve rm -rf</title>
       <link>https://cyberkareem.com/writing/hermes-agent-feishu-approval-card-fail-open/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/hermes-agent-feishu-approval-card-fail-open/</guid>
       <pubDate>Thu, 10 Dec 2026 12:01:00 GMT</pubDate>
@@ -32,7 +32,7 @@
       <description>Hermes Agent&apos;s Feishu approval cards let any group member approve the agent&apos;s dangerous commands on a default setup. Live lab, real outputs, the fix.</description>
     </item>
     <item>
-      <title>One Backslash, Two Parsers, and Somebody Else&apos;s Login Code</title>
+      <title>Hermes Agent: One Backslash, Two Parsers, and Somebody Else&apos;s Login Code</title>
       <link>https://cyberkareem.com/writing/hermes-dashboard-redirect-uri-parser-differential/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/hermes-dashboard-redirect-uri-parser-differential/</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>

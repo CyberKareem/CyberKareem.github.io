@@ -844,14 +844,14 @@
     },
     {
       "slug": "hermes-agent-feishu-approval-card-fail-open",
-      "title": "A Stranger in the Group Chat Could Approve Your Hermes Agent's rm -rf",
+      "title": "Hermes Agent: A Stranger in a Feishu Group Chat Could Approve rm -rf",
       "summary": "Hermes Agent's Feishu approval cards let any group member approve the agent's dangerous commands on a…",
       "category": "Vulnerability research",
       "src": "/social/v2/writing/hermes-agent-feishu-approval-card-fail-open.png"
     },
     {
       "slug": "hermes-dashboard-redirect-uri-parser-differential",
-      "title": "One Backslash, Two Parsers, and Somebody Else's Login Code",
+      "title": "Hermes Agent: One Backslash, Two Parsers, and Somebody Else's Login Code",
       "summary": "A backslash made Python and the browser disagree about a Hermes dashboard redirect, leaking the…",
       "category": "Vulnerability research",
       "src": "/social/v2/writing/hermes-dashboard-redirect-uri-parser-differential.png"
