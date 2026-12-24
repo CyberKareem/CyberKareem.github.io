@@ -1,8 +1,11 @@
-:HL["/_next/static/css/29aaf26aeca5b105.css","style"]
-:HL["/_next/static/css/002b9aba7026535a.css","style"]
-:HL["/fonts/instrument-serif-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/fonts/plex-sans-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/fonts/plex-mono-600.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/61bb4af94f59e88e.css","style"]
+:HL["/_next/static/css/fe71eead037ffc99.css","style"]
+:HL["/fonts/space-grotesk-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-sans-400-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-sans-600-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-400-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-600-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-700-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"projects","h":64,"c":"$Q2"}]]
-0:{"b":"ddC_RcSmY2laJBHPkFOkc","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"NKzrcSzNK4fmrwwktyfg-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

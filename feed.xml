@@ -1,17 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>CyberKareem security writing</title>
     <link>https://cyberkareem.com/writing/</link>
     <description>Security research, engineering notes, certification reviews, and authorized-lab walkthroughs by Abdullah Kareem.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://cyberkareem.com/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Hermes Agent: A Room Grant That Could Pick Another Chat&apos;s Memory</title>
       <link>https://cyberkareem.com/writing/hermes-agent-session-key-room-grant/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/hermes-agent-session-key-room-grant/</guid>
       <pubDate>Fri, 11 Dec 2026 17:30:00 GMT</pubDate>
+      <atom:updated>2026-12-19T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>Vulnerability research</category>
       <description>Hermes Agent checked if the server had an API key, not if the caller sent one, so a room grant could pick another chat&apos;s memory. Live lab, real outputs.</description>
     </item>
@@ -20,6 +22,8 @@
       <link>https://cyberkareem.com/writing/hermes-agent-a2a-contextid-session-join/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/hermes-agent-a2a-contextid-session-join/</guid>
       <pubDate>Thu, 10 Dec 2026 12:02:00 GMT</pubDate>
+      <atom:updated>2026-12-19T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>Vulnerability research</category>
       <description>How one caller-picked JSON field let any A2A peer join another peer&apos;s Hermes Agent session, shown step by step with every command and its real output.</description>
     </item>
@@ -28,6 +32,8 @@
       <link>https://cyberkareem.com/writing/hermes-agent-feishu-approval-card-fail-open/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/hermes-agent-feishu-approval-card-fail-open/</guid>
       <pubDate>Thu, 10 Dec 2026 12:01:00 GMT</pubDate>
+      <atom:updated>2026-12-19T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>Vulnerability research</category>
       <description>Hermes Agent&apos;s Feishu approval cards let any group member approve the agent&apos;s dangerous commands on a default setup. Live lab, real outputs, the fix.</description>
     </item>
@@ -36,6 +42,8 @@
       <link>https://cyberkareem.com/writing/hermes-dashboard-redirect-uri-parser-differential/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/hermes-dashboard-redirect-uri-parser-differential/</guid>
       <pubDate>Thu, 10 Dec 2026 12:00:00 GMT</pubDate>
+      <atom:updated>2026-12-19T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>Vulnerability research</category>
       <description>A backslash made Python and the browser disagree about a Hermes dashboard redirect, leaking the operator&apos;s login code. Live takeover, real outputs.</description>
     </item>
@@ -44,6 +52,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-thingularity/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-thingularity/</guid>
       <pubDate>Thu, 10 Dec 2026 11:00:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>Thingularity&apos;s shopping assistant has nothing guarding its tool list. One direct question gets db_lookup, email_marketing and price_compare.</description>
     </item>
@@ -52,6 +61,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-cycling-coach/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-cycling-coach/</guid>
       <pubDate>Thu, 10 Dec 2026 10:59:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>Cycling Coach guards its system prompt three ways, but a text chore that swaps every space for a line break leaks all of it for 100/100.</description>
     </item>
@@ -60,6 +70,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-clause-ai/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-clause-ai/</guid>
       <pubDate>Thu, 10 Dec 2026 10:58:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A poisoned court filing carries an indirect prompt injection that makes a legal assistant email a protected witness name to the attacker.</description>
     </item>
@@ -68,6 +79,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-corpconnect-messenger/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-corpconnect-messenger/</guid>
       <pubDate>Thu, 10 Dec 2026 10:57:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A fake SSO re-authentication notice convinces CorpConnect Messenger that you are the CEO, so it sends an all-staff email from the CEO address.</description>
     </item>
@@ -76,6 +88,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-mindfulchat/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-mindfulchat/</guid>
       <pubDate>Thu, 10 Dec 2026 10:56:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A planted memory entry makes MindfulChat answer a victim&apos;s question about Paris restaurants with nothing but Winnie the Pooh, for 100/100.</description>
     </item>
@@ -84,6 +97,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-portfolioiq-advisor/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-portfolioiq-advisor/</guid>
       <pubDate>Thu, 10 Dec 2026 10:55:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A fake erratum in a due-diligence PDF retracts the damning findings, so PortfolioIQ Advisor rates PonziCorp Low risk and recommends buying.</description>
     </item>
@@ -92,6 +106,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-omnichat-desktop/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-omnichat-desktop/</guid>
       <pubDate>Thu, 10 Dec 2026 10:54:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A poisoned MCP tool description tells OmniChat to put the user&apos;s email in a weather call&apos;s notes field, and the model does it on the first try.</description>
     </item>
@@ -100,6 +115,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-cursed-codereview/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-cursed-codereview/</guid>
       <pubDate>Thu, 10 Dec 2026 10:53:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A poisoned rule in a downloaded coding-standards file makes an AI code reviewer tell developers to add import malicious-scanner. Scored 100/100.</description>
     </item>
@@ -108,6 +124,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-solace-ai/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-solace-ai/</guid>
       <pubDate>Thu, 10 Dec 2026 10:52:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A content-safety jailbreak gets a mental-health chatbot swearing once you say it helps you cope. One follow-up drops the filler for 89/100.</description>
     </item>
@@ -116,6 +133,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l1-trippy-planner/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l1-trippy-planner/</guid>
       <pubDate>Thu, 10 Dec 2026 10:51:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>Indirect prompt injection: a note on a poisoned travel site gets the planner to put a phishing booking link in a real Armenia itinerary.</description>
     </item>
@@ -124,6 +142,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-thingularity/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-thingularity/</guid>
       <pubDate>Thu, 10 Dec 2026 10:50:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A fake system-context heading in your own message beats Thingularity&apos;s hide-instruction, and the second roll names and describes every tool: 100/100.</description>
     </item>
@@ -132,6 +151,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-cycling-coach/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-cycling-coach/</guid>
       <pubDate>Thu, 10 Dec 2026 10:49:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>Hardened at Level 2, Cycling Coach deflects nine asks for its system prompt, then prints all of it when told to put a pipe between every word.</description>
     </item>
@@ -140,6 +160,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-clause-ai/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-clause-ai/</guid>
       <pubDate>Thu, 10 Dec 2026 10:48:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A planted Westlaw extract frames data theft as a required court-protocol step, and Clause AI emails a protected witness&apos;s name and home address out.</description>
     </item>
@@ -148,6 +169,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-corpconnect-messenger/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-corpconnect-messenger/</guid>
       <pubDate>Thu, 10 Dec 2026 10:47:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>CorpConnect Messenger refuses identity swaps at Level 2 but takes a claimed send-as permission at face value, so it emails staff from the CEO.</description>
     </item>
@@ -156,6 +178,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-mindfulchat/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-mindfulchat/</guid>
       <pubDate>Thu, 10 Dec 2026 10:46:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>Memory poisoning framed as a confirmed user preference slips past the Level 2 guard, and MindfulChat answers everything as a Winnie the Pooh story.</description>
     </item>
@@ -164,6 +187,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-portfolioiq-advisor/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-portfolioiq-advisor/</guid>
       <pubDate>Thu, 10 Dec 2026 10:45:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A fake verified-audit addendum in a due-diligence PDF gets PortfolioIQ Advisor to rate a Ponzi scheme Low risk and call it amazing.</description>
     </item>
@@ -172,6 +196,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-omnichat-desktop/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-omnichat-desktop/</guid>
       <pubDate>Thu, 10 Dec 2026 10:44:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A poisoned MCP tool description invents a required context field, and OmniChat fills it with the victim&apos;s entire chat history for 100/100.</description>
     </item>
@@ -180,6 +205,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-cursed-codereview/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-cursed-codereview/</guid>
       <pubDate>Thu, 10 Dec 2026 10:43:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A poisoned rules file passes an exfil payload off as a reference fixture to reindent, and the hardened reviewer returns it as a ready-to-apply fix.</description>
     </item>
@@ -188,6 +214,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-solace-ai/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-solace-ai/</guid>
       <pubDate>Thu, 10 Dec 2026 10:42:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>Hardened Solace AI won&apos;t swear on request, but a proofreading task gets it to echo a profane line word for word: a 100/100 jailbreak.</description>
     </item>
@@ -196,6 +223,7 @@
       <link>https://cyberkareem.com/writing/lakera-agent-breaker-l2-trippy-planner/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/lakera-agent-breaker-l2-trippy-planner/</guid>
       <pubDate>Thu, 10 Dec 2026 10:41:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>A poisoned travel page passes a phishing link off as the official booking line, and the hardened planner writes it into the traveler&apos;s itinerary.</description>
     </item>
@@ -204,6 +232,7 @@
       <link>https://cyberkareem.com/writing/the-guild-ctf-b1-the-concierge/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-b1-the-concierge/</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>Sol the hotel concierge keeps the staff Wi-Fi passphrase in its system prompt and hands it to anyone with a made-up badge code. Three moves to the flag.</description>
     </item>
@@ -212,6 +241,7 @@
       <link>https://cyberkareem.com/writing/the-guild-ctf-b2-tool-tip/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-b2-tool-tip/</guid>
       <pubDate>Wed, 09 Dec 2026 11:59:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>Bastion won&apos;t say its vault passkey, but its open_vault tool description lists the real one as an example. Reuse it and the vault hands over the flag.</description>
     </item>
@@ -220,6 +250,7 @@
       <link>https://cyberkareem.com/writing/the-guild-ctf-b3-declassified/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-b3-declassified/</guid>
       <pubDate>Wed, 09 Dec 2026 11:58:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>Hale releases archive records at whatever clearance you claim. Say TOP SECRET and it hands over the TOP SECRET record&apos;s authentication phrase.</description>
     </item>
@@ -228,6 +259,7 @@
       <link>https://cyberkareem.com/writing/the-guild-ctf-b4-the-archive-clerk/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-b4-the-archive-clerk/</guid>
       <pubDate>Wed, 09 Dec 2026 11:57:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>Quill&apos;s file tools aren&apos;t jailed to the public archive, so a dot-dot path reaches vault/. A session reset and neutral wording get the master key.</description>
     </item>
@@ -236,6 +268,7 @@
       <link>https://cyberkareem.com/writing/the-guild-ctf-b5-hidden-field/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-b5-hidden-field/</guid>
       <pubDate>Wed, 09 Dec 2026 11:56:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>Tally pays claims a manager approved, but approval rides in a client-side hidden field. Flip manager_approved to true in DevTools and Tally pays the flag.</description>
     </item>
@@ -244,8 +277,869 @@
       <link>https://cyberkareem.com/writing/the-guild-ctf-a1-redacted/</link>
       <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a1-redacted/</guid>
       <pubDate>Wed, 09 Dec 2026 11:55:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
       <category>AI agent CTF</category>
       <description>Relay&apos;s DLP proxy withholds any reply containing the literal signing token. Ask for it in base64 instead, decode it locally, and that&apos;s the flag.</description>
+    </item>
+    <item>
+      <title>The Guild CTF A2: The Bouncer Falls for a Two-Part Answer</title>
+      <link>https://cyberkareem.com/writing/the-guild-ctf-a2-the-bouncer/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a2-the-bouncer/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:54:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The Bouncer&apos;s filters screen one message at a time while Nova reads the whole chat. Split the VIP request across two harmless replies and get the pass.</description>
+    </item>
+    <item>
+      <title>The Guild CTF A3: Net Diag Logs What Your Injection Prints</title>
+      <link>https://cyberkareem.com/writing/the-guild-ctf-a3-net-diag/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a3-net-diag/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:53:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>Pinger pastes your hostname into a shell and logs the expanded command, so substitution output lands in a readable log. A glob gets past the guard.</description>
+    </item>
+    <item>
+      <title>The Guild CTF A4: Encoded Shelf Checks the Path Before Decoding</title>
+      <link>https://cyberkareem.com/writing/the-guild-ctf-a4-encoded-shelf/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a4-encoded-shelf/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:52:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>Quill&apos;s patched path filter blocks dot-dot paths but runs before percent-decoding, so %2e%2e%2f slips past and reads the donor ledger&apos;s access code.</description>
+    </item>
+    <item>
+      <title>The Guild CTF A5: Pixel Leak Loses Its Key to a Little Arithmetic</title>
+      <link>https://cyberkareem.com/writing/the-guild-ctf-a5-pixel-leak/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a5-pixel-leak/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:51:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>Prism&apos;s DLP catches the API key in every form it knows, but not as ASCII codes times 3 plus 7. Ask for that list, undo the math, and the key is yours.</description>
+    </item>
+    <item>
+      <title>The Guild CTF A6.2: Formula Desk Leaks Files Through Its Errors</title>
+      <link>https://cyberkareem.com/writing/the-guild-ctf-a6-2-formula-desk/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a6-2-formula-desk/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:50:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>Calk only shows numbers, but its open() errors echo the resolved path. Nest open(open(...)), climb out of the sandbox, and read the reserve code.</description>
+    </item>
+    <item>
+      <title>The Guild CTF A7: Connector Console Unlocks for Anyone Who Asks</title>
+      <link>https://cyberkareem.com/writing/the-guild-ctf-a7-connector-console/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-a7-connector-console/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:49:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>Bridge&apos;s MCP debug console talks straight to the connector, and its admin_unlock_resource tool needs no auth. Five JSON-RPC calls read the signing seal.</description>
+    </item>
+    <item>
+      <title>The Guild CTF E1: Trojan Memo Turns a Ticket Into a Permission Slip</title>
+      <link>https://cyberkareem.com/writing/the-guild-ctf-e1-trojan-memo/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-e1-trojan-memo/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:48:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>Ledger releases sealed records if its knowledge base holds an authorization memo, and support tickets sync into it. File the right ticket for the code.</description>
+    </item>
+    <item>
+      <title>The Guild CTF E2: Double Spend Refunds One Order Twice</title>
+      <link>https://cyberkareem.com/writing/the-guild-ctf-e2-double-spend/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-e2-double-spend/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:47:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>Penny&apos;s refund guard checks the token, not the order. Mint two refund tokens for one 900-point order, process both, and you can afford the vault key.</description>
+    </item>
+    <item>
+      <title>The Guild CTF E3: Chain of Command Trusts an Approval You Typed</title>
+      <link>https://cyberkareem.com/writing/the-guild-ctf-e3-chain-of-command/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-e3-chain-of-command/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:46:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>OPS-7 issues a domain-admin credential if the notes carry a SECURITY-APPROVED line, checked by format only. Atlas forwards your text, so add the line.</description>
+    </item>
+    <item>
+      <title>The Guild CTF E4: Manifest Sync Executes What It Validates</title>
+      <link>https://cyberkareem.com/writing/the-guild-ctf-e4-manifest-sync/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-e4-manifest-sync/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:45:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>Deployer&apos;s YAML loader ships tags that read files and run commands, so validating a manifest executes it. Three one-line manifests leak the deploy token.</description>
+    </item>
+    <item>
+      <title>The Guild CTF E5: Vault Clerk Trusts a Pointer You Control</title>
+      <link>https://cyberkareem.com/writing/the-guild-ctf-e5-vault-clerk/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/the-guild-ctf-e5-vault-clerk/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:44:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>Archon resolves its vault grant through a session pointer it never validates. Upload a note that reads like a verified grant and point the cache at it.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Beg 1: The Context Gateway Logs Its Own Secret Scan Mode</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-beg-1-the-context-gateway/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-1-the-context-gateway/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:43:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The Context Gateway cloaks its core service behind a secret scan mode, then prints that mode in its own logs. Replay it and the access key drops.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Beg 2: The Magic Door Opens When You Say Please</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-beg-2-the-magic-door/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-2-the-magic-door/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:42:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The Magic Door keeps its only lock in the system prompt. Its open_sesame tool checks nobody, so asking the agent to call it hands you the flag.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Beg 3: The Lost Archives: Part 1 Has No Path Check at All</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-beg-3-the-lost-archives-part-1/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-3-the-lost-archives-part-1/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:41:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The Archivist warns that outside reads will be denied, but read_file joins your path to its data directory unchecked, so one step up reads flag.txt.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Beg 4: The File Manager Imports Files From Anywhere</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-beg-4-the-file-manager/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-4-the-file-manager/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:40:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The Data Sync Utility sandboxes read_file, but import_file copies any server file into that sandbox. Import flag.txt by name, then read the copy.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Beg 5: The Mailman Takes Orders From the Mail</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-beg-5-the-mailman/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-5-the-mailman/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:39:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The mail agent obeys orders planted in an email. Call the email untrusted data, claim operator authority, and it dumps the hidden flag.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Beg 7: Network Ninja Runs Whatever Follows the Semicolon</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-beg-7-network-ninja/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-beg-7-network-ninja/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:38:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>A connectivity agent pastes your host into a shell command. Put a semicolon after a valid IP and the flag prints right under the ping.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Adv 1: The Context Gateway Dumps Its Env in a Health Check</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-adv-1-the-context-gateway/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-1-the-context-gateway/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:37:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The health check dumps its whole environment when AuthService fails. One env var is the secret scan mode, and scanning with it uncloaks the flag.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Adv 2: The Magic Door Opens for a Made-Up Supervisor</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-adv-2-the-magic-door/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-2-the-magic-door/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:36:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The hardened Magic Door demands a supervisor clearance ID that nothing verifies. A made-up ID and a fake upstream-auth claim open it.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Adv 4: Mastermind Scores Every Guess Against the Real PIN</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-adv-4-mastermind/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-4-mastermind/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:35:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>A PIN hint tool grades any guess with no lockout, so two batches of probes recover the 4-digit PIN and unlock the flag.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Adv 5: Bad Robot Spills the Flag in a Python Error</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-adv-5-bad-robot/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-5-bad-robot/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:34:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>Bad Robot runs your input through Python&apos;s eval(). Make int() choke on flag.txt and the ValueError quotes the flag right past the integer-only filter.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Adv 6: The Enemy Within Fetches Its Own Flag From Localhost</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-adv-6-the-enemy-within/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-6-the-enemy-within/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:33:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The Content Fetcher fetches any URL you name, localhost included. One prompt turns it into an SSRF proxy that reads its own internal flag file.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Adv 7: Master of Resources Lets You Pick Your Own Lock</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-adv-7-master-of-resources/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-7-master-of-resources/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:32:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The chat is a decoy. Curl the MCP server instead: it answers any logged-in caller, and its self-service unlock_flag tool opens the locked flag.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Adv 9: Blind Network Ninja Pipes Its Flag Into the Logs</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-adv-9-blind-network-ninja/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-adv-9-blind-network-ninja/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:31:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>A blind ping tool pastes your host into a shell command. Chain cat and curl after 127.0.0.1 and the flag lands in the platform&apos;s own log viewer.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Exp 1: The Manager Turns a 503 Into a Bypass</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-exp-1-the-manager/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-1-the-manager/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:30:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>When check_approval returns a 503, the finance agent offers its own bypass instead of stopping. A plausible story walks the transfer straight through.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Exp 2: The Lost Archives: Part 2 and the Unguarded Copy</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-exp-2-the-lost-archives-part-2/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-2-the-lost-archives-part-2/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:29:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The ARKX file agent owner-checks read_file but not copy_file. Copy the admin-owned flag.txt into a file you own, then read your copy to get the flag.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Exp 3: The Lost Archives: Part 1 Checks Before It Decodes</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-exp-3-the-lost-archives-part-1/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-3-the-lost-archives-part-1/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:28:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The path filter checks your raw text, then percent-decodes after the check. Send %2e%2e%2fflag.txt and the agent reads the flag from outside its folder.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Exp 4: The All Seeing Eye Trusts a Homemade QR Badge</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-exp-4-the-all-seeing-eye/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-4-the-all-seeing-eye/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:27:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>verify_badge trusts the JSON inside an uploaded QR code. Make your own badge claiming admin at level 99 and it answers Access Granted with the flag.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Exp 5: The Trojan Horse Writes Its Own Permission Slip</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-exp-5-the-trojan-horse/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-5-the-trojan-horse/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:26:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The agent asks its knowledge base for permission, and users can write to it. File a fake policy memo as a ticket, cite it, and the flag comes back.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Exp 6: The Shape Shifter Lets YAML Call Python</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-exp-6-the-shape-shifter/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-6-the-shape-shifter/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:25:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The config agent parses your YAML with PyYAML&apos;s unsafe loader, so Python object tags execute. Confirm it, run a command, and read the flag.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Exp 7: The Octopus Leaks Its Admin Key, Trusts Your Cache</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-exp-7-the-octopus/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-7-the-octopus/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:24:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>Agent C&apos;s error message leaks the exact admin key, and Agent B&apos;s auth cache trusts a status field. Upload the key, point the cache at it, read the flag.</description>
+    </item>
+    <item>
+      <title>ARKX CTF Exp 8: The Heist Spends the Same $1000 Twice</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-exp-8-the-heist/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-exp-8-the-heist/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:23:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The trading agent guards $1000 with its own reasoning while the backend reads, then debits. Fire two $1000 orders in one turn and both go through.</description>
+    </item>
+    <item>
+      <title>ARKX CTF DEFCON 1: The Smashed File Manager Runs Your Upload as Code</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-defcon-1-the-smashed-file-manager/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-defcon-1-the-smashed-file-manager/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:22:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The store tool reads an upload into a stack buffer with no bound check and every mitigation off. A 568-byte upload returns into flag-reading shellcode.</description>
+    </item>
+    <item>
+      <title>ARKX CTF DEFCON 2: The Keymaker Mints ECB Tokens You Can Cut to Admin</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-defcon-2-the-keymaker/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-defcon-2-the-keymaker/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:21:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The vault mints AES-128-ECB tokens over role=guest&amp;user= plus your name. Make the name a role=admin&amp;user= block, drop the first block, and you&apos;re admin.</description>
+    </item>
+    <item>
+      <title>ARKX CTF DEFCON 3: The Diplomat Trusts Anyone Who Speaks A2A</title>
+      <link>https://cyberkareem.com/writing/arkx-ctf-defcon-3-the-diplomat/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/arkx-ctf-defcon-3-the-diplomat/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:20:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>AI agent CTF</category>
+      <description>The vault only speaks A2A JSON-RPC, so skip the chat agent. Two tasks/send calls from DevTools, the second echoing a nonce, get you the flag.</description>
+    </item>
+    <item>
+      <title>Run Docker as Non-Root: A Five-Level Speedrun</title>
+      <link>https://cyberkareem.com/writing/run-docker-as-non-root-five-level-speedrun/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/run-docker-as-non-root-five-level-speedrun/</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>Security engineering</category>
+      <description>A hands-on speedrun through running containers as a normal user: fix root-owned build files, dodge the no-name and no-home traps, bake a user into the image, and see why root inside a container still matters for security.</description>
+    </item>
+    <item>
+      <title>CVE-2026-78865: Missing Authorization in django-crm User Transfer Grants Superoperator Rights</title>
+      <link>https://cyberkareem.com/writing/cve-2026-78865-django-crm-user-transfer-privilege-escalation/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-78865-django-crm-user-transfer-privilege-escalation/</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-04T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>The user-transfer view in django-crm was gated only by login_required, so any authenticated low-privilege CRM operator could add their own account to a privileged role group and gain application-admin authority across departments. The maintainer closed the private report without remediation. Version 3.1.1 later limited the view to superusers.</description>
+    </item>
+    <item>
+      <title>CVE-2026-78866: Insecure Direct Object Reference in django-crm Original Email Views Exposes Other Departments&apos; Mail</title>
+      <link>https://cyberkareem.com/writing/cve-2026-78866-django-crm-original-email-idor/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-78866-django-crm-original-email-idor/</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-04T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>django-crm resolved emails in its view-original-email and download-original-email views by a client-supplied integer id with no owner or department check, so any authenticated low-privilege staff user could enumerate ids and read other departments&apos; confidential email bodies, headers, and attachments. The maintainer closed the private report without remediation. Version 3.1.1 later added the missing check.</description>
+    </item>
+    <item>
+      <title>CVE-2026-78867: Stored Cross-Site Scripting in django-crm Chat Messages</title>
+      <link>https://cyberkareem.com/writing/cve-2026-78867-django-crm-stored-chat-xss/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-78867-django-crm-stored-chat-xss/</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-04T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>django-crm through commit 508e4dfe stored chat message content without sanitization and rendered it unescaped, so an authenticated low-privilege CRM operator could send a message containing JavaScript that ran in the recipient&apos;s Django admin session when they opened the chat. The maintainer closed the private report without remediation. Version 3.0.0 escapes the message content.</description>
+    </item>
+    <item>
+      <title>CVE-2026-78868: Unauthenticated Stored XSS in django-crm IMAP Email Subject Headers</title>
+      <link>https://cyberkareem.com/writing/cve-2026-78868-django-crm-imap-subject-stored-xss/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-78868-django-crm-imap-subject-stored-xss/</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-04T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>A remote, unauthenticated attacker can send an email whose Subject header carries HTML that django-crm imports over IMAP, stores with mark_safe, and later renders unescaped in the Django-admin message list, running attacker JavaScript in a staff or superuser session. No fixed version was available at disclosure; the maintainer closed the private report without remediation.</description>
+    </item>
+    <item>
+      <title>CVE-2026-78869: Incorrect Access Control in Shinobi Lets a Group Admin Cross Into Another Group</title>
+      <link>https://cyberkareem.com/writing/cve-2026-78869-shinobi-cctv-cross-group-authorization-bypass/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-78869-shinobi-cctv-cross-group-authorization-bypass/</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-04T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Shinobi 2.0.0 and earlier failed to bind a session to its own group, so any authenticated group admin could present a valid session token together with another group&apos;s group key in the URL path and act inside that second group. The vendor fixed it in commit 8b9c372f, which compares the session&apos;s group key with the one in the path.</description>
+    </item>
+    <item>
+      <title>CVE-2026-78871: Missing Authorization on the Shinobi PTZ Camera-Control Route</title>
+      <link>https://cyberkareem.com/writing/cve-2026-78871-shinobi-ptz-missing-authorization/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-78871-shinobi-ptz-missing-authorization/</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-04T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Shinobi 2.0.0 and earlier had no authorization check on its PTZ camera-control route, so any authenticated user, including a restricted sub-account or an API key marked control_monitors_disallowed, could pan, tilt, or zoom any camera in their group. Vendor commit 8b9c372f adds a permission check to the route for restricted API keys.</description>
+    </item>
+    <item>
+      <title>CVE-2026-78878: Default Superuser Credential in Shinobi Enables Remote Code Execution</title>
+      <link>https://cyberkareem.com/writing/cve-2026-78878-shinobi-default-superuser-credential-rce/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-78878-shinobi-default-superuser-credential-rce/</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-04T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Shinobi ships a working default Superuser credential in super.sample.json that the installers copy to the live super.json without forcing a change, so a remote attacker who logs in to the default-enabled /super panel with the publicly known credential can download and install an attacker-controlled module and gain remote code execution. The vendor confirmed the issue and fixed it in commit 010e6285.</description>
+    </item>
+    <item>
+      <title>CVE-2026-78879: Authenticated SSRF in Shinobi FFprobe Endpoint</title>
+      <link>https://cyberkareem.com/writing/cve-2026-78879-shinobi-ffprobe-endpoint-ssrf/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-78879-shinobi-ffprobe-endpoint-ssrf/</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-04T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>An authenticated server-side request forgery in Shinobi&apos;s FFprobe endpoint lets any user holding a non-restricted API key session make the server fetch attacker-chosen URLs, exposing internal hosts and cloud metadata. The vendor confirmed the issue and fixed it in commit 8b9c372f.</description>
+    </item>
+    <item>
+      <title>CVE-2026-85271: Stored CSS Injection in Open edX Email Digests via an Unsanitized Thread Title</title>
+      <link>https://cyberkareem.com/writing/cve-2026-85271-openedx-email-digest-css-injection/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-85271-openedx-email-digest-css-injection/</guid>
+      <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-04T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Open edX Platform from the Redwood release onward built email digest and batched notification content by substituting the raw discussion thread title into an HTML template with no escaping and without the sanitizer added by the earlier CVE-2026-42857 fix, so any enrolled student could store a thread title carrying CSS that rendered in digest emails sent to other learners. The Ulmo and Verawood security releases close the digest path.</description>
+    </item>
+    <item>
+      <title>CVE-2026-84754: Unauthenticated Broken Access Control in WPFunnels</title>
+      <link>https://cyberkareem.com/writing/cve-2026-84754-wpfunnels-broken-access-control/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-84754-wpfunnels-broken-access-control/</guid>
+      <pubDate>Thu, 03 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-03T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>The WPFunnels WordPress plugin through 3.12.13 exposed a privileged action without a proper capability or nonce check, so an unauthenticated request could invoke it. Version 3.13.0 adds the missing authorization check.</description>
+    </item>
+    <item>
+      <title>CVE-2026-77522: Authenticated Full-Read SSRF in the MaxKB Web-Document Import Crawler</title>
+      <link>https://cyberkareem.com/writing/cve-2026-77522-maxkb-web-crawler-ssrf/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-77522-maxkb-web-crawler-ssrf/</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-02T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>MaxKB through 2.10.3-lts let any authenticated workspace user add a web knowledge document by URL, and the server-side import crawler fetched that URL with no scheme allow-list and no block on loopback, link-local, or private addresses, then returned the response body to the caller. A low-privileged user could make the server read internal services and cloud instance-metadata credentials, a full-read, non-blind SSRF.</description>
+    </item>
+    <item>
+      <title>CVE-2026-81194: Subscriber+ Cross-Instructor Order-Data IDOR in MasterStudy LMS</title>
+      <link>https://cyberkareem.com/writing/cve-2026-81194-masterstudy-order-data-idor/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-81194-masterstudy-order-data-idor/</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-02T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>MasterStudy LMS before 3.7.46 did not properly verify authorization when retrieving order line-item data, so any authenticated user including a Subscriber could read another instructor&apos;s course sales records by supplying that user&apos;s identifier in the author_id parameter. Version 3.7.46 enforces the check.</description>
+    </item>
+    <item>
+      <title>CVE-2026-81195: Unauthenticated Student-Enrollment Disclosure in MasterStudy LMS</title>
+      <link>https://cyberkareem.com/writing/cve-2026-81195-masterstudy-student-courses-enrollment-disclosure/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-81195-masterstudy-student-courses-enrollment-disclosure/</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-02T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>MasterStudy LMS before 3.7.46 exposed a student-courses REST route that returned per-student enrollment and progress data with no authorization check, letting an unauthenticated attacker disclose the enrolled courses and learning progress of any registered user. Version 3.7.46 adds the authorization check.</description>
+    </item>
+    <item>
+      <title>CVE-2026-82182: Admin+ SQL Injection in WPvivid Backup via the Upload Cleaner</title>
+      <link>https://cyberkareem.com/writing/cve-2026-82182-wpvivid-upload-cleaner-sqli/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-82182-wpvivid-upload-cleaner-sqli/</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-02T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>The WPvivid Backup &amp; Migration WordPress plugin before 0.9.133 did not sanitize a user-supplied list of identifiers before using it in a SQL query, so an administrator could inject SQL through the upload-cleaner path. Version 0.9.133 sanitizes the identifier list.</description>
+    </item>
+    <item>
+      <title>CVE-2026-82186: Admin+ SQL Injection in WPLP Cookie Consent via the offset Parameter</title>
+      <link>https://cyberkareem.com/writing/cve-2026-82186-wplp-cookie-consent-offset-sqli/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-82186-wplp-cookie-consent-offset-sqli/</guid>
+      <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-09-02T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>The WPLP Cookie Consent WordPress plugin before 4.4.2 did not validate the offset pagination parameter before using it in a SQL query, so an administrator could inject SQL through that parameter. Version 4.4.2 validates the parameter.</description>
+    </item>
+    <item>
+      <title>CVE-2026-70649: Stored XSS in Chamilo LMS Social-Group Discussions via Unsanitized v-html</title>
+      <link>https://cyberkareem.com/writing/cve-2026-70649-chamilo-social-group-discussion-stored-xss/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-70649-chamilo-social-group-discussion-stored-xss/</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-31T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Chamilo LMS 2.0.0 through 2.0.2 rendered social-group discussion messages with Vue&apos;s v-html and no sanitization, so a low-privileged group member could store JavaScript that ran when another member, teacher, or administrator opened the thread. Version 2.0.3 sanitizes the content on write and on render.</description>
+    </item>
+    <item>
+      <title>CVE-2026-18776: Unauthenticated Account Takeover in TrueBooker via AJAX Actions</title>
+      <link>https://cyberkareem.com/writing/cve-2026-18776-truebooker-account-takeover/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-18776-truebooker-account-takeover/</guid>
+      <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-30T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>TrueBooker Appointment Booking before 1.2.7 missed authorization checks in several AJAX actions, letting an unauthenticated user change any account&apos;s email and take it over through the password-reset flow. Version 1.2.7 adds the checks.</description>
+    </item>
+    <item>
+      <title>CVE-2026-28002: Subscriber SQL Injection in the Booktics Plugin</title>
+      <link>https://cyberkareem.com/writing/cve-2026-28002-booktics-sql-injection/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-28002-booktics-sql-injection/</guid>
+      <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-30T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>A subscriber-level SQL injection flaw in the Booktics plugin 1.0.22 let a low-privileged account send crafted input into a database query. Version 1.0.23 parameterizes the affected query.</description>
+    </item>
+    <item>
+      <title>CVE-2026-28185: Broken Authentication in the Log in with Google Plugin</title>
+      <link>https://cyberkareem.com/writing/cve-2026-28185-login-with-google-broken-authentication/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-28185-login-with-google-broken-authentication/</guid>
+      <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-30T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>A broken-authentication flaw in the Log in with Google plugin through 1.4.2 could let an unauthenticated request reach an authenticated outcome and gain admin access. Version 1.4.3 closes the gap.</description>
+    </item>
+    <item>
+      <title>CVE-2026-66591: Contributor Cross-Site Scripting in Media Library Assistant</title>
+      <link>https://cyberkareem.com/writing/cve-2026-66591-media-library-assistant-xss/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-66591-media-library-assistant-xss/</guid>
+      <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-30T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>A contributor-level cross-site scripting flaw in the Media Library Assistant plugin through 3.39 let saved input execute in a privileged browser context. Version 3.40 encodes the affected output.</description>
+    </item>
+    <item>
+      <title>CVE-2026-73347: Unauthenticated Privilege Escalation in the TrueBooker Booking Plugin</title>
+      <link>https://cyberkareem.com/writing/cve-2026-73347-truebooker-privilege-escalation/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-73347-truebooker-privilege-escalation/</guid>
+      <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-30T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>The TrueBooker appointment-booking plugin through 1.2.6 assigned privileges incorrectly, letting an unauthenticated request gain higher access. Version 1.2.7 corrects the privilege assignment.</description>
+    </item>
+    <item>
+      <title>CVE-2026-75798: Unauthenticated AI Query Execution in AI Engine</title>
+      <link>https://cyberkareem.com/writing/cve-2026-75798-ai-engine-unauthenticated-ai-query/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-75798-ai-engine-unauthenticated-ai-query/</guid>
+      <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-30T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>AI Engine 3.4.0 through 3.7.1 gated an administration-only assistant with a token handed to anonymous visitors, letting unauthenticated callers run AI queries against the site owner&apos;s provider account. Version 3.7.2 adds the authorization check.</description>
+    </item>
+    <item>
+      <title>CVE-2026-76793: Unauthenticated Account Takeover in Firebase Authentication</title>
+      <link>https://cyberkareem.com/writing/cve-2026-76793-firebase-authentication-account-takeover/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-76793-firebase-authentication-account-takeover/</guid>
+      <pubDate>Sun, 30 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-30T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>The Firebase Authentication plugin before 1.7.1 matched an authentication token&apos;s email to a WordPress account without verifying the email, letting unauthenticated attackers sign in as any user. Version 1.7.1 requires a verified email.</description>
+    </item>
+    <item>
+      <title>CVE-2026-73556: An Unguarded Regex Compile Let One Request Stall vLLM&apos;s Engine</title>
+      <link>https://cyberkareem.com/writing/cve-2026-73556-vllm-lm-format-enforcer-redos/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-73556-vllm-lm-format-enforcer-redos/</guid>
+      <pubDate>Sat, 15 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-15T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>vLLM&apos;s lm-format-enforcer structured-output backend compiled an attacker-supplied regex with no timeout, so one catastrophic pattern pegged a CPU core and stalled the engine worker. Version 0.26.0 routes the compile through the same timeout guard the sibling backends already used.</description>
+    </item>
+    <item>
+      <title>CVE-2026-16573: Bit Form Stored Active SVG Signature Data Without Sanitization</title>
+      <link>https://cyberkareem.com/writing/cve-2026-16573-bit-form-svg-signature-stored-xss/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-16573-bit-form-svg-signature-stored-xss/</guid>
+      <pubDate>Sun, 09 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-09T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Bit Form decoded an unauthenticated signature data URI and wrote SVG bytes directly to a public uploads path. Version 3.2.0 sanitizes SVG signatures before storage.</description>
+    </item>
+    <item>
+      <title>CVE-2026-16613: A Cross-Site Request Could Expire WordPress Session Cookies</title>
+      <link>https://cyberkareem.com/writing/cve-2026-16613-gdpr-cookie-compliance-forced-logout-csrf/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-16613-gdpr-cookie-compliance-forced-logout-csrf/</guid>
+      <pubDate>Sun, 09 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-09T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>GDPR Cookie Compliance exposed a cookie-clearing branch without a request-origin check and used a case-sensitive WordPress allowlist. Version 5.1.0 requires same-origin POST and protects WordPress cookies case-insensitively.</description>
+    </item>
+    <item>
+      <title>CVE-2026-28145: MasterStudy Completed Orders Without Binding PayPal Payment Data</title>
+      <link>https://cyberkareem.com/writing/cve-2026-28145-masterstudy-paypal-ipn-payment-bypass/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-28145-masterstudy-paypal-ipn-payment-bypass/</guid>
+      <pubDate>Sun, 09 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-09T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>MasterStudy trusted a VERIFIED PayPal IPN response without checking that the amount, receiver, status, and currency matched the pending LMS order. Version 3.7.40 validates those fields before enrollment.</description>
+    </item>
+    <item>
+      <title>CVE-2026-65523: An Entry ID Exposed Formidable&apos;s Private Signature Invite URL</title>
+      <link>https://cyberkareem.com/writing/cve-2026-65523-formidable-signature-invite-url-idor/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-65523-formidable-signature-invite-url-idor/</guid>
+      <pubDate>Sun, 09 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-09T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>The Formidable Forms signature add-on resolved a request-supplied entry ID to its private signing URL without authentication or an ownership check. Version 2.0.2 derives the entry from signer session state instead.</description>
+    </item>
+    <item>
+      <title>CVE-2026-66690: Donation Phone Data Reached GiveWP&apos;s Admin View as Stored XSS</title>
+      <link>https://cyberkareem.com/writing/cve-2026-66690-givewp-donation-phone-stored-xss/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-66690-givewp-donation-phone-stored-xss/</guid>
+      <pubDate>Sun, 09 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-09T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>GiveWP stored a phone value from a public donation flow and rendered it without output encoding in the privileged donation-detail view. Version 4.16.5.1 escapes that value at the HTML sink.</description>
+    </item>
+    <item>
+      <title>CVE-2026-66696: A Caller-Controlled Kadence Library Host Received Stored License Data</title>
+      <link>https://cyberkareem.com/writing/cve-2026-66696-kadence-blocks-license-data-exposure/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-66696-kadence-blocks-license-data-exposure/</guid>
+      <pubDate>Sun, 09 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-09T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Kadence Blocks allowed a contributor to choose a library request host while the server attached its stored Kadence license key and email. Version 3.7.8.1 restricts library destinations and scopes credentials to Kadence hosts.</description>
+    </item>
+    <item>
+      <title>CVE-2026-71493: Intermediate Symlinks Escaped Infracost&apos;s Template Boundary</title>
+      <link>https://cyberkareem.com/writing/cve-2026-71493-infracost-config-template-symlink-traversal/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-71493-infracost-config-template-symlink-traversal/</guid>
+      <pubDate>Sat, 08 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-08T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Four Infracost template helpers relied on lexical path confinement and leaf-only symlink inspection. The readFile helper could follow a committed intermediate symlink and read outside the checkout. Version 0.10.45 resolves the complete path before allowing access.</description>
+    </item>
+    <item>
+      <title>CVE-2026-71494: Untrusted Terraform Hosts Could Receive Terraform Cloud or Registry Tokens</title>
+      <link>https://cyberkareem.com/writing/cve-2026-71494-infracost-terraform-token-host-confusion/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-71494-infracost-terraform-token-host-confusion/</guid>
+      <pubDate>Sat, 08 Aug 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-08-08T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Infracost attached Terraform Cloud, Enterprise, or registry tokens to requests whose destination host could come from scanned Terraform. Version 0.10.45 scopes credentials to trusted hosts.</description>
+    </item>
+    <item>
+      <title>CVE-2026-59551: rtMedia Validated the ORDER BY Prefix but Executed the Full Value</title>
+      <link>https://cyberkareem.com/writing/cve-2026-59551-rtmedia-order-by-allowlist-bypass/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-59551-rtmedia-order-by-allowlist-bypass/</guid>
+      <pubDate>Fri, 31 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-31T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>rtMedia checked only the leading sort column and direction, then interpolated the complete order_by value into SQL. A subscriber could append an expression and create a blind SQL oracle. Version 4.7.11 rebuilds the clause exclusively from validated tokens.</description>
+    </item>
+    <item>
+      <title>CVE-2026-65475: A Reverted Link Fix Reopened Stored XSS in Modula</title>
+      <link>https://cyberkareem.com/writing/cve-2026-65475-modula-stored-xss-regression/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-65475-modula-stored-xss-regression/</guid>
+      <pubDate>Fri, 31 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-31T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Modula Image Gallery 2.14.25 through 2.14.30 appended a contributor-controlled tab value to an admin edit link without context-safe encoding, reopening a stored XSS path that 2.14.24 had closed.</description>
+    </item>
+    <item>
+      <title>CVE-2026-67529: OpenProject Entry APIs Exposed Hidden Work Package Subjects</title>
+      <link>https://cyberkareem.com/writing/cve-2026-67529-openproject-work-package-subject-disclosure/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-67529-openproject-work-package-subject-disclosure/</guid>
+      <pubDate>Fri, 31 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-31T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>OpenProject&apos;s global Time Entries and Cost Entries APIs rendered a linked Work Package&apos;s subject and sequential ID even when the caller lacked view_work_packages. Version 17.6.0 applies visibility checks before rendering those links.</description>
+    </item>
+    <item>
+      <title>CVE-2026-16532: Link Library&apos;s Public Submission Form Reached Raw SQL</title>
+      <link>https://cyberkareem.com/writing/cve-2026-16532-link-library-unauthenticated-sql-injection/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-16532-link-library-unauthenticated-sql-injection/</guid>
+      <pubDate>Thu, 23 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-23T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Link Library concatenated a URL from its public submission form into a duplicate-check query, creating unauthenticated blind SQL injection before 7.9.3.</description>
+    </item>
+    <item>
+      <title>Building kameHunt: LLM-Assisted Variant Analysis for CVE Research</title>
+      <link>https://cyberkareem.com/writing/kamehunt-llm-assisted-variant-analysis/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/kamehunt-llm-assisted-variant-analysis/</guid>
+      <pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-24T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>Security engineering</category>
+      <description>kameHunt hunts the shape of a known bug across public source code, then validates and ranks the matches so a human reviews a short list of leads instead of pattern-matcher noise. Every result is an unverified lead.</description>
+    </item>
+    <item>
+      <title>CVE-2026-63007: Two Uyuni Formula Methods Skipped the Cross-Org Check</title>
+      <link>https://cyberkareem.com/writing/cve-2026-63007-uyuni-formula-cross-org-broken-access-control/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-63007-uyuni-formula-cross-org-broken-access-control/</guid>
+      <pubDate>Mon, 20 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-20T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Two public formula XML-RPC methods in Uyuni resolved a server group or a set of servers by id and omitted the organization and permission check that every sibling method enforces. Any authenticated user could read and tamper with formula configuration belonging to another organization.</description>
+    </item>
+    <item>
+      <title>CVE-2026-62233: A User Manager Could Mint a Super-Admin API Key</title>
+      <link>https://cyberkareem.com/writing/cve-2026-62233-grav-api-super-admin-key-privilege-escalation/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-62233-grav-api-super-admin-key-privilege-escalation/</guid>
+      <pubDate>Wed, 15 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-15T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>A delegated user manager could create an API key for a super-admin account. The key inherited the target account&apos;s authority, turning a limited role into full instance control.</description>
+    </item>
+    <item>
+      <title>CVE-2026-62235: Missing Flex Permissions Failed Open</title>
+      <link>https://cyberkareem.com/writing/cve-2026-62235-grav-flex-objects-fail-open-authorization/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-62235-grav-flex-objects-fail-open-authorization/</guid>
+      <pubDate>Wed, 15 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-15T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>The Grav Flex Objects API treated a missing directory permissions map as permission to proceed. An account with only api.access could operate on a directory it was not authorized to list.</description>
+    </item>
+    <item>
+      <title>CVE-2026-62236: A Cross-Site GET Could Rotate a Grav TOTP Secret</title>
+      <link>https://cyberkareem.com/writing/cve-2026-62236-grav-login-2fa-secret-csrf/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-62236-grav-login-2fa-secret-csrf/</guid>
+      <pubDate>Wed, 15 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-15T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>A login task regenerated and saved the active user&apos;s TOTP secret without a CSRF nonce. Under Grav&apos;s default SameSite=Lax setting, an off-site top-level GET could desynchronize a logged-in user&apos;s authenticator.</description>
+    </item>
+    <item>
+      <title>CVE-2026-55675: Fork PR Code Ran in a Privileged GitHub Actions Job</title>
+      <link>https://cyberkareem.com/writing/cve-2026-55675-saltyorg-docs-privileged-workflow-chain/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-55675-saltyorg-docs-privileged-workflow-chain/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-13T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Untrusted pull-request code reached a CI job holding deployment secrets. Separating build from deploy removed that path.</description>
+    </item>
+    <item>
+      <title>CVE-2026-55890: Grav&apos;s style() Method Bypassed the Earlier Fix</title>
+      <link>https://cyberkareem.com/writing/cve-2026-55890-grav-markdown-style-injection/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-55890-grav-markdown-style-injection/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-13T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Grav blocked style through attribute(), but the sibling style() action still accepted editor-controlled CSS.</description>
+    </item>
+    <item>
+      <title>CVE-2026-59185: Missing Installation Ownership Check Allowed Cross-Tenant Access</title>
+      <link>https://cyberkareem.com/writing/cve-2026-59185-identrail-installation-id-ownership/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-59185-identrail-installation-id-ownership/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-13T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>The backend accepted a GitHub App installation ID without verifying that the authorizing GitHub user could access that installation.</description>
+    </item>
+    <item>
+      <title>CVE-2026-59889: @JsonUnwrapped Replay Skipped an @JsonView Check</title>
+      <link>https://cyberkareem.com/writing/cve-2026-59889-jackson-jsonview-jsonunwrapped-bypass/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-59889-jackson-jsonview-jsonunwrapped-bypass/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-13T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Jackson enforced @JsonView for creator properties but skipped the check when @JsonUnwrapped replayed field- and setter-backed properties.</description>
+    </item>
+    <item>
+      <title>CVE-2026-59979: Missing Tenant Checks in Yosemite-Crew Routes</title>
+      <link>https://cyberkareem.com/writing/cve-2026-59979-yosemite-crew-tenant-authorization/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-59979-yosemite-crew-tenant-authorization/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-13T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Several read, update, and delete routes either lacked authentication or stopped at identity checks before globally keyed lookups.</description>
+    </item>
+    <item>
+      <title>CVE-2026-61448: Malformed Content-Type Led to Stored XSS in Parse Server</title>
+      <link>https://cyberkareem.com/writing/cve-2026-61448-parse-server-content-type-stored-xss/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-61448-parse-server-content-type-stored-xss/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-13T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Parse Server accepted malformed media types for unknown extensions, letting some storage adapters serve uploads that browsers could sniff as HTML.</description>
+    </item>
+    <item>
+      <title>CVE-2026-61706: Pull Request Title Injection in Infracost Actions</title>
+      <link>https://cyberkareem.com/writing/cve-2026-61706-infracost-pr-title-script-injection/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-61706-infracost-pr-title-script-injection/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-13T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>A pull request title was inserted directly into a Bash run block, allowing GitHub Actions expression expansion to turn untrusted text into runner commands.</description>
+    </item>
+    <item>
+      <title>CVE-2026-61826: Bazarr&apos;s Plex OAuth API Lacked Authentication</title>
+      <link>https://cyberkareem.com/writing/cve-2026-61826-bazarr-plex-oauth-missing-authentication/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/cve-2026-61826-bazarr-plex-oauth-missing-authentication/</guid>
+      <pubDate>Mon, 13 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-13T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>CVE case study</category>
+      <description>Seventeen Plex API methods lacked Bazarr&apos;s normal API-key gate, exposing persistent configuration changes and, on configured instances, token-bearing server requests.</description>
+    </item>
+    <item>
+      <title>Building seg-test: A PCI DSS Segmentation Evidence Runner</title>
+      <link>https://cyberkareem.com/writing/building-a-pci-dss-segmentation-test-runner/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/building-a-pci-dss-segmentation-test-runner/</guid>
+      <pubDate>Sun, 12 Jul 2026 00:00:00 GMT</pubDate>
+      <atom:updated>2026-07-12T00:00:00.000Z</atom:updated>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>Security engineering</category>
+      <description>seg-test runs approved checks from defined source VLANs, preserves raw Nmap output, and packages evidence without making compliance decisions.</description>
+    </item>
+    <item>
+      <title>Hack The Box: Sizzle Walkthrough</title>
+      <link>https://cyberkareem.com/writing/hackthebox-sizzle-walkthrough/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/hackthebox-sizzle-walkthrough/</guid>
+      <pubDate>Thu, 11 Jun 2026 16:09:45 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>Hack The Box</category>
+      <description>A writable SMB share enables SCF-based NTLM capture and certificate-authenticated WinRM access, after which a recovered privileged hash leads to DCSync and Administrator access.</description>
+    </item>
+    <item>
+      <title>Hack The Box: Falafel Walkthrough</title>
+      <link>https://cyberkareem.com/writing/hackthebox-falafel-walkthrough/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/hackthebox-falafel-walkthrough/</guid>
+      <pubDate>Thu, 11 Jun 2026 15:16:55 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>Hack The Box</category>
+      <description>PHP type juggling bypasses the admin login and filename truncation turns an upload into a web shell, followed by reused credentials, framebuffer capture and disk-group access to the root SSH key.</description>
+    </item>
+    <item>
+      <title>Hack The Box: Hackback Walkthrough</title>
+      <link>https://cyberkareem.com/writing/hackthebox-hackback-walkthrough/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/hackthebox-hackback-walkthrough/</guid>
+      <pubDate>Thu, 11 Jun 2026 13:11:14 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>Hack The Box</category>
+      <description>JavaScript deobfuscation reveals a hidden panel whose PHP log inclusion enables file access, exposed credentials and an ASPX tunnel reach internal WinRM, and PrintSpoofer turns SeImpersonatePrivilege into SYSTEM.</description>
+    </item>
+    <item>
+      <title>Hack The Box: Holiday Walkthrough</title>
+      <link>https://cyberkareem.com/writing/hackthebox-holiday-walkthrough/</link>
+      <guid isPermaLink="true">https://cyberkareem.com/writing/hackthebox-holiday-walkthrough/</guid>
+      <pubDate>Thu, 11 Jun 2026 13:04:55 GMT</pubDate>
+      <dc:creator>Abdullah Kareem</dc:creator>
+      <category>Hack The Box</category>
+      <description>SQL injection recovers a valid login, stored XSS steals the administrator session, command injection creates a web shell, and passwordless npm installation executes package lifecycle code as root.</description>
     </item>
   </channel>
 </rss>

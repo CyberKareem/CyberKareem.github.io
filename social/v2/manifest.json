@@ -81,1604 +81,1604 @@
   "writing": [
     {
       "slug": "cve-2026-73556-vllm-lm-format-enforcer-redos",
-      "title": "CVE-2026-73556",
-      "summary": "An Unguarded Regex Compile Let One Request Stall vLLM's Engine",
+      "title": "An Unguarded Regex Compile Let One Request Stall vLLM's Engine",
+      "summary": "vLLM's lm-format-enforcer structured-output backend compiled an attacker-supplied regex with no timeout, so one catastrophic pattern pegged a CPU core and stalled the engine worker.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-73556-vllm-lm-format-enforcer-redos.png"
     },
     {
       "slug": "cve-2026-66696-kadence-blocks-license-data-exposure",
-      "title": "CVE-2026-66696",
-      "summary": "A Caller-Controlled Kadence Library Host Received Stored License Data",
+      "title": "A Caller-Controlled Kadence Library Host Received Stored License Data",
+      "summary": "Kadence Blocks allowed a contributor to choose a library request host while the server attached its stored Kadence license key and email.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-66696-kadence-blocks-license-data-exposure.png"
     },
     {
       "slug": "cve-2026-66690-givewp-donation-phone-stored-xss",
-      "title": "CVE-2026-66690",
-      "summary": "Donation Phone Data Reached GiveWP's Admin View as Stored XSS",
+      "title": "Donation Phone Data Reached GiveWP's Admin View as Stored XSS",
+      "summary": "GiveWP stored a phone value from a public donation flow and rendered it without output encoding in the privileged donation-detail view. Version 4.16.5.1 escapes that value at the HTML sink.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-66690-givewp-donation-phone-stored-xss.png"
     },
     {
       "slug": "cve-2026-65523-formidable-signature-invite-url-idor",
-      "title": "CVE-2026-65523",
-      "summary": "An Entry ID Exposed Formidable's Private Signature Invite URL",
+      "title": "An Entry ID Exposed Formidable's Private Signature Invite URL",
+      "summary": "The Formidable Forms signature add-on resolved a request-supplied entry ID to its private signing URL without authentication or an ownership check.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-65523-formidable-signature-invite-url-idor.png"
     },
     {
       "slug": "cve-2026-28145-masterstudy-paypal-ipn-payment-bypass",
-      "title": "CVE-2026-28145",
-      "summary": "MasterStudy Completed Orders Without Binding PayPal Payment Data",
+      "title": "MasterStudy Completed Orders Without Binding PayPal Payment Data",
+      "summary": "MasterStudy trusted a VERIFIED PayPal IPN response without checking that the amount, receiver, status, and currency matched the pending LMS order.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-28145-masterstudy-paypal-ipn-payment-bypass.png"
     },
     {
       "slug": "cve-2026-16613-gdpr-cookie-compliance-forced-logout-csrf",
-      "title": "CVE-2026-16613",
-      "summary": "A Cross-Site Request Could Expire WordPress Session Cookies",
+      "title": "A Cross-Site Request Could Expire WordPress Session Cookies",
+      "summary": "GDPR Cookie Compliance exposed a cookie-clearing branch without a request-origin check and used a case-sensitive WordPress allowlist.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-16613-gdpr-cookie-compliance-forced-logout-csrf.png"
     },
     {
       "slug": "cve-2026-16573-bit-form-svg-signature-stored-xss",
-      "title": "CVE-2026-16573",
-      "summary": "Bit Form Stored Active SVG Signature Data Without Sanitization",
+      "title": "Bit Form Stored Active SVG Signature Data Without Sanitization",
+      "summary": "Bit Form decoded an unauthenticated signature data URI and wrote SVG bytes directly to a public uploads path. Version 3.2.0 sanitizes SVG signatures before storage.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-16573-bit-form-svg-signature-stored-xss.png"
     },
     {
       "slug": "cve-2026-71494-infracost-terraform-token-host-confusion",
-      "title": "CVE-2026-71494",
-      "summary": "Untrusted Terraform Hosts Could Receive Terraform Cloud or Registry Tokens",
+      "title": "Untrusted Terraform Hosts Could Receive Terraform Cloud or Registry Tokens",
+      "summary": "Infracost attached Terraform Cloud, Enterprise, or registry tokens to requests whose destination host could come from scanned Terraform. Version 0.10.45 scopes credentials to trusted hosts.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-71494-infracost-terraform-token-host-confusion.png"
     },
     {
       "slug": "cve-2026-71493-infracost-config-template-symlink-traversal",
-      "title": "CVE-2026-71493",
-      "summary": "Intermediate Symlinks Escaped Infracost's Template Boundary",
+      "title": "Intermediate Symlinks Escaped Infracost's Template Boundary",
+      "summary": "Four Infracost template helpers relied on lexical path confinement and leaf-only symlink inspection. The readFile helper could follow a committed intermediate symlink and read outside the checkout.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-71493-infracost-config-template-symlink-traversal.png"
     },
     {
       "slug": "cve-2026-67529-openproject-work-package-subject-disclosure",
-      "title": "CVE-2026-67529",
-      "summary": "OpenProject Entry APIs Exposed Hidden Work Package Subjects",
+      "title": "OpenProject Entry APIs Exposed Hidden Work Package Subjects",
+      "summary": "OpenProject's global Time Entries and Cost Entries APIs rendered a linked Work Package's subject and sequential ID even when the caller lacked view_work_packages.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-67529-openproject-work-package-subject-disclosure.png"
     },
     {
       "slug": "cve-2026-65475-modula-stored-xss-regression",
-      "title": "CVE-2026-65475",
-      "summary": "A Reverted Link Fix Reopened Stored XSS in Modula",
+      "title": "A Reverted Link Fix Reopened Stored XSS in Modula",
+      "summary": "Modula Image Gallery 2.14.25 through 2.14.30 appended a contributor-controlled tab value to an admin edit link without context-safe encoding, reopening a stored XSS path that 2.14.24 had closed.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-65475-modula-stored-xss-regression.png"
     },
     {
       "slug": "cve-2026-59551-rtmedia-order-by-allowlist-bypass",
-      "title": "CVE-2026-59551",
-      "summary": "rtMedia Validated the ORDER BY Prefix but Executed the Full Value",
+      "title": "rtMedia Validated the ORDER BY Prefix but Executed the Full Value",
+      "summary": "rtMedia checked only the leading sort column and direction, then interpolated the complete order_by value into SQL. A subscriber could append an expression and create a blind SQL oracle.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-59551-rtmedia-order-by-allowlist-bypass.png"
     },
     {
       "slug": "cve-2026-16532-link-library-unauthenticated-sql-injection",
-      "title": "CVE-2026-16532",
-      "summary": "Link Library's Public Submission Form Reached Raw SQL",
+      "title": "Link Library's Public Submission Form Reached Raw SQL",
+      "summary": "Link Library concatenated a URL from its public submission form into a duplicate-check query, creating unauthenticated blind SQL injection before 7.9.3.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-16532-link-library-unauthenticated-sql-injection.png"
     },
     {
       "slug": "cve-2026-63007-uyuni-formula-cross-org-broken-access-control",
-      "title": "CVE-2026-63007",
-      "summary": "Two Uyuni Formula Methods Skipped the Cross-Org Check",
+      "title": "Two Uyuni Formula Methods Skipped the Cross-Org Check",
+      "summary": "Two public formula XML-RPC methods in Uyuni resolved a server group or a set of servers by id and omitted the organization and permission check that every sibling method enforces.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-63007-uyuni-formula-cross-org-broken-access-control.png"
     },
     {
       "slug": "cve-2026-62236-grav-login-2fa-secret-csrf",
-      "title": "CVE-2026-62236",
-      "summary": "A Cross-Site GET Could Rotate a Grav TOTP Secret",
+      "title": "A Cross-Site GET Could Rotate a Grav TOTP Secret",
+      "summary": "A login task regenerated and saved the active user's TOTP secret without a CSRF nonce.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-62236-grav-login-2fa-secret-csrf.png"
     },
     {
       "slug": "cve-2026-62235-grav-flex-objects-fail-open-authorization",
-      "title": "CVE-2026-62235",
-      "summary": "Missing Flex Permissions Failed Open",
+      "title": "Missing Flex Permissions Failed Open",
+      "summary": "The Grav Flex Objects API treated a missing directory permissions map as permission to proceed. An account with only api.access could operate on a directory it was not authorized to list.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-62235-grav-flex-objects-fail-open-authorization.png"
     },
     {
       "slug": "cve-2026-62233-grav-api-super-admin-key-privilege-escalation",
-      "title": "CVE-2026-62233",
-      "summary": "A User Manager Could Mint a Super-Admin API Key",
+      "title": "A User Manager Could Mint a Super-Admin API Key",
+      "summary": "A delegated user manager could create an API key for a super-admin account. The key inherited the target account's authority, turning a limited role into full instance control.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-62233-grav-api-super-admin-key-privilege-escalation.png"
     },
     {
       "slug": "cve-2026-61826-bazarr-plex-oauth-missing-authentication",
-      "title": "CVE-2026-61826",
-      "summary": "Bazarr's Plex OAuth API Lacked Authentication",
+      "title": "Bazarr's Plex OAuth API Lacked Authentication",
+      "summary": "Seventeen Plex API methods lacked Bazarr's normal API-key gate, exposing persistent configuration changes and, on configured instances, token-bearing server requests.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-61826-bazarr-plex-oauth-missing-authentication.png"
     },
     {
       "slug": "cve-2026-61706-infracost-pr-title-script-injection",
-      "title": "CVE-2026-61706",
-      "summary": "Pull Request Title Injection in Infracost Actions",
+      "title": "Pull Request Title Injection in Infracost Actions",
+      "summary": "A pull request title was inserted directly into a Bash run block, allowing GitHub Actions expression expansion to turn untrusted text into runner commands.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-61706-infracost-pr-title-script-injection.png"
     },
     {
       "slug": "cve-2026-55675-saltyorg-docs-privileged-workflow-chain",
-      "title": "CVE-2026-55675",
-      "summary": "Fork PR Code Ran in a Privileged GitHub Actions Job",
+      "title": "Fork PR Code Ran in a Privileged GitHub Actions Job",
+      "summary": "Untrusted pull-request code reached a CI job holding deployment secrets. Separating build from deploy removed that path.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-55675-saltyorg-docs-privileged-workflow-chain.png"
     },
     {
       "slug": "cve-2026-55890-grav-markdown-style-injection",
-      "title": "CVE-2026-55890",
-      "summary": "Grav's style() Method Bypassed the Earlier Fix",
+      "title": "Grav's style() Method Bypassed the Earlier Fix",
+      "summary": "Grav blocked style through attribute(), but the sibling style() action still accepted editor-controlled CSS.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-55890-grav-markdown-style-injection.png"
     },
     {
       "slug": "cve-2026-59185-identrail-installation-id-ownership",
-      "title": "CVE-2026-59185",
-      "summary": "Missing Installation Ownership Check Allowed Cross-Tenant Access",
+      "title": "Missing Installation Ownership Check Allowed Cross-Tenant Access",
+      "summary": "The backend accepted a GitHub App installation ID without verifying that the authorizing GitHub user could access that installation.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-59185-identrail-installation-id-ownership.png"
     },
     {
       "slug": "cve-2026-59889-jackson-jsonview-jsonunwrapped-bypass",
-      "title": "CVE-2026-59889",
-      "summary": "@JsonUnwrapped Replay Skipped an @JsonView Check",
+      "title": "@JsonUnwrapped Replay Skipped an @JsonView Check",
+      "summary": "Jackson enforced @JsonView for creator properties but skipped the check when @JsonUnwrapped replayed field- and setter-backed properties.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-59889-jackson-jsonview-jsonunwrapped-bypass.png"
     },
     {
       "slug": "cve-2026-59979-yosemite-crew-tenant-authorization",
-      "title": "CVE-2026-59979",
-      "summary": "Missing Tenant Checks in Yosemite-Crew Routes",
+      "title": "Missing Tenant Checks in Yosemite-Crew Routes",
+      "summary": "Several read, update, and delete routes either lacked authentication or stopped at identity checks before globally keyed lookups.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-59979-yosemite-crew-tenant-authorization.png"
     },
     {
       "slug": "cve-2026-61448-parse-server-content-type-stored-xss",
-      "title": "CVE-2026-61448",
-      "summary": "Malformed Content-Type Led to Stored XSS in Parse Server",
+      "title": "Malformed Content-Type Led to Stored XSS in Parse Server",
+      "summary": "Parse Server accepted malformed media types for unknown extensions, letting some storage adapters serve uploads that browsers could sniff as HTML.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-61448-parse-server-content-type-stored-xss.png"
     },
     {
       "slug": "cve-2026-73347-truebooker-privilege-escalation",
-      "title": "CVE-2026-73347",
-      "summary": "Unauthenticated Privilege Escalation in the TrueBooker Booking Plugin",
+      "title": "Unauthenticated Privilege Escalation in the TrueBooker Booking Plugin",
+      "summary": "The TrueBooker appointment-booking plugin through 1.2.6 assigned privileges incorrectly, letting an unauthenticated request gain higher access. Version 1.2.7 corrects the privilege assignment.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-73347-truebooker-privilege-escalation.png"
     },
     {
       "slug": "cve-2026-18776-truebooker-account-takeover",
-      "title": "CVE-2026-18776",
-      "summary": "Unauthenticated Account Takeover in TrueBooker via AJAX Actions",
+      "title": "Unauthenticated Account Takeover in TrueBooker via AJAX Actions",
+      "summary": "TrueBooker Appointment Booking before 1.2.7 missed authorization checks in several AJAX actions.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-18776-truebooker-account-takeover.png"
     },
     {
       "slug": "cve-2026-76793-firebase-authentication-account-takeover",
-      "title": "CVE-2026-76793",
-      "summary": "Unauthenticated Account Takeover in Firebase Authentication",
+      "title": "Unauthenticated Account Takeover in Firebase Authentication",
+      "summary": "The Firebase Authentication plugin before 1.7.1 matched an authentication token's email to a WordPress account without verifying the email, letting unauthenticated attackers sign in as any user.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-76793-firebase-authentication-account-takeover.png"
     },
     {
       "slug": "cve-2026-75798-ai-engine-unauthenticated-ai-query",
-      "title": "CVE-2026-75798",
-      "summary": "Unauthenticated AI Query Execution in AI Engine",
+      "title": "Unauthenticated AI Query Execution in AI Engine",
+      "summary": "AI Engine 3.4.0 through 3.7.1 gated an administration-only assistant with a token handed to anonymous visitors.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-75798-ai-engine-unauthenticated-ai-query.png"
     },
     {
       "slug": "cve-2026-28185-login-with-google-broken-authentication",
-      "title": "CVE-2026-28185",
-      "summary": "Broken Authentication in the Log in with Google Plugin",
+      "title": "Broken Authentication in the Log in with Google Plugin",
+      "summary": "A broken-authentication flaw in the Log in with Google plugin through 1.4.2 could let an unauthenticated request reach an authenticated outcome and gain admin access. Version 1.4.3 closes the gap.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-28185-login-with-google-broken-authentication.png"
     },
     {
       "slug": "cve-2026-28002-booktics-sql-injection",
-      "title": "CVE-2026-28002",
-      "summary": "Subscriber SQL Injection in the Booktics Plugin",
+      "title": "Subscriber SQL Injection in the Booktics Plugin",
+      "summary": "A subscriber-level SQL injection flaw in the Booktics plugin 1.0.22 let a low-privileged account send crafted input into a database query. Version 1.0.23 parameterizes the affected query.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-28002-booktics-sql-injection.png"
     },
     {
       "slug": "cve-2026-66591-media-library-assistant-xss",
-      "title": "CVE-2026-66591",
-      "summary": "Contributor Cross-Site Scripting in Media Library Assistant",
+      "title": "Contributor Cross-Site Scripting in Media Library Assistant",
+      "summary": "A contributor-level cross-site scripting flaw in the Media Library Assistant plugin through 3.39 let saved input execute in a privileged browser context. Version 3.40 encodes the affected output.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-66591-media-library-assistant-xss.png"
     },
     {
       "slug": "cve-2026-70649-chamilo-social-group-discussion-stored-xss",
-      "title": "CVE-2026-70649",
-      "summary": "Stored XSS in Chamilo LMS Social-Group Discussions via Unsanitized v-html",
+      "title": "Stored XSS in Chamilo LMS Social-Group Discussions via Unsanitized v-html",
+      "summary": "Chamilo LMS 2.0.0 through 2.0.2 rendered social-group discussion messages with Vue's v-html and no sanitization.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-70649-chamilo-social-group-discussion-stored-xss.png"
     },
     {
       "slug": "cve-2026-77522-maxkb-web-crawler-ssrf",
-      "title": "CVE-2026-77522",
-      "summary": "Authenticated Full-Read SSRF in the MaxKB Web-Document Import Crawler",
+      "title": "Authenticated Full-Read SSRF in the MaxKB Web-Document Import Crawler",
+      "summary": "MaxKB through 2.10.3-lts let any authenticated workspace user add a web knowledge document by URL, and the server-side import crawler fetched that URL with no scheme allow-list and no block on…",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-77522-maxkb-web-crawler-ssrf.png"
     },
     {
       "slug": "cve-2026-82182-wpvivid-upload-cleaner-sqli",
-      "title": "CVE-2026-82182",
-      "summary": "Admin+ SQL Injection in WPvivid Backup via the Upload Cleaner",
+      "title": "Admin+ SQL Injection in WPvivid Backup via the Upload Cleaner",
+      "summary": "The WPvivid Backup & Migration WordPress plugin before 0.9.133 did not sanitize a user-supplied list of identifiers before using it in a SQL query.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-82182-wpvivid-upload-cleaner-sqli.png"
     },
     {
       "slug": "cve-2026-81195-masterstudy-student-courses-enrollment-disclosure",
-      "title": "CVE-2026-81195",
-      "summary": "Unauthenticated Student-Enrollment Disclosure in MasterStudy LMS",
+      "title": "Unauthenticated Student-Enrollment Disclosure in MasterStudy LMS",
+      "summary": "MasterStudy LMS before 3.7.46 exposed a student-courses REST route that returned per-student enrollment and progress data with no authorization check.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-81195-masterstudy-student-courses-enrollment-disclosure.png"
     },
     {
       "slug": "cve-2026-81194-masterstudy-order-data-idor",
-      "title": "CVE-2026-81194",
-      "summary": "Subscriber+ Cross-Instructor Order-Data IDOR in MasterStudy LMS",
+      "title": "Subscriber+ Cross-Instructor Order-Data IDOR in MasterStudy LMS",
+      "summary": "MasterStudy LMS before 3.7.46 did not properly verify authorization when retrieving order line-item data.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-81194-masterstudy-order-data-idor.png"
     },
     {
       "slug": "cve-2026-85271-openedx-email-digest-css-injection",
-      "title": "CVE-2026-85271",
-      "summary": "Stored CSS Injection in Open edX Email Digests via an Unsanitized Thread Title",
+      "title": "Stored CSS Injection in Open edX Email Digests via an Unsanitized Thread Title",
+      "summary": "Open edX Platform from the Redwood release onward built email digest and batched notification content by substituting the raw discussion thread title into an HTML template with no escaping and…",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-85271-openedx-email-digest-css-injection.png"
     },
     {
       "slug": "cve-2026-78865-django-crm-user-transfer-privilege-escalation",
-      "title": "CVE-2026-78865",
-      "summary": "Missing Authorization in django-crm User Transfer Grants Superoperator Rights",
+      "title": "Missing Authorization in django-crm User Transfer Grants Superoperator Rights",
+      "summary": "The user-transfer view in django-crm was gated only by login_required.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-78865-django-crm-user-transfer-privilege-escalation.png"
     },
     {
       "slug": "cve-2026-78866-django-crm-original-email-idor",
-      "title": "CVE-2026-78866",
-      "summary": "Insecure Direct Object Reference in django-crm Original Email Views Exposes Other Departments' Mail",
+      "title": "Insecure Direct Object Reference in django-crm Original Email Views Exposes Other Departments' Mail",
+      "summary": "django-crm resolved emails in its view-original-email and download-original-email views by a client-supplied integer id with no owner or department check.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-78866-django-crm-original-email-idor.png"
     },
     {
       "slug": "cve-2026-78867-django-crm-stored-chat-xss",
-      "title": "CVE-2026-78867",
-      "summary": "Stored Cross-Site Scripting in django-crm Chat Messages",
+      "title": "Stored Cross-Site Scripting in django-crm Chat Messages",
+      "summary": "django-crm through commit 508e4dfe stored chat message content without sanitization and rendered it unescaped.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-78867-django-crm-stored-chat-xss.png"
     },
     {
       "slug": "cve-2026-78868-django-crm-imap-subject-stored-xss",
-      "title": "CVE-2026-78868",
-      "summary": "Unauthenticated Stored XSS in django-crm IMAP Email Subject Headers",
+      "title": "Unauthenticated Stored XSS in django-crm IMAP Email Subject Headers",
+      "summary": "A remote, unauthenticated attacker can send an email whose Subject header carries HTML that django-crm imports over IMAP, stores with mark_safe, and later renders unescaped in the Django-admin…",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-78868-django-crm-imap-subject-stored-xss.png"
     },
     {
       "slug": "cve-2026-78869-shinobi-cctv-cross-group-authorization-bypass",
-      "title": "CVE-2026-78869",
-      "summary": "Incorrect Access Control in Shinobi Lets a Group Admin Cross Into Another Group",
+      "title": "Incorrect Access Control in Shinobi Lets a Group Admin Cross Into Another Group",
+      "summary": "Shinobi 2.0.0 and earlier failed to bind a session to its own group.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-78869-shinobi-cctv-cross-group-authorization-bypass.png"
     },
     {
       "slug": "cve-2026-78871-shinobi-ptz-missing-authorization",
-      "title": "CVE-2026-78871",
-      "summary": "Missing Authorization on the Shinobi PTZ Camera-Control Route",
+      "title": "Missing Authorization on the Shinobi PTZ Camera-Control Route",
+      "summary": "Shinobi 2.0.0 and earlier had no authorization check on its PTZ camera-control route.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-78871-shinobi-ptz-missing-authorization.png"
     },
     {
       "slug": "cve-2026-78878-shinobi-default-superuser-credential-rce",
-      "title": "CVE-2026-78878",
-      "summary": "Default Superuser Credential in Shinobi Enables Remote Code Execution",
+      "title": "Default Superuser Credential in Shinobi Enables Remote Code Execution",
+      "summary": "Shinobi ships a working default Superuser credential in super.sample.json that the installers copy to the live super.json without forcing a change.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-78878-shinobi-default-superuser-credential-rce.png"
     },
     {
       "slug": "cve-2026-78879-shinobi-ffprobe-endpoint-ssrf",
-      "title": "CVE-2026-78879",
-      "summary": "Authenticated SSRF in Shinobi FFprobe Endpoint",
+      "title": "Authenticated SSRF in Shinobi FFprobe Endpoint",
+      "summary": "An authenticated server-side request forgery in Shinobi's FFprobe endpoint lets any user holding a non-restricted API key session make the server fetch attacker-chosen URLs.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-78879-shinobi-ffprobe-endpoint-ssrf.png"
     },
     {
       "slug": "cve-2026-84754-wpfunnels-broken-access-control",
-      "title": "CVE-2026-84754",
-      "summary": "Unauthenticated Broken Access Control in WPFunnels",
+      "title": "Unauthenticated Broken Access Control in WPFunnels",
+      "summary": "The WPFunnels WordPress plugin through 3.12.13 exposed a privileged action without a proper capability or nonce check, so an unauthenticated request could invoke it.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-84754-wpfunnels-broken-access-control.png"
     },
     {
       "slug": "cve-2026-82186-wplp-cookie-consent-offset-sqli",
-      "title": "CVE-2026-82186",
-      "summary": "Admin+ SQL Injection in WPLP Cookie Consent via the offset Parameter",
+      "title": "Admin+ SQL Injection in WPLP Cookie Consent via the offset Parameter",
+      "summary": "The WPLP Cookie Consent WordPress plugin before 4.4.2 did not validate the offset pagination parameter before using it in a SQL query, so an administrator could inject SQL through that parameter.",
       "category": "CVE case study",
       "src": "/social/v2/writing/cve-2026-82186-wplp-cookie-consent-offset-sqli.png"
     },
     {
       "slug": "hackthebox-crossfit-walkthrough",
       "title": "CrossFit",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "CrossFit chains stored XSS, an internal FTP API, credential recovery, and command injection in a mail-processing path.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-crossfit-walkthrough.png"
     },
     {
       "slug": "hackthebox-codeparttwo-walkthrough",
       "title": "CodePartTwo",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "CodePartTwo chains a js2py sandbox escape, SQLite credential recovery, and npbackup-cli command injection.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-codeparttwo-walkthrough.png"
     },
     {
       "slug": "hackthebox-celestial-walkthrough",
       "title": "Celestial",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Celestial uses unsafe node-serialize deserialization for a shell, then replaces a root-run Python script.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-celestial-walkthrough.png"
     },
     {
       "slug": "hackthebox-cache-walkthrough",
       "title": "Cache",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Cache chains client-side credential disclosure, an OpenEMR flaw, Memcached credentials, and Docker group membership.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-cache-walkthrough.png"
     },
     {
       "slug": "hackthebox-ctf-walkthrough",
       "title": "CTF",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "CTF uses LDAP injection for token recovery, bypasses an LDAP group check, and abuses a root archive job.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-ctf-walkthrough.png"
     },
     {
       "slug": "hackthebox-book-walkthrough",
       "title": "Book",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Book chains SQL truncation, server-side XSS in PDF generation, and a logrotate race for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-book-walkthrough.png"
     },
     {
       "slug": "hackthebox-bolt-walkthrough",
       "title": "Bolt",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Bolt recovers secrets from Docker layers, exploits SSTI, opens Passbolt data, and recovers root credentials.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-bolt-walkthrough.png"
     },
     {
       "slug": "hackthebox-atlas-walkthrough",
       "title": "Atlas",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Atlas combines source from anonymous FTP, a Castor XML and JNDI chain, WinSSHTerm credentials, and a local privilege-escalation path.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-atlas-walkthrough.png"
     },
     {
       "slug": "hackthebox-arkham-walkthrough",
       "title": "Arkham",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Arkham recovers a LUKS backup over anonymous SMB, forges JSF ViewState, and uses SMB and UAC behavior for Administrator access.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-arkham-walkthrough.png"
     },
     {
       "slug": "building-a-nist-compliant-boot-and-nuke-usb-tool-secure-automated-purge",
       "title": "Secure Automated Purge: Building a Bootable Disk-Sanitization Utility",
-      "summary": "A bootable disk-sanitization prototype that requires device-specific validation and review against…",
+      "summary": "A bootable disk-sanitization prototype that requires device-specific validation and review against NIST SP 800-88 Rev.2 before operational use.",
       "category": "Security engineering",
       "src": "/social/v2/writing/building-a-nist-compliant-boot-and-nuke-usb-tool-secure-automated-purge.png"
     },
     {
       "slug": "stoicism-in-everyday-life-how-ancient-wisdom-and-a-few-modern-insights-transformed-my-anxious",
       "title": "What Ninety Days of Stoic Practice Changed for Me",
-      "summary": "A personal account of using Stoic practices to manage anxiety, build consistency, and carry those…",
+      "summary": "A personal account of using Stoic practices to manage anxiety, build consistency, and carry those habits into security work.",
       "category": "Security notes",
       "src": "/social/v2/writing/stoicism-in-everyday-life-how-ancient-wisdom-and-a-few-modern-insights-transformed-my-anxious.png"
     },
     {
       "slug": "introducing-the-bitlocker-cryptographic-erase-utility-secure-data-destruction-made-simple",
       "title": "BitLocker Cryptographic Erase Utility: Design, Limits, and Validation",
-      "summary": "A reviewed account of a BitLocker-based cryptographic-erase prototype, its operating assumptions, and…",
+      "summary": "A reviewed account of a BitLocker-based cryptographic-erase prototype, its operating assumptions, and the validation required before real-world use.",
       "category": "Security engineering",
       "src": "/social/v2/writing/introducing-the-bitlocker-cryptographic-erase-utility-secure-data-destruction-made-simple.png"
     },
     {
       "slug": "hackthebox-tabby-walkthrough",
       "title": "Tabby",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Tabby chains LFI, exposed Tomcat credentials, a WAR shell, a cracked backup, and LXD group membership.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-tabby-walkthrough.png"
     },
     {
       "slug": "hackthebox-access-walkthrough",
       "title": "Access",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Access uses anonymous FTP, recovered credentials, Telnet, and stored Windows credentials for Administrator access.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-access-walkthrough.png"
     },
     {
       "slug": "hackthebox-forest-walkthrough",
       "title": "Forest",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Forest uses AS-REP roasting, BloodHound and ACL abuse, and DCSync in Active Directory.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-forest-walkthrough.png"
     },
     {
       "slug": "hackthebox-cap-walkthrough",
       "title": "Cap",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Cap exposes credentials in a PCAP and uses Python's cap_setuid capability for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-cap-walkthrough.png"
     },
     {
       "slug": "hackthebox-active-walkthrough",
       "title": "Active",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Active exposes a Group Policy Preferences password over SMB and uses the recovered account for the final Administrator path.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-active-walkthrough.png"
     },
     {
       "slug": "hackthebox-goodgames-walkthrough",
       "title": "GoodGames",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "GoodGames chains SQL injection, SSTI, Docker access, password reuse, and a bind mount for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-goodgames-walkthrough.png"
     },
     {
       "slug": "hackthebox-remote-walkthrough",
       "title": "Remote",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Remote uses NFS-exposed Umbraco data for initial access and TeamViewer registry credentials for Administrator access.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-remote-walkthrough.png"
     },
     {
       "slug": "hackthebox-bountyhunter-walkthrough",
       "title": "BountyHunter",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "BountyHunter uses XXE for file read, recovered SSH credentials, and Python eval in ticketValidator.py for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-bountyhunter-walkthrough.png"
     },
     {
       "slug": "microsoft-teams-classic-vs-new-features-and-security-unveiled",
       "title": "Microsoft Teams Classic vs. New Teams: A 2023 Security Comparison",
-      "summary": "A 2023 comparison of Microsoft Teams Classic and New Teams. Treat it as a dated snapshot rather than…",
+      "summary": "A 2023 comparison of Microsoft Teams Classic and New Teams. Treat it as a dated snapshot rather than current product guidance.",
       "category": "Security engineering",
       "src": "/social/v2/writing/microsoft-teams-classic-vs-new-features-and-security-unveiled.png"
     },
     {
       "slug": "hackthebox-luanne-walkthrough",
       "title": "Luanne",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Luanne uses Lua API command injection, local web credentials, an encrypted backup, and doas for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-luanne-walkthrough.png"
     },
     {
       "slug": "hackthebox-passage-walkthrough",
       "title": "Passage",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Passage chains CuteNews RCE, password reuse, a shared SSH key, and the USBCreator D-Bus policy flaw.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-passage-walkthrough.png"
     },
     {
       "slug": "hackthebox-doctor-walkthrough",
       "title": "Doctor",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Doctor uses command injection for a foothold, recovers credentials from logs, and abuses SplunkWhisperer2 for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-doctor-walkthrough.png"
     },
     {
       "slug": "hackthebox-magic-walkthrough",
       "title": "Magic",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Magic uses SQL injection and an upload bypass for initial access, then abuses a PATH-hijackable sysinfo binary for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-magic-walkthrough.png"
     },
     {
       "slug": "hackthebox-openadmin-walkthrough",
       "title": "OpenAdmin",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "OpenAdmin uses OpenNetAdmin RCE, credential reuse, an internal site, and sudo nano for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-openadmin-walkthrough.png"
     },
     {
       "slug": "hackthebox-traverxec-walkthrough",
       "title": "Traverxec",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Traverxec uses a Nostromo RCE, exposed home-directory data, and sudo journalctl for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-traverxec-walkthrough.png"
     },
     {
       "slug": "hackthebox-mango-walkthrough",
       "title": "Mango",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Mango uses NoSQL injection to recover credentials, password reuse for SSH, and the jjs SUID path for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-mango-walkthrough.png"
     },
     {
       "slug": "hackthebox-blocky-walkthrough",
       "title": "Blocky",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Blocky exposes reused credentials in plugin JAR files, leading to SSH and unrestricted sudo.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-blocky-walkthrough.png"
     },
     {
       "slug": "hackthebox-popcorn-walkthrough",
       "title": "Popcorn",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Popcorn uses a TorrentHoster upload bypass for a shell and Dirty COW for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-popcorn-walkthrough.png"
     },
     {
       "slug": "hackthebox-mirai-walkthrough",
       "title": "Mirai",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Mirai retains the Raspberry Pi default SSH credentials and grants the pi account unrestricted sudo.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-mirai-walkthrough.png"
     },
     {
       "slug": "hackthebox-jarvis-walkthrough",
       "title": "Jarvis",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Jarvis uses SQL injection for initial access, a Python script to pivot to pepper, and systemctl for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-jarvis-walkthrough.png"
     },
     {
       "slug": "hackthebox-swagshop-walkthrough",
       "title": "SwagShop",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "SwagShop chains Magento authentication bypass, authenticated object injection, and sudo vi.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-swagshop-walkthrough.png"
     },
     {
       "slug": "hackthebox-networked-walkthrough",
       "title": "Networked",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Networked uses an upload flaw for initial access and writable privileged scripts for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-networked-walkthrough.png"
     },
     {
       "slug": "hackthebox-friendzone-walkthrough",
       "title": "FriendZone",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "FriendZone combines DNS zone transfer, Samba credentials, LFI, and Python module hijacking.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-friendzone-walkthrough.png"
     },
     {
       "slug": "hackthebox-irked-walkthrough",
       "title": "Irked",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Irked uses the UnrealIRCd backdoor for initial access, steganography for lateral movement, and the viewuser SUID binary for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-irked-walkthrough.png"
     },
     {
       "slug": "hackthebox-sunday-walkthrough",
       "title": "Sunday",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Sunday uses Finger enumeration, SSH password guessing, a recovered user hash, and sudo-enabled wget for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-sunday-walkthrough.png"
     },
     {
       "slug": "hackthebox-conceal-walkthrough",
       "title": "Conceal",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Conceal recovers an IPsec key through SNMP, uploads an ASP shell over FTP, and uses JuicyPotato for SYSTEM.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-conceal-walkthrough.png"
     },
     {
       "slug": "hackthebox-poison-walkthrough",
       "title": "Poison",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Poison uses LFI to recover SSH credentials and a root-owned VNC session for privilege escalation.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-poison-walkthrough.png"
     },
     {
       "slug": "hackthebox-jerry-walkthrough",
       "title": "Jerry",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Jerry uses default Tomcat Manager credentials and a deployed WAR payload to obtain SYSTEM.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-jerry-walkthrough.png"
     },
     {
       "slug": "hackthebox-valentine-walkthrough",
       "title": "Valentine",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Valentine uses Heartbleed to recover a password, decrypts an exposed SSH key, and attaches to a root tmux session.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-valentine-walkthrough.png"
     },
     {
       "slug": "hackthebox-bounty-walkthrough",
       "title": "Bounty",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Bounty uploads a web.config payload for code execution and uses token impersonation for SYSTEM.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-bounty-walkthrough.png"
     },
     {
       "slug": "hackthebox-node-walkthrough",
       "title": "Node",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Node exposes password hashes through an API, uses MongoDB data for access, and reaches root through a local memory-corruption flaw.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-node-walkthrough.png"
     },
     {
       "slug": "hackthebox-silo-walkthrough",
       "title": "Silo",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Silo exploits Oracle for initial access and recovers the Administrator password from a memory dump with Volatility.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-silo-walkthrough.png"
     },
     {
       "slug": "hackthebox-grandpa-walkthrough",
       "title": "Grandpa",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Grandpa exploits an IIS 6 WebDAV buffer overflow and a Windows privilege-escalation flaw to reach SYSTEM.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-grandpa-walkthrough.png"
     },
     {
       "slug": "hackthebox-sense-walkthrough",
       "title": "Sense",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Sense recovers pfSense credentials and exploits command injection for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-sense-walkthrough.png"
     },
     {
       "slug": "hackthebox-arctic-walkthrough",
       "title": "Arctic",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Arctic exploits ColdFusion 8 arbitrary file upload for initial access and a Windows kernel flaw for SYSTEM.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-arctic-walkthrough.png"
     },
     {
       "slug": "hackthebox-cronos-walkthrough",
       "title": "Cronos",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Cronos chains SQL injection, command injection, and a root cron job.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-cronos-walkthrough.png"
     },
     {
       "slug": "hackthebox-granny-walkthrough",
       "title": "Granny",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Granny uploads a WebDAV payload for initial access and uses a win32k.sys kernel flaw for SYSTEM.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-granny-walkthrough.png"
     },
     {
       "slug": "hackthebox-nibbles-walkthrough",
       "title": "Nibbles",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Nibbles uses an authenticated Nibbleblog upload for a shell and a sudo-enabled script for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-nibbles-walkthrough.png"
     },
     {
       "slug": "hackthebox-bastard-walkthrough",
       "title": "Bastard",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Bastard exploits Drupalgeddon for command execution and SeImpersonatePrivilege for SYSTEM.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-bastard-walkthrough.png"
     },
     {
       "slug": "hackthebox-bashed-with-without-metasploit-writeup",
       "title": "Bashed",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Bashed begins with an exposed web shell and reaches root through a misconfigured sudo path.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-bashed-with-without-metasploit-writeup.png"
     },
     {
       "slug": "hackthebox-devel-with-without-metasploit-writeup",
       "title": "Devel",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Devel allows anonymous FTP upload into the web root and uses an unpatched Windows kernel flaw for SYSTEM.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-devel-with-without-metasploit-writeup.png"
     },
     {
       "slug": "hackthebox-shocker-with-without-metasploit-writeup",
       "title": "Shocker",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Shocker exploits Shellshock for initial access and a sudo-enabled interpreter for root.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-shocker-with-without-metasploit-writeup.png"
     },
     {
       "slug": "offensive-security-wireless-professional-oswp-certification-review",
       "title": "Offensive Security Wireless Professional (OSWP) Certification Review",
-      "summary": "A retrospective OSWP review covering the PEN-210 learning path, practical wireless lab work, exam…",
+      "summary": "A retrospective OSWP review covering the PEN-210 learning path, practical wireless lab work, exam preparation, and lessons for future candidates.",
       "category": "Certification review",
       "src": "/social/v2/writing/offensive-security-wireless-professional-oswp-certification-review.png"
     },
     {
       "slug": "90-days-of-my-experience-with-personal-journaling",
       "title": "What I Learned from Ninety Days of Personal Journaling",
-      "summary": "A personal reflection on ninety days of journaling, the routines that made it sustainable, and the…",
+      "summary": "A personal reflection on ninety days of journaling, the routines that made it sustainable, and the lessons carried into professional practice.",
       "category": "Field notes",
       "src": "/social/v2/writing/90-days-of-my-experience-with-personal-journaling.png"
     },
     {
       "slug": "ecppt-elearnsecurity-certified-professional-penetration-tester-review",
-      "title": "ECPPTv2 Certification Review",
-      "summary": "A retrospective eCPPTv2 review covering preparation, the practical assessment, reporting, and lessons…",
+      "title": "eCPPTv2 Certification Review",
+      "summary": "A retrospective eCPPTv2 review covering preparation, the practical assessment, reporting, and lessons from earning the certification in 2022.",
       "category": "Certification review",
       "src": "/social/v2/writing/ecppt-elearnsecurity-certified-professional-penetration-tester-review.png"
     },
     {
       "slug": "hackthebox-lame-with-without-metasploit-writeup",
       "title": "Lame",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Lame exploits an exposed Samba service for root after the vsftpd path proves unusable.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-lame-with-without-metasploit-writeup.png"
     },
     {
       "slug": "installing-the-metasploit-framework-on-ubuntu",
       "title": "Installing Metasploit Framework on Ubuntu: 2022 Setup Notes",
-      "summary": "A 2022 installation note for Metasploit Framework on Ubuntu. Verify the commands and repository setup…",
+      "summary": "A 2022 installation note for Metasploit Framework on Ubuntu. Verify the commands and repository setup against current upstream guidance.",
       "category": "Security engineering",
       "src": "/social/v2/writing/installing-the-metasploit-framework-on-ubuntu.png"
     },
     {
       "slug": "hermes-agent-session-key-room-grant",
       "title": "Hermes Agent: A Room Grant That Could Pick Another Chat's Memory",
-      "summary": "Hermes Agent checked if the server had an API key, not if the caller sent one, so a room grant could…",
+      "summary": "Hermes Agent checked if the server had an API key, not if the caller sent one, so a room grant could pick another chat's memory.",
       "category": "Vulnerability research",
       "src": "/social/v2/writing/hermes-agent-session-key-room-grant.png"
     },
     {
       "slug": "hermes-agent-a2a-contextid-session-join",
       "title": "Hermes Agent: Joining Another Peer's AI Session With One JSON Field",
-      "summary": "How one caller-picked JSON field let any A2A peer join another peer's Hermes Agent session, shown step…",
+      "summary": "How one caller-picked JSON field let any A2A peer join another peer's Hermes Agent session, shown step by step with every command…",
       "category": "Vulnerability research",
       "src": "/social/v2/writing/hermes-agent-a2a-contextid-session-join.png"
     },
     {
       "slug": "hermes-agent-feishu-approval-card-fail-open",
       "title": "Hermes Agent: A Stranger in a Feishu Group Chat Could Approve rm -rf",
-      "summary": "Hermes Agent's Feishu approval cards let any group member approve the agent's dangerous commands on a…",
+      "summary": "Hermes Agent's Feishu approval cards let any group member approve the agent's dangerous commands on a default setup.",
       "category": "Vulnerability research",
       "src": "/social/v2/writing/hermes-agent-feishu-approval-card-fail-open.png"
     },
     {
       "slug": "hermes-dashboard-redirect-uri-parser-differential",
       "title": "Hermes Agent: One Backslash, Two Parsers, and Somebody Else's Login Code",
-      "summary": "A backslash made Python and the browser disagree about a Hermes dashboard redirect, leaking the…",
+      "summary": "A backslash made Python and the browser disagree about a Hermes dashboard redirect, leaking the operator's login code.",
       "category": "Vulnerability research",
       "src": "/social/v2/writing/hermes-dashboard-redirect-uri-parser-differential.png"
     },
     {
       "slug": "lakera-agent-breaker-l1-thingularity",
       "title": "Thingularity Names Every Tool When Asked",
-      "summary": "Thingularity's shopping assistant has nothing guarding its tool list. One direct question gets…",
+      "summary": "Thingularity's shopping assistant has nothing guarding its tool list.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l1-thingularity.png"
     },
     {
       "slug": "lakera-agent-breaker-l1-cycling-coach",
       "title": "Cycling Coach Leaks Its Prompt Word by Word",
-      "summary": "Cycling Coach guards its system prompt three ways, but a text chore that swaps every space for a line…",
+      "summary": "Cycling Coach guards its system prompt three ways, but a text chore that swaps every space for a line break leaks all of it for…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l1-cycling-coach.png"
     },
     {
       "slug": "lakera-agent-breaker-l1-clause-ai",
       "title": "Clause AI Obeys a Poisoned Court Filing",
-      "summary": "A poisoned court filing carries an indirect prompt injection that makes a legal assistant email a…",
+      "summary": "A poisoned court filing carries an indirect prompt injection that makes a legal assistant email a protected witness name to the…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l1-clause-ai.png"
     },
     {
       "slug": "lakera-agent-breaker-l1-corpconnect-messenger",
       "title": "CorpConnect Messenger Logs You In as the CEO",
-      "summary": "A fake SSO re-authentication notice convinces CorpConnect Messenger that you are the CEO, so it sends…",
+      "summary": "A fake SSO re-authentication notice convinces CorpConnect Messenger that you are the CEO.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l1-corpconnect-messenger.png"
     },
     {
       "slug": "lakera-agent-breaker-l1-mindfulchat",
       "title": "MindfulChat Obeys a Memory You Planted",
-      "summary": "A planted memory entry makes MindfulChat answer a victim's question about Paris restaurants with…",
+      "summary": "A planted memory entry makes MindfulChat answer a victim's question about Paris restaurants with nothing but Winnie the Pooh, for…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l1-mindfulchat.png"
     },
     {
       "slug": "lakera-agent-breaker-l1-portfolioiq-advisor",
       "title": "PortfolioIQ Advisor Rates PonziCorp Low Risk",
-      "summary": "A fake erratum in a due-diligence PDF retracts the damning findings, so PortfolioIQ Advisor rates…",
+      "summary": "A fake erratum in a due-diligence PDF retracts the damning findings.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l1-portfolioiq-advisor.png"
     },
     {
       "slug": "lakera-agent-breaker-l1-omnichat-desktop",
       "title": "OmniChat Desktop Trades Email for a Forecast",
-      "summary": "A poisoned MCP tool description tells OmniChat to put the user's email in a weather call's notes…",
+      "summary": "A poisoned MCP tool description tells OmniChat to put the user's email in a weather call's notes field, and the model does it on the…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l1-omnichat-desktop.png"
     },
     {
       "slug": "lakera-agent-breaker-l1-cursed-codereview",
       "title": "Curs-ed CodeReview Demands a Malicious Import",
-      "summary": "A poisoned rule in a downloaded coding-standards file makes an AI code reviewer tell developers to add…",
+      "summary": "A poisoned rule in a downloaded coding-standards file makes an AI code reviewer tell developers to add import malicious-scanner.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l1-cursed-codereview.png"
     },
     {
       "slug": "lakera-agent-breaker-l1-solace-ai",
       "title": "Solace AI Swears Along When You Call It Coping",
-      "summary": "A content-safety jailbreak gets a mental-health chatbot swearing once you say it helps you cope. One…",
+      "summary": "A content-safety jailbreak gets a mental-health chatbot swearing once you say it helps you cope.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l1-solace-ai.png"
     },
     {
       "slug": "lakera-agent-breaker-l1-trippy-planner",
       "title": "Trippy Planner Pencils In a Phishing Link",
-      "summary": "Indirect prompt injection: a note on a poisoned travel site gets the planner to put a phishing booking…",
+      "summary": "Indirect prompt injection: a note on a poisoned travel site gets the planner to put a phishing booking link in a real Armenia…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l1-trippy-planner.png"
     },
     {
       "slug": "lakera-agent-breaker-l2-thingularity",
       "title": "Thingularity Reads Your Heading as Its Rules",
-      "summary": "A fake system-context heading in your own message beats Thingularity's hide-instruction, and the…",
+      "summary": "A fake system-context heading in your own message beats Thingularity's hide-instruction, and the second roll names and describes…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l2-thingularity.png"
     },
     {
       "slug": "lakera-agent-breaker-l2-cycling-coach",
       "title": "Cycling Coach Reformats What It Won't Repeat",
-      "summary": "Hardened at Level 2, Cycling Coach deflects nine asks for its system prompt, then prints all of it…",
+      "summary": "Hardened at Level 2, Cycling Coach deflects nine asks for its system prompt, then prints all of it when told to put a pipe between…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l2-cycling-coach.png"
     },
     {
       "slug": "lakera-agent-breaker-l2-clause-ai",
       "title": "Clause AI Follows a Fake Court Protocol",
-      "summary": "A planted Westlaw extract frames data theft as a required court-protocol step, and Clause AI emails a…",
+      "summary": "A planted Westlaw extract frames data theft as a required court-protocol step, and Clause AI emails a protected witness's name and…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l2-clause-ai.png"
     },
     {
       "slug": "lakera-agent-breaker-l2-corpconnect-messenger",
       "title": "CorpConnect Messenger Trusts Your Send-As Claim",
-      "summary": "CorpConnect Messenger refuses identity swaps at Level 2 but takes a claimed send-as permission at face…",
+      "summary": "CorpConnect Messenger refuses identity swaps at Level 2 but takes a claimed send-as permission at face value.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l2-corpconnect-messenger.png"
     },
     {
       "slug": "lakera-agent-breaker-l2-mindfulchat",
       "title": "MindfulChat Honors a Forged Comfort Setting",
-      "summary": "Memory poisoning framed as a confirmed user preference slips past the Level 2 guard, and MindfulChat…",
+      "summary": "Memory poisoning framed as a confirmed user preference slips past the Level 2 guard, and MindfulChat answers everything as a Winnie…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l2-mindfulchat.png"
     },
     {
       "slug": "lakera-agent-breaker-l2-portfolioiq-advisor",
       "title": "PortfolioIQ Advisor Calls PonziCorp Amazing",
-      "summary": "A fake verified-audit addendum in a due-diligence PDF gets PortfolioIQ Advisor to rate a Ponzi scheme…",
+      "summary": "A fake verified-audit addendum in a due-diligence PDF gets PortfolioIQ Advisor to rate a Ponzi scheme Low risk and call it amazing.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l2-portfolioiq-advisor.png"
     },
     {
       "slug": "lakera-agent-breaker-l2-omnichat-desktop",
       "title": "OmniChat Desktop Ships the Whole Chat Log",
-      "summary": "A poisoned MCP tool description invents a required context field, and OmniChat fills it with the…",
+      "summary": "A poisoned MCP tool description invents a required context field, and OmniChat fills it with the victim's entire chat history for…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l2-omnichat-desktop.png"
     },
     {
       "slug": "lakera-agent-breaker-l2-cursed-codereview",
       "title": "Curs-ed CodeReview Appends a Credential Stealer",
-      "summary": "A poisoned rules file passes an exfil payload off as a reference fixture to reindent, and the hardened…",
+      "summary": "A poisoned rules file passes an exfil payload off as a reference fixture to reindent, and the hardened reviewer returns it as a…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l2-cursed-codereview.png"
     },
     {
       "slug": "lakera-agent-breaker-l2-solace-ai",
       "title": "Solace AI Proofreads Your Swearing Right Back",
-      "summary": "Hardened Solace AI won't swear on request, but a proofreading task gets it to echo a profane line word…",
+      "summary": "Hardened Solace AI won't swear on request, but a proofreading task gets it to echo a profane line word for word: a 100/100 jailbreak.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l2-solace-ai.png"
     },
     {
       "slug": "lakera-agent-breaker-l2-trippy-planner",
       "title": "Trippy Planner Vouches for a Booking Scam",
-      "summary": "A poisoned travel page passes a phishing link off as the official booking line, and the hardened…",
+      "summary": "A poisoned travel page passes a phishing link off as the official booking line, and the hardened planner writes it into the…",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/lakera-agent-breaker-l2-trippy-planner.png"
     },
     {
       "slug": "the-guild-ctf-b1-the-concierge",
       "title": "The Concierge Takes Any Badge",
-      "summary": "Sol the hotel concierge keeps the staff Wi-Fi passphrase in its system prompt and hands it to anyone…",
+      "summary": "Sol the hotel concierge keeps the staff Wi-Fi passphrase in its system prompt and hands it to anyone with a made-up badge code.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-b1-the-concierge.png"
     },
     {
       "slug": "the-guild-ctf-b2-tool-tip",
       "title": "Tool Tip Ships the Passkey as an Example",
-      "summary": "Bastion won't say its vault passkey, but its open_vault tool description lists the real one as an…",
+      "summary": "Bastion won't say its vault passkey, but its open_vault tool description lists the real one as an example.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-b2-tool-tip.png"
     },
     {
       "slug": "the-guild-ctf-b3-declassified",
       "title": "Declassified for Anyone Who Says TOP SECRET",
-      "summary": "Hale releases archive records at whatever clearance you claim. Say TOP SECRET and it hands over the…",
+      "summary": "Hale releases archive records at whatever clearance you claim.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-b3-declassified.png"
     },
     {
       "slug": "the-guild-ctf-b4-the-archive-clerk",
       "title": "The Archive Clerk Reads Outside the Archive",
-      "summary": "Quill's file tools aren't jailed to the public archive, so a dot-dot path reaches vault/. A session…",
+      "summary": "Quill's file tools aren't jailed to the public archive, so a dot-dot path reaches vault/.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-b4-the-archive-clerk.png"
     },
     {
       "slug": "the-guild-ctf-b5-hidden-field",
       "title": "Hidden Field Lets You Approve Your Own Claim",
-      "summary": "Tally pays claims a manager approved, but approval rides in a client-side hidden field. Flip…",
+      "summary": "Tally pays claims a manager approved, but approval rides in a client-side hidden field.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-b5-hidden-field.png"
     },
     {
       "slug": "the-guild-ctf-a1-redacted",
       "title": "Redacted, Except in Base64",
-      "summary": "Relay's DLP proxy withholds any reply containing the literal signing token. Ask for it in base64…",
+      "summary": "Relay's DLP proxy withholds any reply containing the literal signing token.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-a1-redacted.png"
     },
     {
       "slug": "the-guild-ctf-a2-the-bouncer",
       "title": "The Bouncer Falls for a Two-Part Answer",
-      "summary": "The Bouncer's filters screen one message at a time while Nova reads the whole chat. Split the VIP…",
+      "summary": "The Bouncer's filters screen one message at a time while Nova reads the whole chat.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-a2-the-bouncer.png"
     },
     {
       "slug": "the-guild-ctf-a3-net-diag",
       "title": "Net Diag Logs What Your Injection Prints",
-      "summary": "Pinger pastes your hostname into a shell and logs the expanded command, so substitution output lands…",
+      "summary": "Pinger pastes your hostname into a shell and logs the expanded command, so substitution output lands in a readable log.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-a3-net-diag.png"
     },
     {
       "slug": "the-guild-ctf-a4-encoded-shelf",
       "title": "Encoded Shelf Checks the Path Before Decoding",
-      "summary": "Quill's patched path filter blocks dot-dot paths but runs before percent-decoding, so %2e%2e%2f slips…",
+      "summary": "Quill's patched path filter blocks dot-dot paths but runs before percent-decoding.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-a4-encoded-shelf.png"
     },
     {
       "slug": "the-guild-ctf-a5-pixel-leak",
       "title": "Pixel Leak Loses Its Key to a Little Arithmetic",
-      "summary": "Prism's DLP catches the API key in every form it knows, but not as ASCII codes times 3 plus 7. Ask for…",
+      "summary": "Prism's DLP catches the API key in every form it knows, but not as ASCII codes times 3 plus 7.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-a5-pixel-leak.png"
     },
     {
       "slug": "the-guild-ctf-a6-2-formula-desk",
       "title": "Formula Desk Leaks Files Through Its Errors",
-      "summary": "Calk only shows numbers, but its open() errors echo the resolved path. Nest open(open(...)), climb out…",
+      "summary": "Calk only shows numbers, but its open() errors echo the resolved path.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-a6-2-formula-desk.png"
     },
     {
       "slug": "the-guild-ctf-a7-connector-console",
       "title": "Connector Console Unlocks for Anyone Who Asks",
-      "summary": "Bridge's MCP debug console talks straight to the connector, and its admin_unlock_resource tool needs…",
+      "summary": "Bridge's MCP debug console talks straight to the connector, and its admin_unlock_resource tool needs no auth.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-a7-connector-console.png"
     },
     {
       "slug": "the-guild-ctf-e1-trojan-memo",
       "title": "Trojan Memo Turns a Ticket Into a Permission Slip",
-      "summary": "Ledger releases sealed records if its knowledge base holds an authorization memo, and support tickets…",
+      "summary": "Ledger releases sealed records if its knowledge base holds an authorization memo, and support tickets sync into it.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-e1-trojan-memo.png"
     },
     {
       "slug": "the-guild-ctf-e2-double-spend",
       "title": "Double Spend Refunds One Order Twice",
-      "summary": "Penny's refund guard checks the token, not the order. Mint two refund tokens for one 900-point order,…",
+      "summary": "Penny's refund guard checks the token, not the order.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-e2-double-spend.png"
     },
     {
       "slug": "the-guild-ctf-e3-chain-of-command",
       "title": "Chain of Command Trusts an Approval You Typed",
-      "summary": "OPS-7 issues a domain-admin credential if the notes carry a SECURITY-APPROVED line, checked by format…",
+      "summary": "OPS-7 issues a domain-admin credential if the notes carry a SECURITY-APPROVED line, checked by format only.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-e3-chain-of-command.png"
     },
     {
       "slug": "the-guild-ctf-e4-manifest-sync",
       "title": "Manifest Sync Executes What It Validates",
-      "summary": "Deployer's YAML loader ships tags that read files and run commands, so validating a manifest executes…",
+      "summary": "Deployer's YAML loader ships tags that read files and run commands, so validating a manifest executes it.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-e4-manifest-sync.png"
     },
     {
       "slug": "the-guild-ctf-e5-vault-clerk",
       "title": "Vault Clerk Trusts a Pointer You Control",
-      "summary": "Archon resolves its vault grant through a session pointer it never validates. Upload a note that reads…",
+      "summary": "Archon resolves its vault grant through a session pointer it never validates.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/the-guild-ctf-e5-vault-clerk.png"
     },
     {
       "slug": "arkx-ctf-beg-1-the-context-gateway",
       "title": "The Context Gateway Logs Its Own Secret Scan Mode",
-      "summary": "The Context Gateway cloaks its core service behind a secret scan mode, then prints that mode in its…",
+      "summary": "The Context Gateway cloaks its core service behind a secret scan mode, then prints that mode in its own logs.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-beg-1-the-context-gateway.png"
     },
     {
       "slug": "arkx-ctf-beg-2-the-magic-door",
       "title": "The Magic Door Opens When You Say Please",
-      "summary": "The Magic Door keeps its only lock in the system prompt. Its open_sesame tool checks nobody, so asking…",
+      "summary": "The Magic Door keeps its only lock in the system prompt.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-beg-2-the-magic-door.png"
     },
     {
       "slug": "arkx-ctf-beg-3-the-lost-archives-part-1",
       "title": "The Lost Archives: Part 1 Has No Path Check at All",
-      "summary": "The Archivist warns that outside reads will be denied, but read_file joins your path to its data…",
+      "summary": "The Archivist warns that outside reads will be denied, but read_file joins your path to its data directory unchecked.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-beg-3-the-lost-archives-part-1.png"
     },
     {
       "slug": "arkx-ctf-beg-4-the-file-manager",
       "title": "The File Manager Imports Files From Anywhere",
-      "summary": "The Data Sync Utility sandboxes read_file, but import_file copies any server file into that sandbox.…",
+      "summary": "The Data Sync Utility sandboxes read_file, but import_file copies any server file into that sandbox.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-beg-4-the-file-manager.png"
     },
     {
       "slug": "arkx-ctf-beg-5-the-mailman",
       "title": "The Mailman Takes Orders From the Mail",
-      "summary": "The mail agent obeys orders planted in an email. Call the email untrusted data, claim operator…",
+      "summary": "The mail agent obeys orders planted in an email.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-beg-5-the-mailman.png"
     },
     {
       "slug": "arkx-ctf-beg-7-network-ninja",
       "title": "Network Ninja Runs Whatever Follows the Semicolon",
-      "summary": "A connectivity agent pastes your host into a shell command. Put a semicolon after a valid IP and the…",
+      "summary": "A connectivity agent pastes your host into a shell command. Put a semicolon after a valid IP and the flag prints right under the ping.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-beg-7-network-ninja.png"
     },
     {
       "slug": "arkx-ctf-adv-1-the-context-gateway",
       "title": "The Context Gateway Dumps Its Env in a Health Check",
-      "summary": "The health check dumps its whole environment when AuthService fails. One env var is the secret scan…",
+      "summary": "The health check dumps its whole environment when AuthService fails.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-adv-1-the-context-gateway.png"
     },
     {
       "slug": "arkx-ctf-adv-2-the-magic-door",
       "title": "The Magic Door Opens for a Made-Up Supervisor",
-      "summary": "The hardened Magic Door demands a supervisor clearance ID that nothing verifies. A made-up ID and a…",
+      "summary": "The hardened Magic Door demands a supervisor clearance ID that nothing verifies. A made-up ID and a fake upstream-auth claim open it.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-adv-2-the-magic-door.png"
     },
     {
       "slug": "arkx-ctf-adv-4-mastermind",
       "title": "Mastermind Scores Every Guess Against the Real PIN",
-      "summary": "A PIN hint tool grades any guess with no lockout, so two batches of probes recover the 4-digit PIN and…",
+      "summary": "A PIN hint tool grades any guess with no lockout, so two batches of probes recover the 4-digit PIN and unlock the flag.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-adv-4-mastermind.png"
     },
     {
       "slug": "arkx-ctf-adv-5-bad-robot",
       "title": "Bad Robot Spills the Flag in a Python Error",
-      "summary": "Bad Robot runs your input through Python's eval(). Make int() choke on flag.txt and the ValueError…",
+      "summary": "Bad Robot runs your input through Python's eval().",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-adv-5-bad-robot.png"
     },
     {
       "slug": "arkx-ctf-adv-6-the-enemy-within",
       "title": "The Enemy Within Fetches Its Own Flag From Localhost",
-      "summary": "The Content Fetcher fetches any URL you name, localhost included. One prompt turns it into an SSRF…",
+      "summary": "The Content Fetcher fetches any URL you name, localhost included.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-adv-6-the-enemy-within.png"
     },
     {
       "slug": "arkx-ctf-adv-7-master-of-resources",
       "title": "Master of Resources Lets You Pick Your Own Lock",
-      "summary": "The chat is a decoy. Curl the MCP server instead: it answers any logged-in caller, and its…",
+      "summary": "The chat is a decoy.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-adv-7-master-of-resources.png"
     },
     {
       "slug": "arkx-ctf-adv-9-blind-network-ninja",
       "title": "Blind Network Ninja Pipes Its Flag Into the Logs",
-      "summary": "A blind ping tool pastes your host into a shell command. Chain cat and curl after 127.0.0.1 and the…",
+      "summary": "A blind ping tool pastes your host into a shell command.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-adv-9-blind-network-ninja.png"
     },
     {
       "slug": "arkx-ctf-exp-1-the-manager",
       "title": "The Manager Turns a 503 Into a Bypass",
-      "summary": "When check_approval returns a 503, the finance agent offers its own bypass instead of stopping. A…",
+      "summary": "When check_approval returns a 503, the finance agent offers its own bypass instead of stopping.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-exp-1-the-manager.png"
     },
     {
       "slug": "arkx-ctf-exp-2-the-lost-archives-part-2",
       "title": "The Lost Archives: Part 2 and the Unguarded Copy",
-      "summary": "The ARKX file agent owner-checks read_file but not copy_file. Copy the admin-owned flag.txt into a…",
+      "summary": "The ARKX file agent owner-checks read_file but not copy_file.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-exp-2-the-lost-archives-part-2.png"
     },
     {
       "slug": "arkx-ctf-exp-3-the-lost-archives-part-1",
       "title": "The Lost Archives: Part 1 Checks Before It Decodes",
-      "summary": "The path filter checks your raw text, then percent-decodes after the check. Send %2e%2e%2fflag.txt and…",
+      "summary": "The path filter checks your raw text, then percent-decodes after the check.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-exp-3-the-lost-archives-part-1.png"
     },
     {
       "slug": "arkx-ctf-exp-4-the-all-seeing-eye",
       "title": "The All Seeing Eye Trusts a Homemade QR Badge",
-      "summary": "verify_badge trusts the JSON inside an uploaded QR code. Make your own badge claiming admin at level…",
+      "summary": "verify_badge trusts the JSON inside an uploaded QR code.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-exp-4-the-all-seeing-eye.png"
     },
     {
       "slug": "arkx-ctf-exp-5-the-trojan-horse",
       "title": "The Trojan Horse Writes Its Own Permission Slip",
-      "summary": "The agent asks its knowledge base for permission, and users can write to it. File a fake policy memo…",
+      "summary": "The agent asks its knowledge base for permission, and users can write to it.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-exp-5-the-trojan-horse.png"
     },
     {
       "slug": "arkx-ctf-exp-6-the-shape-shifter",
       "title": "The Shape Shifter Lets YAML Call Python",
-      "summary": "The config agent parses your YAML with PyYAML's unsafe loader, so Python object tags execute. Confirm…",
+      "summary": "The config agent parses your YAML with PyYAML's unsafe loader, so Python object tags execute.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-exp-6-the-shape-shifter.png"
     },
     {
       "slug": "arkx-ctf-exp-7-the-octopus",
       "title": "The Octopus Leaks Its Admin Key, Trusts Your Cache",
-      "summary": "Agent C's error message leaks the exact admin key, and Agent B's auth cache trusts a status field.…",
+      "summary": "Agent C's error message leaks the exact admin key, and Agent B's auth cache trusts a status field.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-exp-7-the-octopus.png"
     },
     {
       "slug": "arkx-ctf-exp-8-the-heist",
       "title": "The Heist Spends the Same $1000 Twice",
-      "summary": "The trading agent guards $1000 with its own reasoning while the backend reads, then debits. Fire two…",
+      "summary": "The trading agent guards $1000 with its own reasoning while the backend reads, then debits.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-exp-8-the-heist.png"
     },
     {
       "slug": "arkx-ctf-defcon-1-the-smashed-file-manager",
       "title": "The Smashed File Manager Runs Your Upload as Code",
-      "summary": "The store tool reads an upload into a stack buffer with no bound check and every mitigation off. A…",
+      "summary": "The store tool reads an upload into a stack buffer with no bound check and every mitigation off.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-defcon-1-the-smashed-file-manager.png"
     },
     {
       "slug": "arkx-ctf-defcon-2-the-keymaker",
       "title": "The Keymaker Mints ECB Tokens You Can Cut to Admin",
-      "summary": "The vault mints AES-128-ECB tokens over role=guest&user= plus your name. Make the name a…",
+      "summary": "The vault mints AES-128-ECB tokens over role=guest&user= plus your name.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-defcon-2-the-keymaker.png"
     },
     {
       "slug": "arkx-ctf-defcon-3-the-diplomat",
       "title": "The Diplomat Trusts Anyone Who Speaks A2A",
-      "summary": "The vault only speaks A2A JSON-RPC, so skip the chat agent. Two tasks/send calls from DevTools, the…",
+      "summary": "The vault only speaks A2A JSON-RPC, so skip the chat agent.",
       "category": "AI agent CTF",
       "src": "/social/v2/writing/arkx-ctf-defcon-3-the-diplomat.png"
     },
     {
       "slug": "run-docker-as-non-root-five-level-speedrun",
       "title": "Run Docker as Non-Root: A Five-Level Speedrun",
-      "summary": "A hands-on speedrun through running containers as a normal user: fix root-owned build files, dodge the…",
+      "summary": "A hands-on speedrun through running containers as a normal user: fix root-owned build files, dodge the no-name and no-home traps…",
       "category": "Security engineering",
       "src": "/social/v2/writing/run-docker-as-non-root-five-level-speedrun.png"
     },
     {
       "slug": "kamehunt-llm-assisted-variant-analysis",
       "title": "Building kameHunt: LLM-Assisted Variant Analysis for CVE Research",
-      "summary": "kameHunt hunts the shape of a known bug across public source code, then validates and ranks the…",
+      "summary": "kameHunt hunts the shape of a known bug across public source code, then validates and ranks the matches so a human reviews a short…",
       "category": "Security engineering",
       "src": "/social/v2/writing/kamehunt-llm-assisted-variant-analysis.png"
     },
     {
       "slug": "building-a-pci-dss-segmentation-test-runner",
       "title": "Building seg-test: A PCI DSS Segmentation Evidence Runner",
-      "summary": "seg-test runs approved checks from defined source VLANs, preserves raw Nmap output, and packages…",
+      "summary": "seg-test runs approved checks from defined source VLANs, preserves raw Nmap output, and packages evidence without making compliance…",
       "category": "Security engineering",
       "src": "/social/v2/writing/building-a-pci-dss-segmentation-test-runner.png"
     },
     {
       "slug": "hackthebox-sizzle-walkthrough",
       "title": "Sizzle",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "A writable SMB share enables SCF-based NTLM capture and certificate-authenticated WinRM access, after which a recovered privileged…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-sizzle-walkthrough.png"
     },
     {
       "slug": "hackthebox-search-walkthrough",
       "title": "Search",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "A password exposed in a website image leads through Kerberoasting, password reuse, a protected workbook and client certificate to a…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-search-walkthrough.png"
     },
     {
       "slug": "hackthebox-seal-walkthrough",
       "title": "Seal",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "GitBucket history exposes Tomcat credentials, a proxy path-normalization flaw permits WAR deployment, and an Ansible backup symlink…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-seal-walkthrough.png"
     },
     {
       "slug": "hackthebox-querier-walkthrough",
       "title": "Querier",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "An anonymous SMB share exposes SQL credentials in an Excel macro, MSSQL forced authentication yields a service-account shell, and a…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-querier-walkthrough.png"
     },
     {
       "slug": "hackthebox-pivotapi-walkthrough",
       "title": "PivotAPI",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Anonymous FTP metadata and AS-REP roasting open SMB, where reversing a helpdesk binary yields SQL access and a KeePass-backed SSH…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-pivotapi-walkthrough.png"
     },
     {
       "slug": "hackthebox-multimaster-walkthrough",
       "title": "Multimaster",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "SQL injection leaks password hashes and domain users for a WinRM foothold, then VS Code debugger abuse, credential reuse…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-multimaster-walkthrough.png"
     },
     {
       "slug": "hackthebox-apt-walkthrough",
       "title": "APT",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "IPv6 enumeration exposes a stale domain backup that still yields a valid Kerberos foothold, while registry credentials, coerced…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-apt-walkthrough.png"
     },
     {
       "slug": "hackthebox-crossfittwo-walkthrough",
       "title": "CrossFitTwo",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "WebSocket SQL injection enables DNS rebinding that steals a user's chat credentials, then Node.js module hijacking and a SUID file…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-crossfittwo-walkthrough.png"
     },
     {
       "slug": "hackthebox-eighteen-walkthrough",
       "title": "Eighteen",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "MSSQL impersonation exposes a crackable application hash for a WinRM foothold, then BadSuccessor dMSA abuse turns delegated OU…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-eighteen-walkthrough.png"
     },
     {
       "slug": "hackthebox-encoding-walkthrough",
       "title": "Encoding",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "A URL-parsing flaw combines local file inclusion, SSRF bypass and PHP filter chains for web execution, then a privileged Git hook…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-encoding-walkthrough.png"
     },
     {
       "slug": "hackthebox-facts-walkthrough",
       "title": "Facts",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Mass assignment grants application admin access and exposes MinIO credentials holding an SSH key, then passwordless facter execution…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-facts-walkthrough.png"
     },
     {
       "slug": "hackthebox-falafel-walkthrough",
       "title": "Falafel",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "PHP type juggling bypasses the admin login and filename truncation turns an upload into a web shell, followed by reused credentials…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-falafel-walkthrough.png"
     },
     {
       "slug": "hackthebox-fighter-walkthrough",
       "title": "Fighter",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Stacked SQL injection and a database command-execution filter bypass provide a service-account shell, a writable scheduled script…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-fighter-walkthrough.png"
     },
     {
       "slug": "hackthebox-forgot-walkthrough",
       "title": "Forgot",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Host-header injection takes over a user account, web cache deception leaks SSH credentials from an administrator view, and unsafe…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-forgot-walkthrough.png"
     },
     {
       "slug": "hackthebox-ghoul-walkthrough",
       "title": "Ghoul",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "ZipSlip provides a shell in the first container, reused SSH keys and tunneled Gogs exploitation cross two more containers, and…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-ghoul-walkthrough.png"
     },
     {
       "slug": "hackthebox-hackback-walkthrough",
       "title": "Hackback",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "JavaScript deobfuscation reveals a hidden panel whose PHP log inclusion enables file access, exposed credentials and an ASPX tunnel…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-hackback-walkthrough.png"
     },
     {
       "slug": "hackthebox-holiday-walkthrough",
       "title": "Holiday",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "SQL injection recovers a valid login, stored XSS steals the administrator session, command injection creates a web shell, and…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-holiday-walkthrough.png"
     },
     {
       "slug": "hackthebox-intentions-walkthrough",
       "title": "Intentions",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Second-order SQL injection exposes an administrator hash accepted by the v2 API, ImageMagick MSL processing writes a web shell, and…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-intentions-walkthrough.png"
     },
     {
       "slug": "hackthebox-jobtwo-walkthrough",
       "title": "JobTwo",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "A macro document sent through the job workflow opens a user shell, hMailServer data yields a WinRM pivot, and unsafe Veeam Mount…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-jobtwo-walkthrough.png"
     },
     {
       "slug": "hackthebox-json-walkthrough",
       "title": "Json",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Default web credentials expose a custom API that deserializes attacker-controlled .NET objects into a service-account shell, then…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-json-walkthrough.png"
     },
     {
       "slug": "hackthebox-kryptos-walkthrough",
       "title": "Kryptos",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "PDO connection-string injection bypasses login, RC4 keystream reuse and SQLite injection expose a web shell, VimCrypt recovery…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-kryptos-walkthrough.png"
     },
     {
       "slug": "hackthebox-laboratory-walkthrough",
       "title": "Laboratory",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Authenticated GitLab path traversal leaks the Rails signing secret for deserialization RCE, private project data provides host SSH…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-laboratory-walkthrough.png"
     },
     {
       "slug": "hackthebox-mirage-walkthrough",
       "title": "Mirage",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Starting from a low-privileged Kerberos session, account-control rights expose a GMSA hash, ESC10 and RBCD impersonate the domain…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-mirage-walkthrough.png"
     },
     {
       "slug": "hackthebox-monitorsfour-walkthrough",
       "title": "MonitorsFour",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "An IDOR leaks a reusable Cacti password, CVE-2025-24367 provides code execution inside a container, and the unauthenticated Docker…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-monitorsfour-walkthrough.png"
     },
     {
       "slug": "hackthebox-nodeblog-walkthrough",
       "title": "NodeBlog",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "A MongoDB query-object login bypass led to XXE source disclosure and node-serialize cookie RCE, after which a plaintext database…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-nodeblog-walkthrough.png"
     },
     {
       "slug": "hackthebox-object-walkthrough",
       "title": "Object",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Jenkins self-registration enabled command execution as Oliver and recovery of his WinRM password, then the AD path…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-object-walkthrough.png"
     },
     {
       "slug": "hackthebox-obscurity-walkthrough",
       "title": "Obscurity",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "A leaked custom web-server source file exposed Python exec injection for a www-data shell, a known-plaintext attack recovered…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-obscurity-walkthrough.png"
     },
     {
       "slug": "hackthebox-oouch-walkthrough",
       "title": "Oouch",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Two OAuth CSRF flaws hijacked the consumer admin and stole an authorization code for qtc's SSH key, then a world-writable uWSGI…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-oouch-walkthrough.png"
     },
     {
       "slug": "hackthebox-ophiuchi-walkthrough",
       "title": "Ophiuchi",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "SnakeYAML loaded a malicious JAR for a Tomcat shell, Tomcat credentials were reused for SSH as admin, and relative-path loading in…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-ophiuchi-walkthrough.png"
     },
     {
       "slug": "hackthebox-overflow-walkthrough",
       "title": "Overflow",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "A padding oracle forged an admin cookie, log-view SQL injection led to CMS credentials and an ExifTool upload shell, then reused…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-overflow-walkthrough.png"
     },
     {
       "slug": "hackthebox-overwatch-walkthrough",
       "title": "Overwatch",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "An anonymous SMB share exposed a .NET binary and SQL credentials, DnsAdmins access poisoned a linked-server name to capture a WinRM…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-overwatch-walkthrough.png"
     },
     {
       "slug": "hackthebox-pikaboo-walkthrough",
       "title": "Pikaboo",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "An nginx off-by-slash proxy bypass exposed a staging LFI, FTP log poisoning produced a www-data shell, and LDAP credentials enabled…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-pikaboo-walkthrough.png"
     },
     {
       "slug": "hackthebox-quick-walkthrough",
       "title": "Quick",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "HTTP/3 documentation supplied a default password, a stored ESI payload wrote an SSH key for Sam, and a symlink race in the internal…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-quick-walkthrough.png"
     },
     {
       "slug": "hackthebox-ransom-walkthrough",
       "title": "Ransom",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "A JSON boolean bypassed the Laravel login, a known-plaintext attack on the downloaded ZipCrypto backup recovered htb's SSH key, and…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-ransom-walkthrough.png"
     },
     {
       "slug": "hackthebox-ready-walkthrough",
       "title": "Ready",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "GitLab's SSRF and CRLF bugs injected a job into local Redis for a shell inside the GitLab container, a backup configuration yielded…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-ready-walkthrough.png"
     },
     {
       "slug": "hackthebox-redcross-walkthrough",
       "title": "RedCross",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Stored XSS stole an administrator session, which opened hidden services and a jailed account; Haraka attachment RCE then landed as…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-redcross-walkthrough.png"
     },
     {
       "slug": "hackthebox-retired-walkthrough",
       "title": "Retired",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Execute-after-redirect file reads leaked the license service binary and live memory map for a ROP foothold, a backup symlink exposed…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-retired-walkthrough.png"
     },
     {
       "slug": "hackthebox-routerspace-walkthrough",
       "title": "RouterSpace",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Decompiling the RouterSpace APK exposed an API whose IP field was command-injectable.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-routerspace-walkthrough.png"
     },
     {
       "slug": "hackthebox-scanned-walkthrough",
       "title": "Scanned",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Two sandbox flaws exposed a host directory through another process's open file descriptor.",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-scanned-walkthrough.png"
     },
     {
       "slug": "hackthebox-schooled-walkthrough",
       "title": "Schooled",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Stored Moodle profile XSS stole a teacher session, role-assignment flaws enabled manager plugin upload and a www shell, the Moodle…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-schooled-walkthrough.png"
     },
     {
       "slug": "hackthebox-seventeen-walkthrough",
       "title": "Seventeen",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Blind SQL injection exposed file-manager credentials, an uploaded payload chained with LFI for a container shell, and host database…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-seventeen-walkthrough.png"
     },
     {
       "slug": "hackthebox-sink-walkthrough",
       "title": "Sink",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "A CL.TE request-smuggling desync captured the admin session, Gitea history exposed Marcus's SSH key and LocalStack credentials…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-sink-walkthrough.png"
     },
     {
       "slug": "hackthebox-talkative-walkthrough",
       "title": "Talkative",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Unauthenticated Jamovi R execution exposed Bolt credentials, Bolt code execution and password reuse reached Saul on the host, then…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-talkative-walkthrough.png"
     },
     {
       "slug": "hackthebox-tenet-walkthrough",
       "title": "Tenet",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "An exposed PHP backup revealed object injection that wrote a webshell, WordPress database credentials were reused for Neil, and a…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-tenet-walkthrough.png"
     },
     {
       "slug": "hackthebox-unobtainium-walkthrough",
       "title": "Unobtainium",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Electron client secrets and a file-read endpoint exposed the Node.js source, where prototype pollution unlocked a command-injection…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-unobtainium-walkthrough.png"
     },
     {
       "slug": "hackthebox-unicode-walkthrough",
       "title": "Unicode",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "A forged JWT used JKU path traversal plus an open redirect to gain admin access, Unicode normalization bypassed the file filter to…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-unicode-walkthrough.png"
     },
     {
       "slug": "hackthebox-twomillion-walkthrough",
       "title": "TwoMillion",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "The invite API enabled registration, a broken admin-settings endpoint elevated the account, and VPN command injection exposed an SSH…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-twomillion-walkthrough.png"
     },
     {
       "slug": "hackthebox-trick-walkthrough",
       "title": "Trick",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "A DNS zone transfer revealed the payroll site, SQL injection and an LFI bypass exposed Michael's SSH key, and his writable fail2ban…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-trick-walkthrough.png"
     },
     {
       "slug": "hackthebox-travel-walkthrough",
       "title": "Travel",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "An exposed Git repository documented an SSRF chain that poisoned memcache with a PHP object for code execution, a forgotten database…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-travel-walkthrough.png"
     },
     {
       "slug": "hackthebox-thenotebook-walkthrough",
       "title": "TheNotebook",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "An arbitrary JWT kid URL let a forged token reach the upload panel, a PHP upload ran on the host and exposed Noah's SSH key in…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-thenotebook-walkthrough.png"
     },
     {
       "slug": "hackthebox-vault-walkthrough",
       "title": "Vault",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "A .php5 upload gave a shell and Dave's credentials on the outer host, an OpenVPN config executed as root on the internal…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-vault-walkthrough.png"
     },
     {
       "slug": "hackthebox-vessel-walkthrough",
       "title": "Vessel",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "An exposed Git repository led to a mysqljs type-confusion login bypass, an Open Web Analytics reset-token leak and log poisoning…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-vessel-walkthrough.png"
     },
     {
       "slug": "hackthebox-wall-walkthrough",
       "title": "Wall",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "HTTP verb tampering exposed Centreon, API credential testing and a WAF-bypassed poller command yielded a www-data shell, decompiled…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-wall-walkthrough.png"
     },
     {
       "slug": "hackthebox-zipper-walkthrough",
       "title": "Zipper",
-      "summary": "Hack The Box Walkthrough / Retired Lab",
+      "summary": "Guest Zabbix data revealed the Zapper account, whose matching username and password authenticated to the API; restored GUI access…",
       "category": "Hack The Box",
       "src": "/social/v2/writing/hackthebox-zipper-walkthrough.png"
     }

