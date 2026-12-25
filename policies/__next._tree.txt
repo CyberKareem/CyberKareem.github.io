@@ -1,4 +1,4 @@
-:HL["/_next/static/css/61bb4af94f59e88e.css","style"]
+:HL["/_next/static/css/5e8fb1955876a930.css","style"]
 :HL["/fonts/space-grotesk-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/plex-sans-400-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/plex-sans-600-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +7,4 @@
 :HL["/fonts/plex-mono-700-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"policies","h":64,"c":"$Q2"}]]
-0:{"b":"NKzrcSzNK4fmrwwktyfg-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"udD8c2BuH7aFRVU-HmZMU","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

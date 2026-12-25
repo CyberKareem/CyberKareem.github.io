@@ -1,4 +1,4 @@
-:HL["/_next/static/css/61bb4af94f59e88e.css","style"]
+:HL["/_next/static/css/5e8fb1955876a930.css","style"]
 :HL["/_next/static/css/096f4e30bf4f349c.css","style"]
 :HL["/fonts/space-grotesk-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/plex-sans-400-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -10,4 +10,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"hackthebox-forgot-walkthrough","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"writing","h":131136,"c":"$Q2"}]]
-0:{"b":"NKzrcSzNK4fmrwwktyfg-","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"udD8c2BuH7aFRVU-HmZMU","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

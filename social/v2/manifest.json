@@ -489,7 +489,7 @@
       "slug": "stoicism-in-everyday-life-how-ancient-wisdom-and-a-few-modern-insights-transformed-my-anxious",
       "title": "What Ninety Days of Stoic Practice Changed for Me",
       "summary": "A personal account of using Stoic practices to manage anxiety, build consistency, and carry those habits into security work.",
-      "category": "Security notes",
+      "category": "Field notes",
       "src": "/social/v2/writing/stoicism-in-everyday-life-how-ancient-wisdom-and-a-few-modern-insights-transformed-my-anxious.png"
     },
     {
@@ -557,8 +557,8 @@
     },
     {
       "slug": "microsoft-teams-classic-vs-new-features-and-security-unveiled",
-      "title": "Microsoft Teams Classic vs. New Teams: A 2023 Security Comparison",
-      "summary": "A 2023 comparison of Microsoft Teams Classic and New Teams. Treat it as a dated snapshot rather than current product guidance.",
+      "title": "Microsoft Teams Classic vs. New Teams: A 2024 Security Comparison",
+      "summary": "A January 2024 comparison of Microsoft Teams Classic and New Teams. Treat it as a dated snapshot rather than current product guidance.",
       "category": "Security engineering",
       "src": "/social/v2/writing/microsoft-teams-classic-vs-new-features-and-security-unveiled.png"
     },
