@@ -1,5 +1,5 @@
-:HL["/_next/static/css/5e8fb1955876a930.css","style"]
-:HL["/_next/static/css/f5b96d689d46c668.css","style"]
+:HL["/_next/static/css/d661ce3830757cd3.css","style"]
+:HL["/_next/static/css/2b0e7edee4e67d8b.css","style"]
 :HL["/fonts/space-grotesk-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/plex-sans-400-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/plex-sans-600-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,4 +8,4 @@
 :HL["/fonts/plex-mono-700-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"research","h":64,"c":"$Q2"}]]
-0:{"b":"qFFqqgQEdnoZ2tL_jQSLm","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"aiHBd5Qa0-GoXAb_x2emP","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
