@@ -1,5 +1,5 @@
-:HL["/_next/static/css/1df20bc0f2959317.css","style"]
-:HL["/_next/static/css/299d80ee51101d83.css","style"]
+:HL["/_next/static/css/516941c91952536b.css","style"]
+:HL["/_next/static/css/dbe3b55a1060da11.css","style"]
 :HL["/fonts/space-grotesk-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/plex-sans-400-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/fonts/plex-sans-600-critical.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -10,4 +10,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"hackthebox-devel-with-without-metasploit-writeup","s":[]},"h":65632,"c":"$Q3"}]]
 1:[["children",{"s":"writing","h":131136,"c":"$Q2"}]]
-0:{"b":"tnUSMOobbps1QZetc2PhZ","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"fzn7CvC4e3NHEr2iJT9Yu","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
