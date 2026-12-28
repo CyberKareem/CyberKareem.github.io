@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="624" height="26" viewBox="0 0 624 26">
+<!-- The front of every ground, which is a slab: a lit edge and four plates with screws. Between two quiet ones stand vents
+     with a hatch, and a socket with its lamp. The shade in dots grows towards the foot. -->
+<defs><pattern id="d" width="6" height="12" patternUnits="userSpaceOnUse" y="13"><path fill="#131316" d="M2.2 1.5a.8.8 0 1 0 1.6 0a.8.8 0 1 0-1.6 0M-1.4 5a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0M4.6 5a1.4 1.4 0 1 0 2.8 0a1.4 1.4 0 1 0-2.8 0M1 9a2 2 0 1 0 4 0a2 2 0 1 0-4 0"/></pattern></defs>
+<path fill="#131316" fill-opacity=".12" d="M0 2h624v22H0z"/><path fill="#fff" fill-opacity=".7" d="M0 2h624v2H0z"/><path fill="url(#d)" d="M0 13h624v11H0z"/>
+<path d="M1 4v20M157 4v20M313 4v20M469 4v20" stroke="#131316" stroke-width="2"/><path d="M3 5v8M159 5v8M315 5v8M471 5v8" stroke="#fff" stroke-width="2" stroke-opacity=".7"/>
+<path d="M8 9h3M147 9h3M164 9h3M303 9h3M320 9h3M459 9h3M476 9h3M615 9h3" stroke="#131316" stroke-width="3"/>
+<path fill="#fff" fill-opacity=".55" d="M20 6h64v15H20z"/><path d="M24.5 8v11M29.5 8v11M34.5 8v11M39.5 8v11M44.5 8v11M49.5 8v11M54.5 8v11M59.5 8v11M64.5 8v11M69.5 8v11M74.5 8v11M79.5 8v11" stroke="#131316" stroke-width="2.4"/>
+<path fill="#131316" d="M98 7h42v12H98z"/><path fill="#d4f62a" d="M101 19l8-12h6l-8 12zM113 19l8-12h6l-8 12zM125 19l8-12h4v3l-6 9z"/>
+<path d="M180 9h34M180 13.5h20" stroke="#131316" stroke-width="2.4"/>
+<path d="M334 7h30v12h-30z" fill="#8942f6" stroke="#131316" stroke-width="2"/><path d="M339 13h4M347 13h4M355 13h4" stroke="#131316" stroke-width="4"/>
+<path d="M404 9h18" stroke="#131316" stroke-width="2.4"/><path d="M432 8h9v9h-9z" fill="#d4f62a" stroke="#131316" stroke-width="2"/><path fill="#131316" d="M446 8h8v9h-8z"/>
+<path fill="#131316" d="M526 8h72v5h-72z"/><path fill="#fff" fill-opacity=".7" d="M526 13h72v1.6h-72z"/>
+<path d="M0 1h624M0 25h624" stroke="#131316" stroke-width="2"/></svg>
